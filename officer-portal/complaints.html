@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Complaints | UPPCL Junior Engineer Portal</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in JE (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="JE"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="top-header">
+
+    <div class="header-left">
+
+        <div class="logo">
+            <i class="fa-solid fa-bolt"></i>
+        </div>
+
+        <div class="portal-title">
+            <h2>UPPCL Junior Engineer Portal</h2>
+            <p>Uttar Pradesh Power Corporation Limited</p>
+        </div>
+
+    </div>
+
+
+    <div class="header-right">
+
+        <button class="notification-btn">
+            <i class="fa-regular fa-bell"></i>
+            <span>3</span>
+        </button>
+
+
+        <div class="officer-profile">
+
+            <div class="profile-icon">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div>
+                <strong>Welcome, Junior Engineer</strong>
+                <small>Junior Engineer (JE)</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<!-- ================= DASHBOARD ================= -->
+
+<div class="dashboard-container">
+
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-title">
+            <i class="fa-solid fa-gauge-high"></i>
+            JUNIOR ENGINEER PORTAL
+        </div>
+
+
+        <nav class="sidebar-menu">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+
+
+            <a href="complaints.html" class="active">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                My Complaints
+                <span class="menu-badge">32</span>
+            </a>
+
+
+            <a href="assigned-tasks.html">
+                <i class="fa-solid fa-list-check"></i>
+                Assigned Tasks
+                <span class="menu-badge">12</span>
+            </a>
+
+
+            
+
+
+            <a href="in-progress.html">
+                <i class="fa-solid fa-spinner"></i>
+                In Progress
+                <span class="menu-badge">18</span>
+            </a>
+
+
+            <a href="resolved.html">
+                <i class="fa-solid fa-circle-check"></i>
+                Resolved
+                <span class="menu-badge">78</span>
+            </a>
+
+
+            <a href="escalation.html">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                Escalations
+                <span class="menu-badge">3</span>
+            </a>
+
+
+            <a href="field-update.html">
+                <i class="fa-solid fa-camera"></i>
+                Field Updates
+            </a>
+
+
+            <a href="resolved.html">
+                <i class="fa-solid fa-chart-column"></i>
+                Reports
+            </a>
+
+
+            
+
+
+            <a href="notices.html">
+                <i class="fa-solid fa-bullhorn"></i>
+                Notices
+            </a>
+
+
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </a>
+
+
+            <a href="../frontend/index.html">
+                <i class="fa-solid fa-globe"></i>
+                <span>Citizen Portal</span>
+            </a>
+            <a href="logout.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+
+        </nav>
+
+
+        <!-- HELP DESK -->
+
+        <div class="help-desk">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <div>
+                <strong>Help Desk</strong>
+                <p>1912</p>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-content">
+
+
+        <!-- PAGE HEADING -->
+
+        <div class="page-heading">
+
+            <div>
+
+                <h1>My Complaints</h1>
+
+                <p>
+                    View and manage complaints assigned to your area
+                </p>
+
+            </div>
+
+
+            <button class="filter-btn" onclick="toggleFilters()">
+
+                <i class="fa-solid fa-filter"></i>
+
+                Filter
+
+            </button>
+
+        </div>
+
+
+
+        <!-- ================= FILTER ================= -->
+
+        <div class="filter-section" id="filterSection">
+
+            <div class="form-group">
+
+                <label>Complaint Type</label>
+
+                <select>
+
+                    <option>All Types</option>
+                    <option>Power Outage</option>
+                    <option>Transformer Fault</option>
+                    <option>Damaged Pole</option>
+                    <option>Cable Fault</option>
+                    <option>Meter Complaint</option>
+                    <option>Power Theft</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>Status</label>
+
+                <select>
+
+                    <option>All Status</option>
+                    <option>Pending</option>
+                    <option>In Progress</option>
+                    <option>Resolved</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>Priority</label>
+
+                <select>
+
+                    <option>All Priority</option>
+                    <option>High</option>
+                    <option>Medium</option>
+                    <option>Low</option>
+
+                </select>
+
+            </div>
+
+
+            <button class="search-btn">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                Search
+
+            </button>
+
+        </div>
+
+
+
+        <!-- ================= COMPLAINT TABLE ================= -->
+
+        <div class="content-card">
+
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>Assigned Complaints</h2>
+
+                    <p>
+                        Complaints currently under your responsibility
+                    </p>
+
+                </div>
+
+
+                <span class="complaint-count">
+                    32 Complaints
+                </span>
+
+            </div>
+
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Complaint ID</th>
+
+                            <th>Type</th>
+
+                            <th>Location</th>
+
+                            <th>Date</th>
+
+                            <th>Priority</th>
+
+                            <th>Assignment</th>
+
+                            <th>Status</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+
+                        <!-- COMPLAINT 1 -->
+
+                        <tr>
+
+                            <td>
+                                <strong>
+                                    UPPCL26090001
+                                </strong>
+                            </td>
+
+
+                            <td>
+                                Transformer Fault
+                            </td>
+
+
+                            <td>
+                                Ramghat Road
+                            </td>
+
+
+                            <td>
+                                05 Sep 2026
+                            </td>
+
+
+                            <td>
+
+                                <span class="priority high">
+                                    High
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="assignment auto">
+                                    <i class="fa-solid fa-robot"></i>
+                                    Auto
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="status pending">
+                                    Pending
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <a href="complaint-details.html"
+                                   class="action-btn">
+
+                                    View
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- COMPLAINT 2 -->
+
+                        <tr>
+
+                            <td>
+                                <strong>
+                                    UPPCL26090002
+                                </strong>
+                            </td>
+
+
+                            <td>
+                                Damaged Pole
+                            </td>
+
+
+                            <td>
+                                Sasni Gate
+                            </td>
+
+
+                            <td>
+                                05 Sep 2026
+                            </td>
+
+
+                            <td>
+
+                                <span class="priority high">
+                                    High
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="assignment manual">
+                                    <i class="fa-solid fa-user-tie"></i>
+                                    SDO
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="status progress">
+                                    In Progress
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <a href="complaint-details.html"
+                                   class="action-btn">
+
+                                    View
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- COMPLAINT 3 -->
+
+                        <tr>
+
+                            <td>
+                                <strong>
+                                    UPPCL26090003
+                                </strong>
+                            </td>
+
+
+                            <td>
+                                Power Outage
+                            </td>
+
+
+                            <td>
+                                Quarsi
+                            </td>
+
+
+                            <td>
+                                05 Sep 2026
+                            </td>
+
+
+                            <td>
+
+                                <span class="priority medium">
+                                    Medium
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="assignment auto">
+                                    <i class="fa-solid fa-robot"></i>
+                                    Auto
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="status pending">
+                                    Pending
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <a href="complaint-details.html"
+                                   class="action-btn">
+
+                                    View
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- COMPLAINT 4 -->
+
+                        <tr>
+
+                            <td>
+                                <strong>
+                                    UPPCL26090004
+                                </strong>
+                            </td>
+
+
+                            <td>
+                                Cable Fault
+                            </td>
+
+
+                            <td>
+                                Marris Road
+                            </td>
+
+
+                            <td>
+                                04 Sep 2026
+                            </td>
+
+
+                            <td>
+
+                                <span class="priority medium">
+                                    Medium
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="assignment manual">
+                                    <i class="fa-solid fa-user-tie"></i>
+                                    Executive Engineer
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="status progress">
+                                    In Progress
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <a href="complaint-details.html"
+                                   class="action-btn">
+
+                                    View
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- COMPLAINT 5 -->
+
+                        <tr>
+
+                            <td>
+                                <strong>
+                                    UPPCL26090005
+                                </strong>
+                            </td>
+
+
+                            <td>
+                                Meter Complaint
+                            </td>
+
+
+                            <td>
+                                Civil Lines
+                            </td>
+
+
+                            <td>
+                                04 Sep 2026
+                            </td>
+
+
+                            <td>
+
+                                <span class="priority low">
+                                    Low
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="assignment auto">
+                                    <i class="fa-solid fa-robot"></i>
+                                    Auto
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="status completed">
+                                    Resolved
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <a href="complaint-details.html"
+                                   class="action-btn">
+
+                                    View
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= ASSIGNMENT INFORMATION ================= -->
+
+        <div class="content-card">
+
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>Complaint Assignment System</h2>
+
+                    <p>
+                        Complaints can reach a JE through automatic
+                        area-based assignment or SDO / Executive Engineer assignment.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="assignment-info">
+
+
+                <div class="assignment-step">
+
+                    <div class="workflow-icon">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                    </div>
+
+                    <strong>
+                        Location Identified
+                    </strong>
+
+                    <span>
+                        System identifies complaint area
+                    </span>
+
+                </div>
+
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+
+                <div class="assignment-step">
+
+                    <div class="workflow-icon">
+
+                        <i class="fa-solid fa-robot"></i>
+
+                    </div>
+
+                    <strong>
+                        Automatic Assignment
+                    </strong>
+
+                    <span>
+                        Responsible JE is identified
+                    </span>
+
+                </div>
+
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+
+                <div class="assignment-step">
+
+                    <div class="workflow-icon">
+
+                        <i class="fa-solid fa-user-tie"></i>
+
+                    </div>
+
+                    <strong>
+                        SDO / Executive Engineer Assignment
+                    </strong>
+
+                    <span>
+                        Officer can manually assign task
+                    </span>
+
+                </div>
+
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+
+                <div class="assignment-step">
+
+                    <div class="workflow-icon">
+
+                        <i class="fa-solid fa-list-check"></i>
+
+                    </div>
+
+                    <strong>
+                        JE Task
+                    </strong>
+
+                    <span>
+                        Task appears in assigned tasks
+                    </span>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+    </main>
+
+</div>
+
+
+<script src="js/script.js"></script>
+
+
+<script>
+
+function toggleFilters() {
+
+    const filter = document.getElementById("filterSection");
+
+    if (filter.style.display === "none" || filter.style.display === "") {
+
+        filter.style.display = "flex";
+
+    } else {
+
+        filter.style.display = "none";
+
+    }
+
+}
+
+</script>
+
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+</html>

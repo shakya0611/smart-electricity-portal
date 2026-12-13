@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Settings | Admin Console – Smart Electricity Portal</title>
+<link rel="stylesheet" href="../shared/theme.css">
+<link rel="stylesheet" href="css/admin.css">
+<link rel="stylesheet" href="../shared/portal.css">
+<script src="../shared/auth.js" data-require="ADMIN"></script>
+    <link rel="stylesheet" href="../shared/admin-workspace.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17.5" cy="8.5" r="2.5"/><path d="M17 14c2.7.2 4.5 2 4.5 5"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></symbol><symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><path d="M12 16.5v.5"/></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h10"/><path d="M18 6h2"/><circle cx="16" cy="6" r="2"/><path d="M4 12h2"/><path d="M10 12h10"/><circle cx="8" cy="12" r="2"/><path d="M4 18h10"/><path d="M18 18h2"/><circle cx="16" cy="18" r="2"/></symbol><symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5V3h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol><symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M18 9a4 4 0 0 1 0 6"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></symbol><symbol id="i-printer" viewBox="0 0 24 24"><path d="M7 9V3h10v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 14h10v7H7z"/></symbol><symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V4h10v17"/><path d="M14 9h6v12"/><path d="M8 8h2M8 12h2M8 16h2"/></symbol></defs></svg>
+<header class="top-header">
+  <div class="header-left">
+    <button class="menu-toggle" data-menu type="button" aria-label="Menu"><svg class="ic " aria-hidden="true"><use href="#i-menu"/></svg></button>
+    <div class="logo"><svg class="ic " aria-hidden="true"><use href="#i-zap"/></svg></div>
+    <div class="portal-title"><h2>UPPCL Admin Console</h2><p>Uttar Pradesh Power Corporation Limited</p></div>
+  </div>
+  <div class="header-right">
+    <button class="notification-btn" type="button" aria-label="Notifications"><svg class="ic " aria-hidden="true"><use href="#i-bell"/></svg><span>5</span></button>
+    <div class="officer-profile"><div class="profile-icon">AD</div>
+      <div><strong>Welcome, Administrator</strong><small>System Admin</small></div></div>
+  </div>
+</header>
+<div class="dashboard-container">
+<aside class="sidebar">
+  <div class="sidebar-title">Admin Console</div>
+  <nav class="sidebar-menu">
+<a href="index.html"><svg class="ic " aria-hidden="true"><use href="#i-home"/></svg><span>Dashboard</span></a>
+<a href="users.html"><svg class="ic " aria-hidden="true"><use href="#i-users"/></svg><span>Users & Officers</span><b>12</b></a>
+<a href="complaints.html"><svg class="ic " aria-hidden="true"><use href="#i-alert"/></svg><span>All Complaints</span><b>86</b></a>
+<a href="districts.html"><svg class="ic " aria-hidden="true"><use href="#i-map"/></svg><span>Districts</span></a>
+<a href="notices.html"><svg class="ic " aria-hidden="true"><use href="#i-megaphone"/></svg><span>Notices</span></a>
+<a href="reports.html"><svg class="ic " aria-hidden="true"><use href="#i-chart"/></svg><span>Reports</span></a>
+<a href="settings.html" class="active"><svg class="ic " aria-hidden="true"><use href="#i-sliders"/></svg><span>Settings</span></a>
+<a href="logout.html"><svg class="ic " aria-hidden="true"><use href="#i-logout"/></svg><span>Logout</span></a>
+  </nav>
+  <div class="sidebar-label">Switch Portal</div>
+  <nav class="sidebar-menu sidebar-switch">
+<a href="../frontend/index.html"><svg class="ic " aria-hidden="true"><use href="#i-home"/></svg><span>Citizen Portal</span></a>
+<a href="../officer-portal/index.html"><svg class="ic " aria-hidden="true"><use href="#i-user"/></svg><span>Junior Engineer Portal</span></a>
+<a href="../upper-officer-portal/index.html"><svg class="ic " aria-hidden="true"><use href="#i-users"/></svg><span>Sub Divisional Officer</span></a>
+<a href="../xen/xen-dashboard.html"><svg class="ic " aria-hidden="true"><use href="#i-shield"/></svg><span>Executive Engineer Portal</span></a>
+  </nav>
+  <div class="help-box"><strong>System Support</strong><span>1912</span></div>
+</aside>
+<main class="main-content">
+<div class="page-head">
+  <div><h1>Settings</h1><p>Your profile, security and system preferences.</p></div>
+  
+</div>
+<section class="grid-eq">
+  <div class="card"><div class="card-header"><div><h2>Profile</h2><p>Administrator account</p></div></div>
+    <form class="card-body" data-demo="Profile updated"><div class="form-grid">
+      <div class="field"><label for="p-name">Full name</label><input id="p-name" value="Sunita Yadav"></div>
+      <div class="field"><label for="p-role">Role</label><input id="p-role" value="System Administrator" readonly></div>
+      <div class="field"><label for="p-mail">Email</label><input id="p-mail" type="email" value="admin@uppcl.org"></div>
+      <div class="field"><label for="p-ph">Phone</label><input id="p-ph" value="9415000101"></div>
+    </div><div class="form-actions"><button class="primary-btn" type="submit">Save Profile</button></div></form></div>
+  <div class="card"><div class="card-header"><div><h2>Change Password</h2><p>Use at least 8 characters</p></div></div>
+    <form class="card-body" data-demo="Password updated"><div class="form-grid">
+      <div class="field full"><label for="pw-old">Current password</label><input id="pw-old" type="password" required></div>
+      <div class="field"><label for="pw-new">New password</label><input id="pw-new" type="password" minlength="8" required></div>
+      <div class="field"><label for="pw-cnf">Confirm password</label><input id="pw-cnf" type="password" minlength="8" required></div>
+    </div><div class="form-actions"><button class="primary-btn" type="submit">Update Password</button></div></form></div>
+</section>
+<section class="card stack"><div class="card-header"><div><h2>System Preferences</h2><p>Applies to all portals</p></div>
+  <button class="primary-btn" data-save-settings type="button">Save Settings</button></div>
+  <div class="card-body">
+    <div class="setting-row"><div><strong>SMS alerts to citizens</strong><small>Send complaint status updates by SMS</small></div><label class="switch"><input type="checkbox" checked aria-label="SMS alerts to citizens"><span></span></label></div>
+    <div class="setting-row"><div><strong>Auto-escalation</strong><small>Escalate to SDO if a complaint is not acted on within 24 hours</small></div><label class="switch"><input type="checkbox" checked aria-label="Auto-escalation"><span></span></label></div>
+    <div class="setting-row"><div><strong>Email daily summary</strong><small>Send the admin a daily performance email</small></div><label class="switch"><input type="checkbox"  aria-label="Email daily summary"><span></span></label></div>
+    <div class="setting-row"><div><strong>Maintenance mode</strong><small>Show a maintenance banner on the citizen portal</small></div><label class="switch"><input type="checkbox"  aria-label="Maintenance mode"><span></span></label></div>
+  </div></section>
+<section class="card stack" id="audit"><div class="card-header"><div><h2>Audit Log</h2><p>Recent administrative actions</p></div></div>
+  <div class="table-wrap"><table><thead><tr><th>Time</th><th>User</th><th>Action</th><th>Details</th></tr></thead><tbody><tr><td>10 Sep 2026, 09:12</td><td>Sunita Yadav</td><td><strong>Published notice</strong></td><td>Planned Power Shutdown – Aligarh City</td></tr><tr><td>10 Sep 2026, 08:47</td><td>Sunita Yadav</td><td><strong>Deactivated user</strong></td><td>USR-1005 · P. Singh</td></tr><tr><td>09 Sep 2026, 17:30</td><td>Anil Gupta</td><td><strong>Reassigned complaint</strong></td><td>UPPCL26090017 → Neha Verma</td></tr><tr><td>09 Sep 2026, 15:05</td><td>Sunita Yadav</td><td><strong>Added sub-station</strong></td><td>Delhi Gate 33/11 kV</td></tr><tr><td>09 Sep 2026, 11:20</td><td>Sunita Yadav</td><td><strong>Exported report</strong></td><td>District-wise performance</td></tr><tr><td>08 Sep 2026, 16:42</td><td>Sunita Yadav</td><td><strong>Changed setting</strong></td><td>Auto-escalation window → 24 h</td></tr></tbody></table></div></section>
+</main>
+<footer class="dashboard-footer"><p>© 2026 Smart Electricity Portal · Uttar Pradesh Power Corporation Limited · Helpline <strong>1912</strong></p></footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/admin.js"></script>
+    <script src="../shared/admin-portal.js"></script>
+</body>
+</html>

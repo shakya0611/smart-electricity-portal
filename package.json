@@ -1,0 +1,9 @@
+{
+  "name": "smart-electricity-portal",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node backend/server.js",
+    "test:e2e": "playwright test tests/e2e-deployment.spec.js"
+  }
+}

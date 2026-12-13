@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Notices | Sub Divisional Officer Portal</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in SDO (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="SDO"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="top-header">
+
+        <div class="header-left">
+
+            <div class="logo-box">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <div>
+                <h1>UPPCL Sub Divisional Officer Portal</h1>
+                <p>Electricity Complaint & Task Management System</p>
+            </div>
+
+        </div>
+
+
+        <div class="header-right">
+
+            <div class="notification">
+                <i class="fa-regular fa-bell"></i>
+                <span>4</span>
+            </div>
+
+            <div class="officer-profile">
+
+                <div class="profile-icon">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+
+                <div>
+                    <strong>Welcome, Sub Divisional Officer</strong>
+                    <small>Sub Divisional Officer (SDO)</small>
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+
+        <div class="sidebar-title">
+            <i class="fa-solid fa-gauge-high"></i>
+            SUB DIVISIONAL OFFICER PORTAL
+        </div>
+
+
+        <nav>
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="complaints.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                <span>Complaints</span>
+                <b class="menu-badge">32</b>
+            </a>
+
+            <a href="tasks.html">
+                <i class="fa-solid fa-list-check"></i>
+                <span>Task Monitoring</span>
+                <b class="menu-badge">18</b>
+            </a>
+
+            <a href="assign-task.html">
+                <i class="fa-solid fa-user-plus"></i>
+                <span>Assign Task</span>
+            </a>
+
+            <a href="officers.html">
+                <i class="fa-solid fa-users"></i>
+                <span>Officers / JE</span>
+            </a>
+
+            <a href="escalations.html">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <span>Escalations</span>
+                <b class="menu-badge">6</b>
+            </a>
+
+            <a href="reports.html">
+                <i class="fa-solid fa-chart-column"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="notices.html" class="active">
+                <i class="fa-solid fa-bullhorn"></i>
+                <span>Notices</span>
+            </a>
+
+            <a href="profile.html">
+    <i class="fa-solid fa-user-tie"></i>
+    <span>Profile</span>
+</a>
+
+            <a href="../frontend/index.html">
+                <i class="fa-solid fa-globe"></i>
+                <span>Citizen Portal</span>
+            </a>
+
+        </nav>
+
+
+        <!-- HELP DESK -->
+
+        <div class="help-box">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <div>
+                <strong>OFFICER HELP DESK</strong>
+                <span>1912</span>
+            </div>
+
+        </div>
+
+
+        <!-- LOGOUT -->
+
+        <a href="../frontend/login.html?logout=1" class="logout">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Logout
+
+        </a>
+
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-content">
+
+
+        <!-- PAGE HEADING -->
+
+        <div class="page-heading">
+
+            <div>
+
+                <h2>Notices & Announcements</h2>
+
+                <p>
+                    View important departmental notices, electricity
+                    alerts, maintenance information and official instructions.
+                </p>
+
+            </div>
+
+
+            <div class="dashboard-date">
+
+                <i class="fa-regular fa-calendar"></i>
+
+                05 September 2026
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= NOTICE SUMMARY ================= -->
+
+        <div class="notice-summary">
+
+
+            <div class="notice-summary-card">
+
+                <div class="notice-summary-icon">
+
+                    <i class="fa-solid fa-bullhorn"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>12</strong>
+
+                    <span>Total Notices</span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="notice-summary-card">
+
+                <div class="notice-summary-icon">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>8</strong>
+
+                    <span>Active Notices</span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="notice-summary-card">
+
+                <div class="notice-summary-icon">
+
+                    <i class="fa-solid fa-clock"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>2</strong>
+
+                    <span>Expiring Soon</span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="notice-summary-card">
+
+                <div class="notice-summary-icon">
+
+                    <i class="fa-solid fa-file-circle-check"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>2</strong>
+
+                    <span>Expired</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= NOTICE ACTION BAR ================= -->
+
+        <div class="notice-action-bar">
+
+            <div>
+
+                <h3>Department Notices</h3>
+
+                <p>
+                    Important information for officers and field staff.
+                </p>
+
+            </div>
+
+
+            <button class="add-notice-btn">
+
+                <i class="fa-solid fa-plus"></i>
+
+                Add Notice
+
+            </button>
+
+        </div>
+
+
+
+        <!-- ================= FILTER ================= -->
+
+        <div class="notice-filter-card">
+
+
+            <div class="notice-filter-grid">
+
+
+                <div class="notice-filter-group">
+
+                    <label>Search Notice</label>
+
+                    <input
+                        type="text"
+                        placeholder="Search by title or notice ID">
+
+                </div>
+
+
+
+                <div class="notice-filter-group">
+
+                    <label>Notice Type</label>
+
+                    <select>
+
+                        <option>All Types</option>
+
+                        <option>Power Outage</option>
+
+                        <option>Maintenance</option>
+
+                        <option>Emergency</option>
+
+                        <option>Department Instruction</option>
+
+                        <option>Safety Alert</option>
+
+                        <option>Circular</option>
+
+                    </select>
+
+                </div>
+
+
+
+                <div class="notice-filter-group">
+
+                    <label>Status</label>
+
+                    <select>
+
+                        <option>All Status</option>
+
+                        <option>Active</option>
+
+                        <option>Expiring Soon</option>
+
+                        <option>Expired</option>
+
+                    </select>
+
+                </div>
+
+
+
+                <div class="notice-filter-group">
+
+                    <label>Area</label>
+
+                    <select>
+
+                        <option>All Areas</option>
+
+                        <option>Aligarh City</option>
+
+                        <option>Ramghat Road</option>
+
+                        <option>Gandhi Park</option>
+
+                        <option>Quarsi</option>
+
+                        <option>Junction Road</option>
+
+                    </select>
+
+                </div>
+
+
+
+                <button class="notice-filter-btn">
+
+                    <i class="fa-solid fa-filter"></i>
+
+                    Apply
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= NOTICE LIST ================= -->
+
+        <div class="notice-list">
+
+
+            <!-- NOTICE 1 -->
+
+            <div class="notice-card">
+
+                <div class="notice-type-icon outage">
+
+                    <i class="fa-solid fa-power-off"></i>
+
+                </div>
+
+
+                <div class="notice-content">
+
+                    <div class="notice-top">
+
+                        <span class="notice-type">
+                            Power Outage
+                        </span>
+
+                        <span class="notice-status active">
+                            Active
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        Scheduled Power Shutdown in Ramghat Road Area
+                    </h3>
+
+
+                    <p>
+                        Power supply will remain temporarily unavailable
+                        due to scheduled maintenance work on the distribution
+                        network.
+                    </p>
+
+
+                    <div class="notice-meta">
+
+                        <span>
+                            <i class="fa-regular fa-calendar"></i>
+                            05 Sep 2026
+                        </span>
+
+                        <span>
+                            <i class="fa-regular fa-clock"></i>
+                            10:00 AM – 02:00 PM
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Ramghat Road
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="notice-action">
+
+                    <a href="#" class="notice-view-btn">
+
+                        <i class="fa-solid fa-eye"></i>
+
+                        View
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- NOTICE 2 -->
+
+            <div class="notice-card">
+
+                <div class="notice-type-icon maintenance">
+
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                </div>
+
+
+                <div class="notice-content">
+
+                    <div class="notice-top">
+
+                        <span class="notice-type">
+                            Maintenance
+                        </span>
+
+                        <span class="notice-status active">
+                            Active
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        Distribution Transformer Maintenance Schedule
+                    </h3>
+
+
+                    <p>
+                        Field teams are instructed to complete preventive
+                        maintenance of identified distribution transformers
+                        according to the approved schedule.
+                    </p>
+
+
+                    <div class="notice-meta">
+
+                        <span>
+                            <i class="fa-regular fa-calendar"></i>
+                            04 Sep 2026
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Aligarh City
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-user-tie"></i>
+                            For JE / Field Staff
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="notice-action">
+
+                    <a href="#" class="notice-view-btn">
+
+                        <i class="fa-solid fa-eye"></i>
+
+                        View
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- NOTICE 3 -->
+
+            <div class="notice-card">
+
+                <div class="notice-type-icon emergency">
+
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+
+                </div>
+
+
+                <div class="notice-content">
+
+                    <div class="notice-top">
+
+                        <span class="notice-type">
+                            Emergency Alert
+                        </span>
+
+                        <span class="notice-status active">
+                            Active
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        Emergency Safety Instructions for Field Staff
+                    </h3>
+
+
+                    <p>
+                        All field personnel must follow electrical safety
+                        procedures while attending faults, damaged poles,
+                        exposed wires and transformer-related complaints.
+                    </p>
+
+
+                    <div class="notice-meta">
+
+                        <span>
+                            <i class="fa-regular fa-calendar"></i>
+                            03 Sep 2026
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-shield-halved"></i>
+                            Safety Alert
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            All Areas
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="notice-action">
+
+                    <a href="#" class="notice-view-btn">
+
+                        <i class="fa-solid fa-eye"></i>
+
+                        View
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- NOTICE 4 -->
+
+            <div class="notice-card">
+
+                <div class="notice-type-icon circular">
+
+                    <i class="fa-solid fa-file-lines"></i>
+
+                </div>
+
+
+                <div class="notice-content">
+
+                    <div class="notice-top">
+
+                        <span class="notice-type">
+                            Circular
+                        </span>
+
+                        <span class="notice-status active">
+                            Active
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        Instructions for Timely Complaint Resolution
+                    </h3>
+
+
+                    <p>
+                        Officers are directed to monitor pending complaints
+                        and ensure that assigned field tasks are completed
+                        within the prescribed timeline.
+                    </p>
+
+
+                    <div class="notice-meta">
+
+                        <span>
+                            <i class="fa-regular fa-calendar"></i>
+                            02 Sep 2026
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-user-tie"></i>
+                            SDO / Executive Engineer
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            All Divisions
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="notice-action">
+
+                    <a href="#" class="notice-view-btn">
+
+                        <i class="fa-solid fa-eye"></i>
+
+                        View
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- NOTICE 5 -->
+
+            <div class="notice-card">
+
+                <div class="notice-type-icon instruction">
+
+                    <i class="fa-solid fa-clipboard-list"></i>
+
+                </div>
+
+
+                <div class="notice-content">
+
+                    <div class="notice-top">
+
+                        <span class="notice-type">
+                            Department Instruction
+                        </span>
+
+                        <span class="notice-status expiring">
+                            Expiring Soon
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        Field Verification and Proof Upload Instructions
+                    </h3>
+
+
+                    <p>
+                        Junior Engineers must upload field photographs,
+                        location details and completion remarks before
+                        submitting a task for verification.
+                    </p>
+
+
+                    <div class="notice-meta">
+
+                        <span>
+                            <i class="fa-regular fa-calendar"></i>
+                            01 Sep 2026
+                        </span>
+
+                        <span>
+                            <i class="fa-regular fa-calendar-xmark"></i>
+                            Expires: 07 Sep 2026
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            All Areas
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="notice-action">
+
+                    <a href="#" class="notice-view-btn">
+
+                        <i class="fa-solid fa-eye"></i>
+
+                        View
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- NOTICE 6 -->
+
+            <div class="notice-card">
+
+                <div class="notice-type-icon expired">
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                </div>
+
+
+                <div class="notice-content">
+
+                    <div class="notice-top">
+
+                        <span class="notice-type">
+                            Maintenance
+                        </span>
+
+                        <span class="notice-status expired">
+                            Expired
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        Planned Maintenance – Quarsi Distribution Area
+                    </h3>
+
+
+                    <p>
+                        Scheduled maintenance activity for the Quarsi
+                        distribution network has been completed.
+                    </p>
+
+
+                    <div class="notice-meta">
+
+                        <span>
+                            <i class="fa-regular fa-calendar"></i>
+                            28 Aug 2026
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Quarsi
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Completed
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="notice-action">
+
+                    <a href="#" class="notice-view-btn">
+
+                        <i class="fa-solid fa-eye"></i>
+
+                        View
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= NOTICE WORKFLOW ================= -->
+
+        <div class="notice-workflow">
+
+            <div class="notice-workflow-header">
+
+                <h3>Notice Management Workflow</h3>
+
+                <p>
+                    Official notices can be created, reviewed and published
+                    according to officer authorization.
+                </p>
+
+            </div>
+
+
+            <div class="notice-flow">
+
+
+                <div class="notice-flow-step">
+
+                    <i class="fa-solid fa-pen-to-square"></i>
+
+                    <strong>Create Notice</strong>
+
+                    <span>
+                        Officer prepares notice
+                        information.
+                    </span>
+
+                </div>
+
+
+                <div class="notice-flow-arrow">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </div>
+
+
+                <div class="notice-flow-step">
+
+                    <i class="fa-solid fa-user-check"></i>
+
+                    <strong>Review</strong>
+
+                    <span>
+                        Authorized officer
+                        verifies the notice.
+                    </span>
+
+                </div>
+
+
+                <div class="notice-flow-arrow">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </div>
+
+
+                <div class="notice-flow-step">
+
+                    <i class="fa-solid fa-bullhorn"></i>
+
+                    <strong>Publish</strong>
+
+                    <span>
+                        Notice becomes visible
+                        to relevant users.
+                    </span>
+
+                </div>
+
+
+                <div class="notice-flow-arrow">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </div>
+
+
+                <div class="notice-flow-step">
+
+                    <i class="fa-solid fa-clock"></i>
+
+                    <strong>Expiry</strong>
+
+                    <span>
+                        Notice automatically
+                        becomes expired.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="dashboard-footer">
+
+            <span>
+                © 2026 Smart Electricity Citizen Portal
+            </span>
+
+            <span>
+                Officer Task & Complaint Management System
+            </span>
+
+        </footer>
+
+
+    </main>
+    <script src="js/script.js"></script>
+    <script src="../shared/officer-notices.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+</html>

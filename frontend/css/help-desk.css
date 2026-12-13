@@ -1,0 +1,1351 @@
+/* ========================================
+   ROOT
+======================================== */
+
+:root {
+    --navy: #061b3a;
+    --navy2: #08294f;
+    --blue: #1556a8;
+    --gold: #f6a800;
+    --green: #139447;
+    --red: #df3434;
+
+    --text: #11284b;
+    --muted: #61718c;
+    --line: #e3e8ef;
+
+    --white: #ffffff;
+    --background: #f4f7fb;
+
+    --shadow: 0 8px 25px rgba(12, 34, 62, 0.08);
+
+    --font: Arial, Helvetica, sans-serif;
+}
+
+
+/* ========================================
+   RESET
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    margin: 0;
+
+    font-family: var(--font);
+
+    color: var(--text);
+
+    background: var(--background);
+
+    line-height: 1.5;
+}
+
+
+a {
+    text-decoration: none;
+
+    color: inherit;
+}
+
+
+/* ========================================
+   GOVERNMENT BAR
+======================================== */
+
+.gov-bar {
+    min-height: 42px;
+
+    padding: 0 4%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background: var(--navy);
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 600;
+}
+
+
+.gov-links {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+.gov-links a:hover {
+    color: #ffd36a;
+}
+
+
+.gov-links button {
+    border: none;
+
+    background: none;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+
+/* ========================================
+   BRAND HEADER
+======================================== */
+
+.brand-header {
+    min-height: 125px;
+
+    padding: 20px 4%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background: white;
+}
+
+
+.brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+}
+
+
+.seal {
+    width: 82px;
+
+    height: 82px;
+
+    display: grid;
+
+    place-items: center;
+
+    border: 3px solid #777;
+
+    border-radius: 50%;
+
+    background: #fafafa;
+
+    font-size: 40px;
+}
+
+
+.brand h1 {
+    margin: 0;
+
+    color: var(--navy);
+
+    font-size: 31px;
+}
+
+
+.brand h2 {
+    margin: 5px 0;
+
+    color: #1b3151;
+
+    font-size: 20px;
+}
+
+
+.brand p {
+    margin: 0;
+
+    color: #64728a;
+}
+
+
+.helpline {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    text-align: right;
+}
+
+
+.phone-icon {
+    font-size: 38px;
+}
+
+
+.helpline small,
+.helpline strong,
+.helpline span {
+    display: block;
+}
+
+
+.helpline strong {
+    color: var(--gold);
+
+    font-size: 34px;
+}
+
+
+.helpline span {
+    font-size: 13px;
+}
+
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+.main-nav {
+    background: var(--navy2);
+
+    color: white;
+}
+
+
+.nav-inner {
+    max-width: 1400px;
+
+    margin: auto;
+
+    display: flex;
+
+    justify-content: center;
+}
+
+
+.nav-inner a {
+    padding: 17px 21px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+
+.nav-inner a:hover,
+.nav-inner a.active {
+    background: var(--gold);
+
+    color: #111;
+}
+
+
+/* ========================================
+   HERO
+======================================== */
+
+.help-hero {
+    background:
+        linear-gradient(
+            135deg,
+            #061b3a,
+            #0c4f99
+        );
+
+    color: white;
+}
+
+
+.help-hero-content {
+    max-width: 1250px;
+
+    min-height: 420px;
+
+    margin: auto;
+
+    padding: 65px 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 50px;
+}
+
+
+.help-hero-text {
+    max-width: 680px;
+}
+
+
+.hero-label {
+    display: inline-block;
+
+    padding: 8px 14px;
+
+    border-radius: 5px;
+
+    background: var(--gold);
+
+    color: var(--navy);
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+
+.help-hero-text h2 {
+    margin: 20px 0 15px;
+
+    font-size: 48px;
+
+    line-height: 1.15;
+}
+
+
+.help-hero-text p {
+    color: #d9e7f6;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+}
+
+
+.hero-buttons {
+    margin-top: 28px;
+
+    display: flex;
+
+    gap: 15px;
+}
+
+
+.primary-btn,
+.outline-btn {
+    padding: 14px 22px;
+
+    border-radius: 7px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+.primary-btn {
+    background: var(--gold);
+
+    color: #111;
+}
+
+
+.primary-btn:hover {
+    background: #ffd15c;
+
+    transform: translateY(-3px);
+}
+
+
+.outline-btn {
+    border: 2px solid white;
+}
+
+
+.outline-btn:hover {
+    background: white;
+
+    color: var(--navy);
+}
+
+
+/* ========================================
+   SUPPORT HERO CARD
+======================================== */
+
+.hero-support-card {
+    width: 370px;
+
+    padding: 30px;
+
+    border-radius: 14px;
+
+    background: white;
+
+    color: var(--text);
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+
+.hero-support-card h3 {
+    margin-top: 0;
+
+    color: var(--navy);
+
+    font-size: 22px;
+}
+
+
+.support-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+.support-item > span {
+    width: 50px;
+
+    height: 50px;
+
+    display: grid;
+
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: #e8f0fb;
+
+    font-size: 25px;
+}
+
+
+.support-item strong,
+.support-item small {
+    display: block;
+}
+
+
+.support-item small {
+    margin-top: 4px;
+
+    color: var(--muted);
+
+    font-size: 12px;
+}
+
+
+.support-number {
+    margin: 25px 0 10px;
+
+    color: var(--gold);
+
+    font-size: 42px;
+
+    font-weight: bold;
+}
+
+
+.hero-support-card p {
+    margin-bottom: 0;
+
+    color: var(--muted);
+
+    font-size: 13px;
+}
+
+
+/* ========================================
+   SECTION HEADING
+======================================== */
+
+.section-heading {
+    max-width: 750px;
+
+    margin: 0 auto 45px;
+
+    text-align: center;
+}
+
+
+.section-label {
+    display: inline-block;
+
+    padding: 7px 13px;
+
+    border-radius: 5px;
+
+    background: #fff1cf;
+
+    color: #a96600;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+
+.section-heading h2,
+.faq-heading h2 {
+    margin: 15px 0 10px;
+
+    color: var(--navy);
+
+    font-size: 34px;
+}
+
+
+.section-heading p,
+.faq-heading p {
+    margin: 0;
+
+    color: var(--muted);
+
+    font-size: 16px;
+}
+
+
+/* ========================================
+   QUICK HELP
+======================================== */
+
+.quick-help-section {
+    padding: 70px 20px;
+}
+
+
+.help-grid {
+    max-width: 1250px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 22px;
+}
+
+
+.help-card {
+    padding: 30px;
+
+    background: white;
+
+    border: 1px solid var(--line);
+
+    border-radius: 12px;
+
+    box-shadow: var(--shadow);
+
+    transition: 0.3s;
+}
+
+
+.help-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 15px 30px rgba(12, 34, 62, 0.15);
+}
+
+
+.help-icon {
+    width: 60px;
+
+    height: 60px;
+
+    display: grid;
+
+    place-items: center;
+
+    border-radius: 12px;
+
+    font-size: 27px;
+}
+
+
+.yellow-icon {
+    background: #fff2cc;
+}
+
+
+.blue-icon {
+    background: #e4edff;
+}
+
+
+.green-icon {
+    background: #e3f6e8;
+}
+
+
+.orange-icon {
+    background: #fff0df;
+}
+
+
+.purple-icon {
+    background: #eee7ff;
+}
+
+
+.red-icon {
+    background: #ffe3e3;
+}
+
+
+.help-card h3 {
+    margin: 20px 0 10px;
+
+    color: var(--navy);
+
+    font-size: 20px;
+}
+
+
+.help-card p {
+    margin: 0 0 20px;
+
+    color: var(--muted);
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+.help-card span:last-child {
+    color: var(--blue);
+
+    font-size: 14px;
+
+    font-weight: bold;
+}
+
+
+/* ========================================
+   FAQ
+======================================== */
+
+.faq-section {
+    padding: 70px 20px;
+
+    background: #edf3fa;
+}
+
+
+.faq-container {
+    max-width: 900px;
+
+    margin: auto;
+}
+
+
+.faq-heading {
+    margin-bottom: 35px;
+
+    text-align: center;
+}
+
+
+.faq-list {
+    display: grid;
+
+    gap: 14px;
+}
+
+
+.faq-list details {
+    padding: 18px 22px;
+
+    background: white;
+
+    border: 1px solid var(--line);
+
+    border-radius: 8px;
+
+    box-shadow: 0 4px 15px rgba(12, 34, 62, 0.05);
+}
+
+
+.faq-list summary {
+    color: var(--navy);
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    font-size: 16px;
+}
+
+
+.faq-list p {
+    margin: 15px 0 5px;
+
+    color: var(--muted);
+
+    line-height: 1.7;
+
+    font-size: 14px;
+}
+
+
+/* ========================================
+   EMERGENCY
+======================================== */
+
+.emergency-section {
+    padding: 60px 20px;
+}
+
+
+.emergency-box {
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 30px;
+
+    display: grid;
+
+    grid-template-columns: 70px 1fr auto;
+
+    align-items: center;
+
+    gap: 20px;
+
+    background: #fff5e0;
+
+    border-left: 6px solid var(--gold);
+
+    border-radius: 10px;
+
+    box-shadow: var(--shadow);
+}
+
+
+.emergency-icon {
+    width: 60px;
+
+    height: 60px;
+
+    display: grid;
+
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: #ffe1a0;
+
+    font-size: 30px;
+}
+
+
+.emergency-box h2 {
+    margin: 0 0 8px;
+
+    color: #6d4700;
+}
+
+
+.emergency-box p {
+    margin: 0;
+
+    color: #725f38;
+
+    font-size: 14px;
+}
+
+
+.emergency-btn {
+    padding: 15px 24px;
+
+    border-radius: 7px;
+
+    background: var(--red);
+
+    color: white;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+.emergency-btn:hover {
+    background: #b91f1f;
+
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   COMPLAINT ASSISTANCE
+======================================== */
+
+.complaint-assistance {
+    padding: 70px 20px;
+
+    background: white;
+}
+
+
+.assistance-content {
+    max-width: 1150px;
+
+    margin: auto;
+
+    padding: 45px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 40px;
+
+    border-radius: 14px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #061b3a,
+            #0d3e78
+        );
+
+    color: white;
+}
+
+
+.assistance-content h2 {
+    margin: 15px 0 10px;
+
+    font-size: 30px;
+}
+
+
+.assistance-content p {
+    margin: 0;
+
+    max-width: 650px;
+
+    color: #d7e4f3;
+}
+
+
+.assistance-buttons {
+    display: flex;
+
+    gap: 15px;
+
+    flex-shrink: 0;
+}
+
+
+.assistance-buttons a {
+    padding: 14px 20px;
+
+    border-radius: 7px;
+
+    background: var(--gold);
+
+    color: #111;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+.assistance-buttons a:last-child {
+    border: 2px solid white;
+
+    background: transparent;
+
+    color: white;
+}
+
+
+.assistance-buttons a:hover {
+    transform: translateY(-3px);
+}
+
+
+/* ========================================
+   CONTACT
+======================================== */
+
+.contact-section {
+    padding: 70px 20px;
+
+    background: #f4f7fb;
+}
+
+
+.contact-grid {
+    max-width: 1150px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 22px;
+}
+
+
+.contact-card {
+    padding: 32px;
+
+    background: white;
+
+    border: 1px solid var(--line);
+
+    border-radius: 12px;
+
+    text-align: center;
+
+    box-shadow: var(--shadow);
+}
+
+
+.contact-icon {
+    width: 65px;
+
+    height: 65px;
+
+    margin: 0 auto 18px;
+
+    display: grid;
+
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: #e8f0fb;
+
+    font-size: 28px;
+}
+
+
+.contact-card h3 {
+    margin: 0 0 12px;
+
+    color: var(--navy);
+}
+
+
+.contact-card strong {
+    display: block;
+
+    color: var(--blue);
+
+    font-size: 18px;
+
+    word-break: break-word;
+}
+
+
+.contact-card p {
+    min-height: 65px;
+
+    color: var(--muted);
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+.contact-card a {
+    display: inline-block;
+
+    padding: 11px 18px;
+
+    border-radius: 6px;
+
+    background: var(--blue);
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: bold;
+}
+
+
+.contact-card a:hover {
+    background: var(--navy);
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    background: var(--navy);
+
+    color: white;
+}
+
+
+.footer-main {
+    max-width: 1300px;
+
+    margin: auto;
+
+    padding: 45px 4%;
+
+    display: grid;
+
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+
+    gap: 30px;
+}
+
+
+.footer-brand {
+    display: flex;
+
+    gap: 15px;
+}
+
+
+.footer-seal {
+    width: 60px;
+
+    height: 60px;
+
+    display: grid;
+
+    place-items: center;
+
+    flex-shrink: 0;
+
+    border: 2px solid #ccd6e4;
+
+    border-radius: 50%;
+
+    font-size: 28px;
+}
+
+
+.footer-brand h3 {
+    margin: 0 0 8px;
+}
+
+
+.footer-brand p {
+    color: #d4ddeb;
+
+    font-size: 13px;
+}
+
+
+.footer-brand strong {
+    color: var(--gold);
+
+    font-size: 13px;
+}
+
+
+.footer-col {
+    padding-left: 22px;
+
+    border-left: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+.footer-col h4 {
+    margin-top: 0;
+}
+
+
+.footer-col a,
+.footer-col p {
+    display: block;
+
+    margin: 10px 0;
+
+    color: #d9e2ef;
+
+    font-size: 13px;
+}
+
+
+.footer-col a:hover {
+    color: var(--gold);
+}
+
+
+.footer-helpline {
+    display: block;
+
+    color: var(--gold);
+
+    font-size: 30px;
+}
+
+
+.dial-btn {
+    display: inline-block !important;
+
+    padding: 9px 16px;
+
+    border: 1px solid var(--gold);
+
+    border-radius: 6px;
+
+    color: white !important;
+}
+
+
+.dial-btn:hover {
+    background: var(--gold);
+
+    color: var(--navy) !important;
+}
+
+
+.footer-bottom {
+    padding: 18px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+
+    color: #c9d3e1;
+
+    text-align: center;
+
+    font-size: 12px;
+}
+
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .nav-inner {
+        justify-content: flex-start;
+
+        overflow-x: auto;
+    }
+
+
+    .help-hero-content {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .hero-support-card {
+        width: 100%;
+
+        max-width: 650px;
+    }
+
+
+    .help-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    .assistance-content {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 700px) {
+
+    .gov-bar {
+        display: none;
+    }
+
+
+    .brand-header {
+        padding: 15px;
+    }
+
+
+    .brand {
+        gap: 10px;
+    }
+
+
+    .brand h1 {
+        font-size: 22px;
+    }
+
+
+    .brand h2 {
+        font-size: 14px;
+    }
+
+
+    .brand p {
+        font-size: 11px;
+    }
+
+
+    .seal {
+        width: 58px;
+
+        height: 58px;
+
+        font-size: 28px;
+    }
+
+
+    .helpline {
+        display: none;
+    }
+
+
+    .help-hero-content {
+        padding: 45px 20px;
+    }
+
+
+    .help-hero-text h2 {
+        font-size: 36px;
+    }
+
+
+    .hero-buttons {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .help-grid {
+        grid-template-columns: 1fr;
+
+        padding: 0 12px;
+    }
+
+
+    .quick-help-section {
+        padding: 50px 12px;
+    }
+
+
+    .faq-section {
+        padding: 50px 12px;
+    }
+
+
+    .faq-list details {
+        padding: 16px;
+    }
+
+
+    .emergency-box {
+        margin: 0 12px;
+
+        grid-template-columns: 1fr;
+
+        text-align: center;
+    }
+
+
+    .emergency-icon {
+        margin: auto;
+    }
+
+
+    .emergency-btn {
+        justify-self: center;
+    }
+
+
+    .complaint-assistance {
+        padding: 50px 12px;
+    }
+
+
+    .assistance-content {
+        padding: 28px;
+    }
+
+
+    .assistance-content h2 {
+        font-size: 25px;
+    }
+
+
+    .assistance-buttons {
+        width: 100%;
+
+        flex-direction: column;
+    }
+
+
+    .assistance-buttons a {
+        width: 100%;
+
+        text-align: center;
+    }
+
+
+    .contact-section {
+        padding: 50px 12px;
+    }
+
+
+    .footer-main {
+        grid-template-columns: 1fr;
+
+        padding: 35px 20px;
+    }
+
+
+    .footer-col {
+        padding: 20px 0 0;
+
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+
+        border-left: none;
+    }
+
+}

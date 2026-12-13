@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>All Complaints | Admin Console – Smart Electricity Portal</title>
+<link rel="stylesheet" href="../shared/theme.css">
+<link rel="stylesheet" href="css/admin.css">
+<link rel="stylesheet" href="../shared/portal.css">
+<script src="../shared/auth.js" data-require="ADMIN"></script>
+    <link rel="stylesheet" href="../shared/admin-workspace.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17.5" cy="8.5" r="2.5"/><path d="M17 14c2.7.2 4.5 2 4.5 5"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></symbol><symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><path d="M12 16.5v.5"/></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h10"/><path d="M18 6h2"/><circle cx="16" cy="6" r="2"/><path d="M4 12h2"/><path d="M10 12h10"/><circle cx="8" cy="12" r="2"/><path d="M4 18h10"/><path d="M18 18h2"/><circle cx="16" cy="18" r="2"/></symbol><symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5V3h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol><symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M18 9a4 4 0 0 1 0 6"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></symbol><symbol id="i-printer" viewBox="0 0 24 24"><path d="M7 9V3h10v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 14h10v7H7z"/></symbol><symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V4h10v17"/><path d="M14 9h6v12"/><path d="M8 8h2M8 12h2M8 16h2"/></symbol></defs></svg>
+<header class="top-header">
+  <div class="header-left">
+    <button class="menu-toggle" data-menu type="button" aria-label="Menu"><svg class="ic " aria-hidden="true"><use href="#i-menu"/></svg></button>
+    <div class="logo"><svg class="ic " aria-hidden="true"><use href="#i-zap"/></svg></div>
+    <div class="portal-title"><h2>UPPCL Admin Console</h2><p>Uttar Pradesh Power Corporation Limited</p></div>
+  </div>
+  <div class="header-right">
+    <button class="notification-btn" type="button" aria-label="Notifications"><svg class="ic " aria-hidden="true"><use href="#i-bell"/></svg><span>5</span></button>
+    <div class="officer-profile"><div class="profile-icon">AD</div>
+      <div><strong>Welcome, Administrator</strong><small>System Admin</small></div></div>
+  </div>
+</header>
+<div class="dashboard-container">
+<aside class="sidebar">
+  <div class="sidebar-title">Admin Console</div>
+  <nav class="sidebar-menu">
+<a href="index.html"><svg class="ic " aria-hidden="true"><use href="#i-home"/></svg><span>Dashboard</span></a>
+<a href="users.html"><svg class="ic " aria-hidden="true"><use href="#i-users"/></svg><span>Users & Officers</span><b>12</b></a>
+<a href="complaints.html" class="active"><svg class="ic " aria-hidden="true"><use href="#i-alert"/></svg><span>All Complaints</span><b>86</b></a>
+<a href="districts.html"><svg class="ic " aria-hidden="true"><use href="#i-map"/></svg><span>Districts</span></a>
+<a href="notices.html"><svg class="ic " aria-hidden="true"><use href="#i-megaphone"/></svg><span>Notices</span></a>
+<a href="reports.html"><svg class="ic " aria-hidden="true"><use href="#i-chart"/></svg><span>Reports</span></a>
+<a href="settings.html"><svg class="ic " aria-hidden="true"><use href="#i-sliders"/></svg><span>Settings</span></a>
+<a href="logout.html"><svg class="ic " aria-hidden="true"><use href="#i-logout"/></svg><span>Logout</span></a>
+  </nav>
+  <div class="sidebar-label">Switch Portal</div>
+  <nav class="sidebar-menu sidebar-switch">
+<a href="../frontend/index.html"><svg class="ic " aria-hidden="true"><use href="#i-home"/></svg><span>Citizen Portal</span></a>
+<a href="../officer-portal/index.html"><svg class="ic " aria-hidden="true"><use href="#i-user"/></svg><span>Junior Engineer Portal</span></a>
+<a href="../upper-officer-portal/index.html"><svg class="ic " aria-hidden="true"><use href="#i-users"/></svg><span>Sub Divisional Officer</span></a>
+<a href="../xen/xen-dashboard.html"><svg class="ic " aria-hidden="true"><use href="#i-shield"/></svg><span>Executive Engineer Portal</span></a>
+  </nav>
+  <div class="help-box"><strong>System Support</strong><span>1912</span></div>
+</aside>
+<main class="main-content">
+<div class="page-head">
+  <div><h1>All Complaints</h1><p>Every complaint in the system. Open one to change its status or reassign it.</p></div>
+  <div class="head-actions"><button class="ghost-btn" data-export="complaints-table" type="button"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-download"/></svg> Export CSV</button></div>
+</div>
+<section class="stats-grid">
+  <div class="card stat-card"><div><p class="label">Total</p><p class="value">1,248</p><p class="note">All time</p></div>
+<div class="stat-icon blue"><svg class="ic " aria-hidden="true"><use href="#i-alert"/></svg></div></div>
+  <div class="card stat-card"><div><p class="label">Pending</p><p class="value">86</p><p class="note">Awaiting action</p></div>
+<div class="stat-icon amber"><svg class="ic " aria-hidden="true"><use href="#i-clock"/></svg></div></div>
+  <div class="card stat-card"><div><p class="label">Resolved</p><p class="value">1,014</p><p class="note">81% resolution</p></div>
+<div class="stat-icon green"><svg class="ic " aria-hidden="true"><use href="#i-check"/></svg></div></div>
+  <div class="card stat-card"><div><p class="label">Escalated</p><p class="value">18</p><p class="note">Need Executive Engineer review</p></div>
+<div class="stat-icon red"><svg class="ic " aria-hidden="true"><use href="#i-shield"/></svg></div></div>
+</section>
+<section class="card stack">
+  <div class="toolbar">
+    <div class="search-box"><svg class="ic " aria-hidden="true"><use href="#i-search"/></svg><input type="search" placeholder="Search ID, area, officer…" data-search="complaints-table"></div>
+    <select data-filter="complaints-table" data-col="5" aria-label="Status"><option value="">All status</option><option>Pending</option><option>In Progress</option><option>Resolved</option><option>Escalated</option></select>
+    <select data-filter="complaints-table" data-col="4" aria-label="Priority"><option value="">All priority</option><option>High</option><option>Medium</option><option>Low</option></select>
+    <select data-filter="complaints-table" data-col="3" aria-label="District"><option value="">All districts</option><option>Aligarh</option><option>Hathras</option><option>Agra</option><option>Mathura</option><option>Firozabad</option></select>
+    <button class="ghost-btn" data-reset-filters="complaints-table" type="button">Reset</button>
+  </div>
+  <div class="result-count" data-count="complaints-table"></div>
+  <div class="table-wrap"><table id="complaints-table"><thead><tr><th>Complaint ID</th><th>Issue</th><th>Area</th><th>District</th><th>Priority</th><th>Status</th><th>Assigned To</th><th>Date</th><th data-noexport>Action</th></tr></thead>
+  <tbody>
+<tr><td><strong>UPPCL26090021</strong></td><td>Transformer Fault</td><td>Ramghat Road</td><td>Aligarh</td><td><span class="priority high">High</span></td><td><span class="status pending">Pending</span></td><td>Rajesh Kumar</td><td>05 Sep 2026</td><td><button class="table-btn primary-btn" data-view type="button"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-eye"/></svg> View</button></td></tr>
+<tr><td><strong>UPPCL26090020</strong></td><td>Power Outage</td><td>Sasni Gate</td><td>Hathras</td><td><span class="priority medium">Medium</span></td><td><span class="status in-progress">In Progress</span></td><td>Amit Singh</td><td>05 Sep 2026</td><td><button class="table-btn primary-btn" data-view type="button"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-eye"/></svg> View</button></td></tr>
+<tr><td><strong>UPPCL26090019</strong></td><td>Damaged Pole</td><td>Quarsi</td><td>Aligarh</td><td><span class="priority high">High</span></td><td><span class="status in-progress">In Progress</span></td><td>Mohit Sharma</td><td>04 Sep 2026</td><td><button class="table-btn primary-btn" data-view type="button"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-eye"/></svg> View</button></td></tr>
+<tr><td><strong>UPPCL26090018</strong></td><td>Voltage Fluctuation</td><td>Gandhi Park</td><td>Aligarh</td><td><span class="priority low">Low</span></td><td><span class="status resolved">Resolved</span></td><td>Vikash Kumar</td><td>04 Sep 2026</td><td><button class="table-btn primary-btn" data-view type="button"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-eye"/></svg> View</button></td></tr>
+<tr><td><strong>UPPCL26090017</strong></td><td>Line Fault</td><td>Sikandra Road</td><td>Agra</td><td><span class="priority high">High</span></td><td><span class="status escalated">Escalated</span></td><td>Neha Verma</td><td>03 Sep 2026</td><td><button class="table-btn primary-btn" data-view type="button"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-eye"/></svg> View</button></td></tr>
+<tr><td><strong>UPPCL26090016</strong></td><td>Meter Issue</td><td>Civil Lines</td><td>Mathura</td><td><span class="priority low">Low</span></td><td><span class="status resolved">Resolved</span></td><td>Suresh Yadav</td><td>03 Sep 2026</td><td><button class="table-btn primary-btn" data-view type="button"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-eye"/></svg> View</button></td></tr>
+<tr><td><strong>UPPCL26090015</strong></td><td>Street Light Fault</td><td>Station Road</td><td>Firozabad</td><td><span class="priority low">Low</span></td><td><span class="status pending">Pending</span></td><td>Unassigned</td><td>02 Sep 2026</td><td><button class="table-btn primary-btn" data-view type="button"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-eye"/></svg> View</button></td></tr>
+<tr><td><strong>UPPCL26090014</strong></td><td>Transformer Fault</td><td>Delhi Gate</td><td>Aligarh</td><td><span class="priority high">High</span></td><td><span class="status in-progress">In Progress</span></td><td>Rajesh Kumar</td><td>02 Sep 2026</td><td><button class="table-btn primary-btn" data-view type="button"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-eye"/></svg> View</button></td></tr>
+<tr><td><strong>UPPCL26090013</strong></td><td>Power Outage</td><td>Mathura Road</td><td>Hathras</td><td><span class="priority medium">Medium</span></td><td><span class="status resolved">Resolved</span></td><td>Amit Singh</td><td>01 Sep 2026</td><td><button class="table-btn primary-btn" data-view type="button"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-eye"/></svg> View</button></td></tr>
+<tr><td><strong>UPPCL26090012</strong></td><td>Damaged Pole</td><td>Fatehabad Road</td><td>Agra</td><td><span class="priority medium">Medium</span></td><td><span class="status pending">Pending</span></td><td>Neha Verma</td><td>01 Sep 2026</td><td><button class="table-btn primary-btn" data-view type="button"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-eye"/></svg> View</button></td></tr>
+<tr><td><strong>UPPCL26090011</strong></td><td>Line Fault</td><td>Krishna Nagar</td><td>Mathura</td><td><span class="priority high">High</span></td><td><span class="status escalated">Escalated</span></td><td>Suresh Yadav</td><td>31 Aug 2026</td><td><button class="table-btn primary-btn" data-view type="button"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-eye"/></svg> View</button></td></tr>
+<tr><td><strong>UPPCL26090010</strong></td><td>Voltage Fluctuation</td><td>Ramghat Road</td><td>Aligarh</td><td><span class="priority medium">Medium</span></td><td><span class="status resolved">Resolved</span></td><td>Mohit Sharma</td><td>31 Aug 2026</td><td><button class="table-btn primary-btn" data-view type="button"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-eye"/></svg> View</button></td></tr>
+<tr><td><strong>UPPCL26090009</strong></td><td>Meter Issue</td><td>Bank Colony</td><td>Firozabad</td><td><span class="priority low">Low</span></td><td><span class="status in-progress">In Progress</span></td><td>Unassigned</td><td>30 Aug 2026</td><td><button class="table-btn primary-btn" data-view type="button"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-eye"/></svg> View</button></td></tr>
+<tr><td><strong>UPPCL26090008</strong></td><td>Power Outage</td><td>Quarsi</td><td>Aligarh</td><td><span class="priority high">High</span></td><td><span class="status resolved">Resolved</span></td><td>Vikash Kumar</td><td>30 Aug 2026</td><td><button class="table-btn primary-btn" data-view type="button"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-eye"/></svg> View</button></td></tr>
+<tr class="empty-row" hidden><td colspan="9">No complaints match your filters.</td></tr>
+  </tbody></table></div>
+</section>
+</main>
+<footer class="dashboard-footer"><p>© 2026 Smart Electricity Portal · Uttar Pradesh Power Corporation Limited · Helpline <strong>1912</strong></p></footer>
+</div>
+<div class="modal-backdrop" id="complaint-modal"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="cm-t">
+  <div class="modal-head"><h2 id="cm-t">Complaint <span id="cm-id"></span></h2><button class="modal-close" data-close type="button" aria-label="Close"><svg class="ic " aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <div class="modal-body">
+    <dl class="detail-grid">
+      <div><dt>Issue</dt><dd id="cm-type"></dd></div><div><dt>Area</dt><dd id="cm-location"></dd></div>
+      <div><dt>District</dt><dd id="cm-district"></dd></div><div><dt>Priority</dt><dd id="cm-priority"></dd></div>
+      <div><dt>Reported On</dt><dd id="cm-date"></dd></div>
+    </dl>
+    <div class="form-grid">
+      <div class="field"><label for="cm-status">Status</label><select id="cm-status"><option>Pending</option><option>In Progress</option><option>Resolved</option><option>Escalated</option></select></div>
+      <div class="field"><label for="cm-assign">Assign to JE</label><select id="cm-assign"><option value="">Unassigned</option><option>Rajesh Kumar</option><option>Amit Singh</option><option>Mohit Sharma</option><option>Vikash Kumar</option><option>Neha Verma</option><option>Suresh Yadav</option></select></div>
+      <div class="field full"><label for="cm-remarks">Admin remarks</label><textarea id="cm-remarks" placeholder="Optional note for the officer…"></textarea></div>
+    </div>
+  </div>
+  <div class="modal-foot"><button class="secondary-btn" data-close type="button">Cancel</button><button class="primary-btn" data-save-complaint type="button">Save Changes</button></div>
+</div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/admin.js"></script>
+    <script src="../shared/admin-portal.js"></script>
+</body>
+</html>

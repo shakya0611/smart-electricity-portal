@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Executive Engineer | Officer Performance</title>
+
+    <!-- Common XEN CSS - we will create this later -->
+    <link rel="stylesheet" href="css/xen.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in EE (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="EE"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+<div class="xen-container">
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="xen-sidebar">
+
+        <div class="xen-logo">
+            <h2>⚡ Executive Engineer Portal</h2>
+            <p>Electricity Department</p>
+        </div>
+
+        <ul class="xen-menu">
+
+            <li>
+                <a href="xen-dashboard.html">
+                    <span class="menu-icon">▣</span>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-performance.html" class="active">
+                    <span class="menu-icon">◉</span>
+                    <span>Officer Performance</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-complaints.html">
+                    <span class="menu-icon">▤</span>
+                    <span>High-Level Complaints</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-notices.html">
+                    <span class="menu-icon">▧</span>
+                    <span>District Notices</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-dashboard.html#notifications">
+                    <span class="menu-icon">🔔</span>
+                    <span>Notifications</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-profile.html">
+                    <span class="menu-icon">👤</span>
+                    <span>Profile</span>
+                </a>
+            </li>
+            <li>
+                <a href="../frontend/index.html">
+                    <span class="menu-icon">🌐</span>
+                    <span>Citizen Portal</span>
+                </a>
+            </li>
+            <li>
+                <a href="../frontend/login.html?logout=1">
+                    <span class="menu-icon">🚪</span>
+                    <span>Logout</span>
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- ================= MAIN ================= -->
+    <main class="xen-main">
+
+        <!-- HEADER -->
+        <header class="xen-header">
+
+            <div class="header-left">
+                <h1>Officer Performance</h1>
+                <p>Monitor SDO and JE performance across the division</p>
+            </div>
+
+            <div class="header-right">
+
+                <div class="notification">
+                    🔔
+                    <span class="notification-badge">3</span>
+                </div>
+
+                <div class="xen-profile">
+
+                    <div class="profile-avatar">
+                        XE
+                    </div>
+
+                    <div class="profile-info">
+                        <strong>Executive Engineer</strong>
+                        <span>Electricity Division</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= CONTENT ================= -->
+        <section class="xen-content">
+
+            <!-- PAGE INTRO -->
+            <div class="welcome-box">
+
+                <h2>Officer Performance Overview</h2>
+
+                <p>
+                    Review the performance of SDOs and JEs based on
+                    complaint resolution, pending work and response time.
+                </p>
+
+            </div>
+
+
+            <!-- ================= SUMMARY ================= -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+                        <h3>Total SDOs</h3>
+                        <div class="stat-number">08</div>
+                        <p>Under this division</p>
+                    </div>
+
+                    <div class="stat-icon">
+                        👨‍💼
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+                        <h3>Total JEs</h3>
+                        <div class="stat-number">32</div>
+                        <p>Field officers</p>
+                    </div>
+
+                    <div class="stat-icon">
+                        👷
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+                        <h3>Average Resolution</h3>
+                        <div class="stat-number">91%</div>
+                        <p>Division performance</p>
+                    </div>
+
+                    <div class="stat-icon">
+                        📈
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+                        <h3>Overdue Cases</h3>
+                        <div class="stat-number">12</div>
+                        <p>Needs attention</p>
+                    </div>
+
+                    <div class="stat-icon">
+                        ⚠️
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= SDO PERFORMANCE ================= -->
+            <div class="dashboard-card">
+
+                <div class="card-header">
+
+                    <h3>SDO Performance</h3>
+
+                    <select class="performance-filter">
+                        <option>This Month</option>
+                        <option>Last Month</option>
+                        <option>Last 3 Months</option>
+                    </select>
+
+                </div>
+
+
+                <div class="card-body">
+
+                    <div class="table-wrapper">
+
+                        <table class="xen-table">
+
+                            <thead>
+                                <tr>
+                                    <th>SDO</th>
+                                    <th>Sub-Division</th>
+                                    <th>Total Complaints</th>
+                                    <th>Resolved</th>
+                                    <th>Pending</th>
+                                    <th>Performance</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td><strong>R. Sharma</strong></td>
+                                    <td>City Sub-Division</td>
+                                    <td>248</td>
+                                    <td>232</td>
+                                    <td>16</td>
+                                    <td>94%</td>
+                                    <td>
+                                        <span class="status status-resolved">
+                                            Good
+                                        </span>
+                                    </td>
+                                </tr>
+
+
+                                <tr>
+                                    <td><strong>A. Kumar</strong></td>
+                                    <td>Rural Sub-Division</td>
+                                    <td>216</td>
+                                    <td>193</td>
+                                    <td>23</td>
+                                    <td>89%</td>
+                                    <td>
+                                        <span class="status status-progress">
+                                            Satisfactory
+                                        </span>
+                                    </td>
+                                </tr>
+
+
+                                <tr>
+                                    <td><strong>P. Singh</strong></td>
+                                    <td>Industrial Area</td>
+                                    <td>185</td>
+                                    <td>177</td>
+                                    <td>8</td>
+                                    <td>96%</td>
+                                    <td>
+                                        <span class="status status-resolved">
+                                            Excellent
+                                        </span>
+                                    </td>
+                                </tr>
+
+
+                                <tr>
+                                    <td><strong>S. Verma</strong></td>
+                                    <td>North Sub-Division</td>
+                                    <td>203</td>
+                                    <td>171</td>
+                                    <td>32</td>
+                                    <td>84%</td>
+                                    <td>
+                                        <span class="status status-pending">
+                                            Needs Attention
+                                        </span>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= JE PERFORMANCE ================= -->
+            <div class="dashboard-card" style="margin-top: 20px;">
+
+                <div class="card-header">
+
+                    <h3>JE Performance</h3>
+
+                    <select class="performance-filter">
+                        <option>All SDOs</option>
+                        <option>City Sub-Division</option>
+                        <option>Rural Sub-Division</option>
+                        <option>Industrial Area</option>
+                    </select>
+
+                </div>
+
+
+                <div class="card-body">
+
+                    <div class="table-wrapper">
+
+                        <table class="xen-table">
+
+                            <thead>
+
+                                <tr>
+                                    <th>JE</th>
+                                    <th>Assigned Area</th>
+                                    <th>Complaints</th>
+                                    <th>Resolved</th>
+                                    <th>Pending</th>
+                                    <th>Avg. Response</th>
+                                    <th>Performance</th>
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody>
+
+                                <tr>
+                                    <td><strong>V. Singh</strong></td>
+                                    <td>Ward 12–18</td>
+                                    <td>84</td>
+                                    <td>81</td>
+                                    <td>3</td>
+                                    <td>2.4 hrs</td>
+                                    <td>96%</td>
+                                </tr>
+
+
+                                <tr>
+                                    <td><strong>A. Yadav</strong></td>
+                                    <td>Ward 19–24</td>
+                                    <td>76</td>
+                                    <td>69</td>
+                                    <td>7</td>
+                                    <td>3.1 hrs</td>
+                                    <td>91%</td>
+                                </tr>
+
+
+                                <tr>
+                                    <td><strong>M. Khan</strong></td>
+                                    <td>Rural Zone 4</td>
+                                    <td>91</td>
+                                    <td>78</td>
+                                    <td>13</td>
+                                    <td>4.7 hrs</td>
+                                    <td>86%</td>
+                                </tr>
+
+
+                                <tr>
+                                    <td><strong>R. Gupta</strong></td>
+                                    <td>Industrial Zone</td>
+                                    <td>68</td>
+                                    <td>67</td>
+                                    <td>1</td>
+                                    <td>1.9 hrs</td>
+                                    <td>98%</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= PERFORMANCE NOTE ================= -->
+            <div class="alert-item warning" style="margin-top: 20px;">
+
+                <strong>Performance Attention Required</strong>
+
+                <p>
+                    Some officers have higher pending and overdue complaints.
+                    Executive Engineer can review these cases and ask the concerned SDO
+                    for an update.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="xen-footer">
+            © 2026 Electricity Department • Executive Engineer Portal
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- JavaScript - we will create this later -->
+<script src="js/xen.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+</html>

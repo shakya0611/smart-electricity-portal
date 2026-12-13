@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Junior Engineer Profile | UPPCL Junior Engineer Portal</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in JE (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="JE"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header class="top-header">
+
+    <div class="header-left">
+
+        <div class="logo">
+            <i class="fa-solid fa-bolt"></i>
+        </div>
+
+        <div class="portal-title">
+            <h2>UPPCL Junior Engineer Portal</h2>
+            <p>Uttar Pradesh Power Corporation Limited</p>
+        </div>
+
+    </div>
+
+    <div class="header-right">
+
+        <button class="notification-btn">
+            <i class="fa-regular fa-bell"></i>
+            <span>3</span>
+        </button>
+
+        <div class="officer-profile">
+
+            <div class="profile-icon">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div class="profile-text">
+                <strong>Welcome, Junior Engineer</strong>
+                <small>Junior Engineer (JE)</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     DASHBOARD LAYOUT
+========================================================= -->
+
+<div class="dashboard-container">
+
+
+    <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-title">
+            <i class="fa-solid fa-gauge-high"></i>
+            JUNIOR ENGINEER PORTAL
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="complaints.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                <span>My Complaints</span>
+                <b>32</b>
+            </a>
+
+            <a href="assigned-tasks.html">
+                <i class="fa-solid fa-list-check"></i>
+                <span>Assigned Tasks</span>
+                <b>12</b>
+            </a>
+
+            <a href="in-progress.html">
+                <i class="fa-solid fa-spinner"></i>
+                <span>In Progress</span>
+                <b>18</b>
+            </a>
+
+            <a href="resolved.html">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Resolved</span>
+                <b>78</b>
+            </a>
+
+            <a href="escalation.html">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <span>Escalations</span>
+                <b>3</b>
+            </a>
+
+            <a href="field-update.html">
+                <i class="fa-solid fa-camera"></i>
+                <span>Field Updates</span>
+            </a>
+
+            <a href="reports.html">
+                <i class="fa-solid fa-chart-column"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="notices.html">
+                <i class="fa-solid fa-bullhorn"></i>
+                <span>Notices</span>
+            </a>
+
+            <!-- ACTIVE PROFILE -->
+
+            <a href="profile.html" class="active">
+                <i class="fa-solid fa-user"></i>
+                <span>Profile</span>
+            </a>
+
+            <a href="../frontend/index.html">
+                <i class="fa-solid fa-globe"></i>
+                <span>Citizen Portal</span>
+            </a>
+            <a href="logout.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </a>
+
+        </nav>
+
+
+        <!-- HELP DESK -->
+
+        <div class="help-desk">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <div>
+                <strong>Help Desk</strong>
+                <p>1912</p>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main class="main-content">
+
+
+        <!-- PAGE HEADER -->
+
+        <div class="dashboard-header">
+
+            <div>
+
+                <h1>Junior Engineer Profile</h1>
+
+                <p>
+                    View and manage your official officer information
+                </p>
+
+            </div>
+
+            <div class="date-box">
+
+                <i class="fa-regular fa-calendar"></i>
+                05 September 2026
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             PROFILE OVERVIEW
+        ================================================== -->
+
+        <div class="content-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>Profile Information</h2>
+
+                    <p>
+                        Official details associated with your UPPCL officer account
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="task-details-body">
+
+
+                <!-- PROFILE HEADER -->
+
+                <div class="citizen-section">
+
+                    <div class="citizen-avatar">
+
+                        <i class="fa-solid fa-user"></i>
+
+                    </div>
+
+
+                    <div class="citizen-details">
+
+                        <strong>Rajesh Kumar</strong>
+
+                        <span>
+                            Junior Engineer (JE) • UPPCL
+                        </span>
+
+                    </div>
+
+
+                    <div class="citizen-contact">
+
+                        <span>Employee ID</span>
+
+                        <strong>JE-ALIG-1024</strong>
+
+                    </div>
+
+                </div>
+
+
+                <br>
+
+
+                <!-- PROFILE DETAILS -->
+
+                <div class="task-detail-grid">
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            <i class="fa-solid fa-id-card"></i>
+                            Employee ID
+                        </span>
+
+                        <strong>
+                            JE-ALIG-1024
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            <i class="fa-solid fa-user-tie"></i>
+                            Designation
+                        </span>
+
+                        <strong>
+                            Junior Engineer
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            <i class="fa-solid fa-building"></i>
+                            Department
+                        </span>
+
+                        <strong>
+                            UPPCL
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Account Status
+                        </span>
+
+                        <strong>
+                            Active
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            <i class="fa-solid fa-phone"></i>
+                            Mobile Number
+                        </span>
+
+                        <strong>
+                            +91 XXXXX XXXXX
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            <i class="fa-solid fa-envelope"></i>
+                            Official Email
+                        </span>
+
+                        <strong>
+                            officer@uppcl.org
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            District
+                        </span>
+
+                        <strong>
+                            Aligarh
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            <i class="fa-solid fa-map"></i>
+                            Division
+                        </span>
+
+                        <strong>
+                            Aligarh Division
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            <i class="fa-solid fa-sitemap"></i>
+                            Sub-Division
+                        </span>
+
+                        <strong>
+                            Quarsi Sub-Division
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            <i class="fa-solid fa-bolt"></i>
+                            Service Area
+                        </span>
+
+                        <strong>
+                            Quarsi Area
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            <i class="fa-solid fa-calendar"></i>
+                            Joining Date
+                        </span>
+
+                        <strong>
+                            15 July 2022
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            <i class="fa-solid fa-user-shield"></i>
+                            Role
+                        </span>
+
+                        <strong>
+                            Field Engineer
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             CONTACT INFORMATION
+        ================================================== -->
+
+        <div class="content-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>Contact Information</h2>
+
+                    <p>
+                        Official communication details
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-address-book"></i>
+
+            </div>
+
+
+            <div class="task-details-body">
+
+                <div class="detail-information-grid">
+
+
+                    <div>
+
+                        <span>
+                            <i class="fa-solid fa-phone"></i>
+                            Mobile Number
+                        </span>
+
+                        <strong>
+                            +91 XXXXX XXXXX
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            <i class="fa-solid fa-envelope"></i>
+                            Official Email
+                        </span>
+
+                        <strong>
+                            officer@uppcl.org
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            <i class="fa-solid fa-building"></i>
+                            Office
+                        </span>
+
+                        <strong>
+                            UPPCL Aligarh Division
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            <i class="fa-solid fa-headset"></i>
+                            Help Desk
+                        </span>
+
+                        <strong>
+                            1912
+                        </strong>
+
+                    </div>
+
+
+                    <div class="full-detail">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Office Address
+                        </span>
+
+                        <p>
+                            UPPCL Aligarh Division Office,
+                            Aligarh, Uttar Pradesh.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             WORK INFORMATION
+        ================================================== -->
+
+        <div class="content-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>Work Information</h2>
+
+                    <p>
+                        Current responsibilities and assigned area
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="task-details-body">
+
+                <div class="detail-information-grid">
+
+
+                    <div>
+
+                        <span>
+                            <i class="fa-solid fa-list-check"></i>
+                            Assigned Tasks
+                        </span>
+
+                        <strong>
+                            12
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            <i class="fa-solid fa-spinner"></i>
+                            Tasks In Progress
+                        </span>
+
+                        <strong>
+                            4
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Completed Tasks
+                        </span>
+
+                        <strong>
+                            78
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            <i class="fa-solid fa-file-circle-exclamation"></i>
+                            Complaints
+                        </span>
+
+                        <strong>
+                            32
+                        </strong>
+
+                    </div>
+
+
+                    <div class="full-detail">
+
+                        <span>
+                            <i class="fa-solid fa-briefcase"></i>
+                            Responsibilities
+                        </span>
+
+                        <p>
+                            Responsible for handling electricity complaints,
+                            field inspections, fault restoration, damaged
+                            equipment reports, and updating task progress
+                            through the officer portal.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             ACCOUNT SECURITY
+        ================================================== -->
+
+        <div class="content-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>Account & Security</h2>
+
+                    <p>
+                        Manage your Junior Engineer portal account
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+            </div>
+
+
+            <div class="task-details-body">
+
+                <div class="detail-information-grid">
+
+
+                    <div>
+
+                        <span>
+                            <i class="fa-solid fa-lock"></i>
+                            Password
+                        </span>
+
+                        <strong>
+                            ********
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            <i class="fa-solid fa-clock"></i>
+                            Last Login
+                        </span>
+
+                        <strong>
+                            05 Sep 2026, 08:42 AM
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            <i class="fa-solid fa-mobile-screen"></i>
+                            Two-Factor Authentication
+                        </span>
+
+                        <strong>
+                            Enabled
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Account Status
+                        </span>
+
+                        <strong>
+                            Active
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="task-actions">
+
+                    <button class="task-field-btn">
+
+                        <i class="fa-solid fa-key"></i>
+
+                        Change Password
+
+                    </button>
+
+
+                    <button class="task-start-btn">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        Security Settings
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             PROFILE ACTIONS
+        ================================================== -->
+
+        <div class="task-actions-card">
+
+            <div>
+
+                <h3>Profile Management</h3>
+
+                <p>
+                    For changes to official employee information,
+                    contact the concerned department administrator.
+                </p>
+
+            </div>
+
+
+            <div class="task-action-buttons">
+
+                <button class="task-field-btn">
+
+                    <i class="fa-solid fa-pen-to-square"></i>
+
+                    Request Profile Update
+
+                </button>
+
+                <button class="task-escalate-btn">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                    Contact Administrator
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+    </main>
+
+</div>
+
+
+<script src="js/script.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+</html>

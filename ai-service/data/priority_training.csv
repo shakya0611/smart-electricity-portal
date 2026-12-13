@@ -1,0 +1,56 @@
+complaint_type,description,priority
+power_outage,Entire neighborhood has had a complete blackout for six hours,High
+power_outage,Power supply failed across several streets since morning,High
+power_outage,Repeated outage affects the whole residential colony,High
+power_outage,No electricity in our lane after the feeder stopped,High
+power_outage,Intermittent outage affecting many homes for three hours,High
+power_outage,Short local outage in one house for twenty minutes,Low
+power_outage,Brief power interruption at one residence,Low
+power_outage,One home has a temporary supply interruption,Low
+power_outage,Power flickered once and returned immediately,Low
+power_outage,Electricity is unavailable in two nearby houses,Medium
+power_outage,Small section has been without power since evening,Medium
+power_outage,Power supply is unstable for several homes,Medium
+transformer_fault,Transformer is burning with flames beside occupied homes,Critical
+transformer_fault,Transformer exploded and live wires are sparking in the street,Critical
+transformer_fault,Smoke and fire coming from the transformer near a school,Critical
+transformer_fault,Transformer oil is leaking and people report a burning smell,Critical
+transformer_fault,Transformer is making loud bangs and sparks,Critical
+transformer_fault,Transformer stopped working and the whole area lost supply,High
+transformer_fault,Neighborhood transformer has failed with no visible fire,High
+transformer_fault,Transformer hum is louder than usual and supply is weak,Medium
+transformer_fault,Transformer enclosure door is loose but no sparks are visible,Medium
+transformer_fault,Minor noise from transformer with normal electricity supply,Low
+damaged_pole,Electric pole fell across the road with energized wires exposed,Critical
+damaged_pole,Cracked pole leaning over a crowded market and wires are live,Critical
+damaged_pole,Storm damaged pole is touching a building and sparking,Critical
+damaged_pole,Electric pole is leaning dangerously over a busy road,Critical
+damaged_pole,Pole is damaged and several homes have lost electricity,High
+damaged_pole,Concrete pole has a deep crack but remains upright,Medium
+damaged_pole,Small surface crack in pole with no exposed wire,Low
+damaged_pole,Streetlight support pole is slightly bent,Low
+wire_damage,Broken live wire is lying across a busy road,Critical
+wire_damage,Downed power cable is sparking near pedestrians,Critical
+wire_damage,Exposed live wire is hanging low above a school entrance,Critical
+wire_damage,Power line snapped in storm and is touching the ground,Critical
+wire_damage,Frayed cable causes outages for several nearby streets,High
+wire_damage,Electric wire insulation damaged with intermittent supply,Medium
+wire_damage,Small cable cover is cracked with no exposed conductor,Low
+wire_damage,Loose non-live service wire needs inspection,Low
+meter_problem,Meter box is smoking and sparks are visible inside the house,Critical
+meter_problem,Meter sparks when switched on and a burning smell is present,Critical
+meter_problem,Main meter enclosure is hot and melted near the entrance,High
+meter_problem,Electric meter reading display has stopped working,Low
+meter_problem,Meter is recording unusually high consumption,Medium
+meter_problem,Meter seal appears loose but there are no sparks,Low
+power_theft,Open illegal connection has exposed live wires over a public path,Critical
+power_theft,Illegal cable is sparking and hanging over the marketplace,Critical
+power_theft,Suspicious direct connection from pole creates a fire risk,High
+power_theft,Possible meter bypass reported without visible hazard,Medium
+power_theft,Unusual cable connected to the service line requires verification,Low
+other,Live electrical equipment is on fire next to a crowded building,Critical
+other,Person received an electric shock from an exposed utility wire,Critical
+other,Public electrical cabinet is smoking with people nearby,Critical
+other,Several blocks report unsafe voltage and equipment damage,High
+other,Street supply voltage fluctuates for many houses,Medium
+other,Request for inspection of a quiet electrical cabinet,Low

@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sub Divisional Officer Dashboard | Smart Electricity Portal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in SDO (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="SDO"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="top-header">
+
+        <div class="header-left">
+            <div class="electric-logo">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <div>
+                <h1>Smart Electricity Portal</h1>
+                <p>Sub Divisional Officer Monitoring Portal</p>
+            </div>
+        </div>
+
+        <div class="header-right">
+
+            <div class="notification">
+                <i class="fa-solid fa-bell"></i>
+                <span>4</span>
+            </div>
+
+            <div class="officer-profile">
+                <div class="profile-icon">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+
+                <div>
+                    <strong>Welcome, Sub Divisional Officer</strong>
+                    <small>Sub Divisional Officer (SDO)</small>
+                </div>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+
+        <div class="sidebar-title">
+            <i class="fa-solid fa-gauge-high"></i>
+            SUB DIVISIONAL OFFICER PORTAL
+        </div>
+
+        <nav>
+
+            <a href="index.html" class="active">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+
+            <a href="complaints.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                Complaints
+                <span class="menu-badge">32</span>
+            </a>
+
+            <a href="tasks.html">
+                <i class="fa-solid fa-list-check"></i>
+                Task Monitoring
+                <span class="menu-badge">18</span>
+            </a>
+
+            <a href="assign-task.html">
+                <i class="fa-solid fa-user-plus"></i>
+                Assign Task
+            </a>
+
+            <a href="officers.html">
+                <i class="fa-solid fa-users"></i>
+                Officers / JE
+            </a>
+
+            <a href="escalations.html">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                Escalations
+                <span class="menu-badge danger">5</span>
+            </a>
+
+            <a href="reports.html">
+                <i class="fa-solid fa-chart-column"></i>
+                Reports
+            </a>
+
+            <a href="notices.html">
+                <i class="fa-solid fa-bullhorn"></i>
+                Notices
+            </a>
+
+            <a href="profile.html">
+    <i class="fa-solid fa-user-tie"></i>
+    <span>Profile</span>
+</a>
+
+            <a href="../frontend/index.html">
+                <i class="fa-solid fa-globe"></i>
+                Citizen Portal
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="help-box">
+                <i class="fa-solid fa-headset"></i>
+
+                <div>
+                    <strong>Help Desk</strong>
+                    <span>1912</span>
+                </div>
+            </div>
+
+            <a href="../frontend/login.html?logout=1" class="logout">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="main-content">
+
+        <!-- Page Heading -->
+        <section class="page-heading">
+
+            <div>
+                <h2>Sub Divisional Officer Dashboard</h2>
+                <p>
+                    Monitor complaints, tasks, field activities and officer performance.
+                </p>
+            </div>
+
+            <div class="dashboard-date">
+                <i class="fa-regular fa-calendar"></i>
+                <span id="currentDate">Today</span>
+            </div>
+
+        </section>
+
+
+        <!-- ================= STAT CARDS ================= -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+                </div>
+
+                <div>
+                    <h3>128</h3>
+                    <p>Total Complaints</p>
+                    <small>Under your jurisdiction</small>
+                </div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+
+                <div>
+                    <h3>32</h3>
+                    <p>Pending Complaints</p>
+                    <small>Need attention</small>
+                </div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-person-digging"></i>
+                </div>
+
+                <div>
+                    <h3>18</h3>
+                    <p>Tasks In Progress</p>
+                    <small>Currently being handled</small>
+                </div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+
+                <div>
+                    <h3>78</h3>
+                    <p>Resolved</p>
+                    <small>Successfully completed</small>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ================= QUICK ACTIONS ================= -->
+        <section class="quick-actions">
+
+            <div class="section-title">
+                <h3>Quick Actions</h3>
+            </div>
+
+            <div class="action-grid">
+
+                <a href="assign-task.html" class="action-card">
+                    <i class="fa-solid fa-user-plus"></i>
+                    <span>Assign Task</span>
+                    <small>Assign complaint to JE</small>
+                </a>
+
+                <a href="tasks.html" class="action-card">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>Monitor Tasks</span>
+                    <small>Track field progress</small>
+                </a>
+
+                <a href="escalations.html" class="action-card">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    <span>View Escalations</span>
+                    <small>5 cases need attention</small>
+                </a>
+
+                <a href="reports.html" class="action-card">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>View Reports</span>
+                    <small>Performance reports</small>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TWO COLUMN ================= -->
+        <section class="dashboard-columns">
+
+
+            <!-- RECENT COMPLAINTS -->
+            <div class="content-card">
+
+                <div class="card-header">
+
+                    <div>
+                        <h3>Recent Complaints</h3>
+                        <p>Latest complaints under your jurisdiction</p>
+                    </div>
+
+                    <a href="complaints.html">View All</a>
+
+                </div>
+
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Complaint ID</th>
+                                <th>Issue</th>
+                                <th>Area</th>
+                                <th>Priority</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>UPPCL26090021</td>
+                                <td>Transformer Fault</td>
+                                <td>Aligarh</td>
+                                <td>
+                                    <span class="priority high">High</span>
+                                </td>
+                                <td>
+                                    <span class="status pending">Pending</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>UPPCL26090020</td>
+                                <td>Power Outage</td>
+                                <td>Ramghat Road</td>
+                                <td>
+                                    <span class="priority medium">Medium</span>
+                                </td>
+                                <td>
+                                    <span class="status progress">In Progress</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>UPPCL26090019</td>
+                                <td>Damaged Pole</td>
+                                <td>Quarsi</td>
+                                <td>
+                                    <span class="priority high">High</span>
+                                </td>
+                                <td>
+                                    <span class="status progress">In Progress</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>UPPCL26090018</td>
+                                <td>Voltage Fluctuation</td>
+                                <td>Gandhi Park</td>
+                                <td>
+                                    <span class="priority low">Low</span>
+                                </td>
+                                <td>
+                                    <span class="status resolved">Resolved</span>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- TASK MONITORING -->
+            <div class="content-card">
+
+                <div class="card-header">
+
+                    <div>
+                        <h3>Task Monitoring</h3>
+                        <p>Current field activities</p>
+                    </div>
+
+                    <a href="tasks.html">View All</a>
+
+                </div>
+
+
+                <div class="task-list">
+
+                    <div class="task-item">
+
+                        <div class="task-icon">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+
+                        <div class="task-info">
+                            <strong>Transformer Repair</strong>
+                            <span>JE: Rajesh Kumar</span>
+                        </div>
+
+                        <span class="status progress">
+                            In Progress
+                        </span>
+
+                    </div>
+
+
+                    <div class="task-item">
+
+                        <div class="task-icon">
+                            <i class="fa-solid fa-tower-cell"></i>
+                        </div>
+
+                        <div class="task-info">
+                            <strong>Damaged Pole</strong>
+                            <span>JE: Amit Singh</span>
+                        </div>
+
+                        <span class="status pending">
+                            Pending
+                        </span>
+
+                    </div>
+
+
+                    <div class="task-item">
+
+                        <div class="task-icon">
+                            <i class="fa-solid fa-power-off"></i>
+                        </div>
+
+                        <div class="task-info">
+                            <strong>Power Outage</strong>
+                            <span>JE: Mohit Sharma</span>
+                        </div>
+
+                        <span class="status resolved">
+                            Completed
+                        </span>
+
+                    </div>
+
+
+                    <div class="task-item">
+
+                        <div class="task-icon">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+
+                        <div class="task-info">
+                            <strong>Line Fault</strong>
+                            <span>JE: Vikash Kumar</span>
+                        </div>
+
+                        <span class="status escalated">
+                            Escalated
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= OFFICER PERFORMANCE ================= -->
+        <section class="content-card performance-card">
+
+            <div class="card-header">
+
+                <div>
+                    <h3>JE Performance Overview</h3>
+                    <p>Monitor task completion of Junior Engineers</p>
+                </div>
+
+                <a href="officers.html">View Officers</a>
+
+            </div>
+
+
+            <div class="performance-table">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Officer</th>
+                            <th>Designation</th>
+                            <th>Assigned</th>
+                            <th>In Progress</th>
+                            <th>Completed</th>
+                            <th>Performance</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Rajesh Kumar</td>
+                            <td>JE</td>
+                            <td>24</td>
+                            <td>5</td>
+                            <td>19</td>
+                            <td>
+                                <div class="progress-bar">
+                                    <div style="width: 88%;"></div>
+                                </div>
+                                <span>88%</span>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>Amit Singh</td>
+                            <td>JE</td>
+                            <td>21</td>
+                            <td>7</td>
+                            <td>14</td>
+                            <td>
+                                <div class="progress-bar">
+                                    <div style="width: 76%;"></div>
+                                </div>
+                                <span>76%</span>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>Mohit Sharma</td>
+                            <td>JE</td>
+                            <td>19</td>
+                            <td>4</td>
+                            <td>15</td>
+                            <td>
+                                <div class="progress-bar">
+                                    <div style="width: 82%;"></div>
+                                </div>
+                                <span>82%</span>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>Vikash Kumar</td>
+                            <td>JE</td>
+                            <td>17</td>
+                            <td>6</td>
+                            <td>11</td>
+                            <td>
+                                <div class="progress-bar">
+                                    <div style="width: 69%;"></div>
+                                </div>
+                                <span>69%</span>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= WORKFLOW ================= -->
+        <section class="content-card workflow-card">
+
+            <div class="card-header">
+
+                <div>
+                    <h3>Complaint & Task Workflow</h3>
+                    <p>How complaints are monitored and handled</p>
+                </div>
+
+            </div>
+
+
+            <div class="workflow">
+
+                <div class="workflow-step">
+                    <div class="workflow-icon">
+                        <i class="fa-solid fa-file-circle-plus"></i>
+                    </div>
+                    <strong>Complaint</strong>
+                    <span>Citizen reports issue</span>
+                </div>
+
+
+                <div class="workflow-arrow">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+
+
+                <div class="workflow-step">
+                    <div class="workflow-icon">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <strong>Auto Assignment</strong>
+                    <span>System identifies JE</span>
+                </div>
+
+
+                <div class="workflow-arrow">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+
+
+                <div class="workflow-step">
+                    <div class="workflow-icon">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <strong>Officer Review</strong>
+                    <span>SDO / Executive Engineer monitors</span>
+                </div>
+
+
+                <div class="workflow-arrow">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+
+
+                <div class="workflow-step">
+                    <div class="workflow-icon">
+                        <i class="fa-solid fa-person-digging"></i>
+                    </div>
+                    <strong>Field Work</strong>
+                    <span>JE resolves issue</span>
+                </div>
+
+
+                <div class="workflow-arrow">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+
+
+                <div class="workflow-step">
+                    <div class="workflow-icon">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <strong>Resolution</strong>
+                    <span>Complaint closed</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FOOTER ================= -->
+        <footer class="dashboard-footer">
+
+            <p>
+                © 2026 Smart Electricity Citizen Portal |
+                Officer Monitoring System
+            </p>
+
+            <p>
+                Emergency Helpline: <strong>1912</strong>
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <script src="js/script.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+</html>

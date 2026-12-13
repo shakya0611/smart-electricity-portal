@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Monitoring | UPPCL Sub Divisional Officer Portal</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in SDO (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="SDO"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="top-header">
+
+    <div class="header-left">
+        <div class="logo-box">
+            <i class="fa-solid fa-bolt"></i>
+        </div>
+
+        <div>
+            <h1>UPPCL Sub Divisional Officer Portal</h1>
+            <p>Smart Electricity Complaint Management System</p>
+        </div>
+    </div>
+
+    <div class="header-right">
+
+        <div class="notification">
+            <i class="fa-regular fa-bell"></i>
+            <span>5</span>
+        </div>
+
+        <div class="officer-profile">
+            <div class="profile-icon">
+                <i class="fa-solid fa-user-tie"></i>
+            </div>
+
+            <div>
+                <strong>Welcome, Sub Divisional Officer</strong>
+                <small>Sub-Divisional Officer (SDO)</small>
+            </div>
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================= SIDEBAR ================= -->
+<aside class="sidebar">
+
+    <div class="sidebar-title">
+        <i class="fa-solid fa-gauge-high"></i>
+        SUB DIVISIONAL OFFICER PORTAL
+    </div>
+
+    <nav>
+
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            <span>Dashboard</span>
+        </a>
+
+        <a href="complaints.html">
+            <i class="fa-solid fa-file-circle-exclamation"></i>
+            <span>Complaints</span>
+            <span class="menu-badge">32</span>
+        </a>
+
+        <a href="tasks.html" class="active">
+            <i class="fa-solid fa-list-check"></i>
+            <span>Task Monitoring</span>
+            <span class="menu-badge">18</span>
+        </a>
+
+        <a href="assign-task.html">
+            <i class="fa-solid fa-user-plus"></i>
+            <span>Assign Task</span>
+        </a>
+
+        <a href="officers.html">
+            <i class="fa-solid fa-users"></i>
+            <span>Officers / JE</span>
+        </a>
+
+        <a href="escalations.html">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <span>Escalations</span>
+            <span class="menu-badge danger">4</span>
+        </a>
+
+        <a href="reports.html">
+            <i class="fa-solid fa-chart-column"></i>
+            <span>Reports</span>
+        </a>
+
+        <a href="notices.html">
+            <i class="fa-solid fa-bullhorn"></i>
+            <span>Notices</span>
+        </a>
+
+        <div class="sidebar-divider"></div>
+
+        <a href="../frontend/index.html">
+            <i class="fa-solid fa-globe"></i>
+            <span>Citizen Portal</span>
+        </a>
+
+    </nav>
+
+    <div class="help-box">
+        <i class="fa-solid fa-headset"></i>
+
+        <div>
+            <strong>Help Desk</strong>
+            <span>1912</span>
+        </div>
+    </div>
+
+    <a href="../frontend/login.html?logout=1" class="logout">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        Logout
+    </a>
+
+</aside>
+
+
+<!-- ================= MAIN CONTENT ================= -->
+<main class="main-content">
+
+    <!-- Page Heading -->
+    <div class="page-heading">
+
+        <div>
+            <h2>Task Monitoring</h2>
+            <p>Monitor and manage tasks assigned to Junior Engineers</p>
+        </div>
+
+        <div class="heading-actions">
+            <button class="primary-btn">
+                <i class="fa-solid fa-user-plus"></i>
+                Assign Task
+            </button>
+
+            <button class="secondary-btn">
+                <i class="fa-solid fa-rotate"></i>
+                Refresh
+            </button>
+        </div>
+
+    </div>
+
+
+    <!-- ================= SUMMARY CARDS ================= -->
+    <section class="task-summary">
+
+        <div class="summary-card">
+            <div class="summary-icon">
+                <i class="fa-solid fa-list-check"></i>
+            </div>
+
+            <div>
+                <span>Total Tasks</span>
+                <strong>128</strong>
+                <small>All assigned tasks</small>
+            </div>
+        </div>
+
+
+        <div class="summary-card">
+            <div class="summary-icon pending-icon">
+                <i class="fa-regular fa-clock"></i>
+            </div>
+
+            <div>
+                <span>Pending</span>
+                <strong>32</strong>
+                <small>Waiting for action</small>
+            </div>
+        </div>
+
+
+        <div class="summary-card">
+            <div class="summary-icon progress-icon">
+                <i class="fa-solid fa-spinner"></i>
+            </div>
+
+            <div>
+                <span>In Progress</span>
+                <strong>18</strong>
+                <small>Currently being handled</small>
+            </div>
+        </div>
+
+
+        <div class="summary-card">
+            <div class="summary-icon completed-icon">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+
+            <div>
+                <span>Completed</span>
+                <strong>78</strong>
+                <small>Successfully resolved</small>
+            </div>
+        </div>
+
+
+        <div class="summary-card">
+            <div class="summary-icon overdue-icon">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+
+            <div>
+                <span>Overdue</span>
+                <strong>4</strong>
+                <small>Deadline exceeded</small>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ================= FILTER ================= -->
+    <section class="content-card filter-card">
+
+        <div class="card-header">
+            <div>
+                <h3>Filter Tasks</h3>
+                <p>Search and filter tasks by different parameters</p>
+            </div>
+        </div>
+
+
+        <div class="task-filters">
+
+            <div class="filter-group">
+                <label>Search Task</label>
+
+                <div class="input-with-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text"
+                           placeholder="Task ID, complaint ID or location">
+                </div>
+            </div>
+
+
+            <div class="filter-group">
+                <label>Status</label>
+
+                <select>
+                    <option>All Status</option>
+                    <option>Pending</option>
+                    <option>In Progress</option>
+                    <option>Completed</option>
+                    <option>Overdue</option>
+                </select>
+            </div>
+
+
+            <div class="filter-group">
+                <label>Priority</label>
+
+                <select>
+                    <option>All Priority</option>
+                    <option>High</option>
+                    <option>Medium</option>
+                    <option>Low</option>
+                </select>
+            </div>
+
+
+            <div class="filter-group">
+                <label>Assignment Source</label>
+
+                <select>
+                    <option>All Sources</option>
+                    <option>Automatic</option>
+                    <option>SDO</option>
+                    <option>Executive Engineer</option>
+                </select>
+            </div>
+
+
+            <div class="filter-group">
+                <label>Assigned JE</label>
+
+                <select>
+                    <option>All JE</option>
+                    <option>JE - Rajesh Kumar</option>
+                    <option>JE - Amit Sharma</option>
+                    <option>JE - Mohit Singh</option>
+                    <option>JE - Pankaj Kumar</option>
+                </select>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= TASK TABLE ================= -->
+    <section class="content-card">
+
+        <div class="card-header">
+
+            <div>
+                <h3>All Assigned Tasks</h3>
+                <p>Tasks currently under your subdivision</p>
+            </div>
+
+            <span class="task-count">
+                128 Tasks
+            </span>
+
+        </div>
+
+
+        <div class="table-wrapper">
+
+            <table class="task-table">
+
+                <thead>
+                    <tr>
+                        <th>Task ID</th>
+                        <th>Complaint</th>
+                        <th>Task Type</th>
+                        <th>Location</th>
+                        <th>Assigned JE</th>
+                        <th>Source</th>
+                        <th>Priority</th>
+                        <th>Deadline</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+
+                <tbody>
+
+                    <!-- TASK 001 -->
+                    <tr>
+
+                        <td>
+                            <strong>TASK-001</strong>
+                        </td>
+
+                        <td>
+                            <span class="complaint-id">
+                                UPPCL26090001
+                            </span>
+                        </td>
+
+                        <td>
+                            Transformer Fault
+                        </td>
+
+                        <td>
+                            Ramghat Road
+                        </td>
+
+                        <td>
+                            <strong>Rajesh Kumar</strong>
+                            <small class="role-text">JE</small>
+                        </td>
+
+                        <td>
+                            <span class="assignment auto">
+                                <i class="fa-solid fa-robot"></i>
+                                Auto
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="priority high">
+                                High
+                            </span>
+                        </td>
+
+                        <td>
+                            05 Sep 2026
+                        </td>
+
+                        <td>
+                            <span class="status pending">
+                                Pending
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="task-details.html" class="view-btn">
+                                View
+                            </a>
+                        </td>
+
+                    </tr>
+
+
+                    <!-- TASK 002 -->
+                    <tr>
+
+                        <td>
+                            <strong>TASK-002</strong>
+                        </td>
+
+                        <td>
+                            <span class="complaint-id">
+                                UPPCL26090002
+                            </span>
+                        </td>
+
+                        <td>
+                            Damaged Pole
+                        </td>
+
+                        <td>
+                            Sasni Gate
+                        </td>
+
+                        <td>
+                            <strong>Amit Sharma</strong>
+                            <small class="role-text">JE</small>
+                        </td>
+
+                        <td>
+                            <span class="assignment manual">
+                                <i class="fa-solid fa-user-tie"></i>
+                                SDO
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="priority high">
+                                High
+                            </span>
+                        </td>
+
+                        <td>
+                            05 Sep 2026
+                        </td>
+
+                        <td>
+                            <span class="status progress">
+                                In Progress
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="task-details.html" class="view-btn">
+                                View
+                            </a>
+                        </td>
+
+                    </tr>
+
+
+                    <!-- TASK 003 -->
+                    <tr>
+
+                        <td>
+                            <strong>TASK-003</strong>
+                        </td>
+
+                        <td>
+                            <span class="complaint-id">
+                                UPPCL26090003
+                            </span>
+                        </td>
+
+                        <td>
+                            Power Outage
+                        </td>
+
+                        <td>
+                            Quarsi
+                        </td>
+
+                        <td>
+                            <strong>Mohit Singh</strong>
+                            <small class="role-text">JE</small>
+                        </td>
+
+                        <td>
+                            <span class="assignment auto">
+                                <i class="fa-solid fa-robot"></i>
+                                Auto
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="priority medium">
+                                Medium
+                            </span>
+                        </td>
+
+                        <td>
+                            06 Sep 2026
+                        </td>
+
+                        <td>
+                            <span class="status pending">
+                                Pending
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="task-details.html" class="view-btn">
+                                View
+                            </a>
+                        </td>
+
+                    </tr>
+
+
+                    <!-- TASK 004 -->
+                    <tr>
+
+                        <td>
+                            <strong>TASK-004</strong>
+                        </td>
+
+                        <td>
+                            <span class="complaint-id">
+                                UPPCL26090004
+                            </span>
+                        </td>
+
+                        <td>
+                            Electricity Line Fault
+                        </td>
+
+                        <td>
+                            Marris Road
+                        </td>
+
+                        <td>
+                            <strong>Pankaj Kumar</strong>
+                            <small class="role-text">JE</small>
+                        </td>
+
+                        <td>
+                            <span class="assignment manual">
+                                <i class="fa-solid fa-user-tie"></i>
+                                Executive Engineer
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="priority high">
+                                High
+                            </span>
+                        </td>
+
+                        <td>
+                            04 Sep 2026
+                        </td>
+
+                        <td>
+                            <span class="status overdue">
+                                Overdue
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="task-details.html" class="view-btn">
+                                View
+                            </a>
+                        </td>
+
+                    </tr>
+
+
+                    <!-- TASK 005 -->
+                    <tr>
+
+                        <td>
+                            <strong>TASK-005</strong>
+                        </td>
+
+                        <td>
+                            <span class="complaint-id">
+                                UPPCL26090005
+                            </span>
+                        </td>
+
+                        <td>
+                            Transformer Maintenance
+                        </td>
+
+                        <td>
+                            Center Point
+                        </td>
+
+                        <td>
+                            <strong>Rajesh Kumar</strong>
+                            <small class="role-text">JE</small>
+                        </td>
+
+                        <td>
+                            <span class="assignment auto">
+                                <i class="fa-solid fa-robot"></i>
+                                Auto
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="priority medium">
+                                Medium
+                            </span>
+                        </td>
+
+                        <td>
+                            07 Sep 2026
+                        </td>
+
+                        <td>
+                            <span class="status progress">
+                                In Progress
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="task-details.html" class="view-btn">
+                                View
+                            </a>
+                        </td>
+
+                    </tr>
+
+
+                    <!-- TASK 006 -->
+                    <tr>
+
+                        <td>
+                            <strong>TASK-006</strong>
+                        </td>
+
+                        <td>
+                            <span class="complaint-id">
+                                UPPCL26090006
+                            </span>
+                        </td>
+
+                        <td>
+                            Street Light Pole
+                        </td>
+
+                        <td>
+                            Agra Road
+                        </td>
+
+                        <td>
+                            <strong>Amit Sharma</strong>
+                            <small class="role-text">JE</small>
+                        </td>
+
+                        <td>
+                            <span class="assignment auto">
+                                <i class="fa-solid fa-robot"></i>
+                                Auto
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="priority low">
+                                Low
+                            </span>
+                        </td>
+
+                        <td>
+                            08 Sep 2026
+                        </td>
+
+                        <td>
+                            <span class="status completed">
+                                Completed
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="task-details.html" class="view-btn">
+                                View
+                            </a>
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <!-- Pagination -->
+
+        <div class="pagination">
+
+            <span>
+                Showing 1–6 of 128 tasks
+            </span>
+
+            <div class="pagination-buttons">
+
+                <button disabled>
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <button class="active">
+                    1
+                </button>
+
+                <button>
+                    2
+                </button>
+
+                <button>
+                    3
+                </button>
+
+                <button>
+                    4
+                </button>
+
+                <button>
+                    5
+                </button>
+
+                <button>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= TASK FLOW ================= -->
+    <section class="content-card">
+
+        <div class="card-header">
+
+            <div>
+                <h3>Task Lifecycle</h3>
+                <p>How a complaint moves through the officer hierarchy</p>
+            </div>
+
+        </div>
+
+
+        <div class="task-lifecycle">
+
+            <div class="lifecycle-step">
+
+                <div class="lifecycle-icon">
+                    <i class="fa-solid fa-file-circle-plus"></i>
+                </div>
+
+                <strong>Complaint Created</strong>
+                <span>Citizen submits complaint</span>
+
+            </div>
+
+
+            <div class="lifecycle-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+
+
+            <div class="lifecycle-step">
+
+                <div class="lifecycle-icon">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+
+                <strong>Auto Assigned</strong>
+                <span>System identifies responsible JE</span>
+
+            </div>
+
+
+            <div class="lifecycle-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+
+
+            <div class="lifecycle-step">
+
+                <div class="lifecycle-icon">
+                    <i class="fa-solid fa-person-circle-check"></i>
+                </div>
+
+                <strong>JE Action</strong>
+                <span>Field inspection and repair</span>
+
+            </div>
+
+
+            <div class="lifecycle-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+
+
+            <div class="lifecycle-step">
+
+                <div class="lifecycle-icon">
+                    <i class="fa-solid fa-camera"></i>
+                </div>
+
+                <strong>Proof Uploaded</strong>
+                <span>Photo and GPS submitted</span>
+
+            </div>
+
+
+            <div class="lifecycle-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+
+
+            <div class="lifecycle-step">
+
+                <div class="lifecycle-icon">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+
+                <strong>Resolved</strong>
+                <span>Task verified and closed</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="dashboard-footer">
+        © 2026 Smart Electricity Citizen Portal |
+        Officer Task Monitoring System
+    </footer>
+
+</main>
+<script src="js/script.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+</html>

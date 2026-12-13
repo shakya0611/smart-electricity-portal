@@ -1,0 +1,134 @@
+/* ==========================================================================
+   Login / About / Sitemap pages - uses the shared tokens from ../../shared/theme.css
+   (same hero, cards, buttons and borders as the other citizen pages)
+   ========================================================================== */
+
+.page-hero{
+  background:
+    linear-gradient(rgba(6,27,58,.78), rgba(8,41,79,.82)),
+    url("../../shared/assets/electricity-grid-bg.jpg") center/cover no-repeat;
+  color:#fff;
+}
+.page-hero-inner{
+  max-width:1250px; min-height:300px; margin:auto; padding:55px 25px;
+  display:flex; flex-direction:column; justify-content:center; align-items:flex-start;
+}
+.hero-pill{
+  display:inline-block; padding:8px 14px; background:var(--gold); color:var(--navy);
+  border-radius:5px; font-size:12px; font-weight:bold; letter-spacing:1px;
+}
+.page-hero h1{ margin:20px 0 14px; font-size:46px; line-height:1.15; color:#fff; }
+.page-hero p{ max-width:660px; margin:0; color:#d9e7f6; font-size:18px; line-height:1.7; }
+
+.page-section{ max-width:1250px; margin:auto; padding:50px 25px 70px; }
+
+.panel{
+  background:rgba(255,255,255,.97); border:1px solid var(--line);
+  border-radius:var(--radius); box-shadow:var(--shadow); padding:28px;
+}
+.panel h2{ margin:0 0 6px; font-size:24px; color:var(--navy); }
+.panel .sub{ margin:0 0 22px; color:var(--muted); font-size:15px; }
+
+/* ---------- login ---------- */
+.login-grid{ display:grid; grid-template-columns:1fr 1.1fr; gap:28px; align-items:start; }
+.login-field{ display:flex; flex-direction:column; gap:7px; margin-bottom:18px; }
+.login-field label{ font-size:14px; font-weight:700; color:var(--navy); }
+.login-field input,.login-field select{
+  padding:13px 14px; font-size:15px; font-family:var(--font);
+  border:1px solid var(--line); border-radius:9px; background:#fff; color:var(--text);
+}
+.login-field input:focus,.login-field select:focus{
+  outline:0; border-color:var(--blue); box-shadow:0 0 0 3px rgba(21,86,168,.14);
+}
+.login-btn{
+  width:100%; padding:14px; border:0; border-radius:7px; cursor:pointer;
+  background:var(--gold); color:#111; font-size:16px; font-weight:bold; font-family:var(--font);
+}
+.login-btn:hover{ background:#ffb81f; }
+.login-note{ margin:16px 0 0; font-size:13px; color:var(--muted); }
+
+.role-list{ display:flex; flex-direction:column; gap:12px; }
+.role-card{
+  display:flex; align-items:center; gap:16px; padding:16px 18px;
+  border:1px solid var(--line); border-radius:12px; background:#fff;
+  color:var(--navy); transition:transform .15s, border-color .15s, box-shadow .15s;
+}
+.role-card:hover{ transform:translateY(-2px); border-color:var(--gold); box-shadow:var(--shadow); }
+.role-badge{
+  width:48px; height:48px; border-radius:50%; flex:none; display:grid; place-items:center;
+  background:var(--navy2); color:#fff; font-weight:700; font-size:14px; border:2px solid var(--gold);
+}
+.role-card strong{ display:block; font-size:17px; }
+.role-card small{ color:var(--muted); font-size:13px; }
+.role-card .go{ margin-left:auto; font-size:22px; color:var(--blue); }
+
+/* ---------- sitemap ---------- */
+.sitemap-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.sitemap-col h2{ font-size:20px; margin:0 0 4px; color:var(--navy); }
+.sitemap-col .sub{ margin:0 0 14px; font-size:13px; color:var(--muted); }
+.sitemap-col ul{ list-style:none; margin:0; padding:0; }
+.sitemap-col li{ border-bottom:1px solid var(--line); }
+.sitemap-col li:last-child{ border-bottom:0; }
+.sitemap-col li a{ display:block; padding:10px 2px; font-size:15px; font-weight:700; color:#1254bd; }
+.sitemap-col li a:hover{ color:var(--navy); padding-left:6px; }
+.sitemap-col li.group{
+  padding:12px 2px 4px; font-size:12px; font-weight:700; letter-spacing:1px;
+  text-transform:uppercase; color:var(--muted); border-bottom:0;
+}
+
+/* ---------- about / policy ---------- */
+.doc-nav{ display:flex; gap:10px; flex-wrap:wrap; margin-bottom:24px; }
+.doc-nav a{
+  padding:9px 16px; border-radius:20px; background:#fff; border:1px solid var(--line);
+  font-size:14px; font-weight:700; color:var(--navy);
+}
+.doc-nav a:hover{ background:var(--gold); border-color:var(--gold); color:#111; }
+.doc-section{ margin-bottom:24px; scroll-margin-top:20px; }
+.doc-section p,.doc-section li{ color:var(--text); font-size:16px; line-height:1.75; }
+.doc-section ul{ padding-left:22px; margin:10px 0 0; }
+
+@media(max-width:1000px){
+  .login-grid{ grid-template-columns:1fr; }
+  .sitemap-grid{ grid-template-columns:1fr 1fr; }
+}
+@media(max-width:640px){
+  .sitemap-grid{ grid-template-columns:1fr; }
+  .page-hero h1{ font-size:34px; }
+  .page-hero p{ font-size:16px; }
+}
+
+/* ---------- single login: alerts, password toggle, demo table ---------- */
+.alert{
+  display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;
+  padding:12px 14px; border-radius:10px; font-size:14px; margin-bottom:18px; border:1px solid transparent;
+}
+.alert[hidden]{ display:none; }
+.alert-ok{ background:#e3f4ea; color:#0e6b35; border-color:#bfe3cd; }
+.alert-info{ background:#e8f1ff; color:#0f4a99; border-color:#c5dcfb; }
+.alert-error{ background:#fde8e8; color:#b01e1e; border-color:#f3b7b7; }
+.alert-actions{ display:flex; gap:8px; }
+.mini-btn{
+  display:inline-block; padding:7px 13px; border:0; border-radius:7px; cursor:pointer;
+  background:var(--gold); color:#111; font-size:13px; font-weight:bold; font-family:var(--font);
+}
+.mini-btn:hover{ background:#ffb81f; }
+.mini-btn.ghost{ background:#fff; border:1px solid var(--line); color:var(--navy); }
+.pw-wrap{ position:relative; }
+.pw-wrap input{ width:100%; padding-right:70px; }
+.pw-toggle{
+  position:absolute; right:8px; top:50%; transform:translateY(-50%);
+  border:0; background:none; color:var(--blue); font-weight:bold; font-size:13px; cursor:pointer; font-family:var(--font);
+}
+.table-scroll{ overflow-x:auto; }
+.demo-table{ width:100%; border-collapse:collapse; }
+.demo-table th,.demo-table td{ padding:11px 10px; text-align:left; font-size:14px; border-bottom:1px solid var(--line); white-space:nowrap; }
+.demo-table th{ font-size:12px; letter-spacing:.5px; text-transform:uppercase; color:var(--muted); }
+.demo-table code{ background:#f4f7fb; padding:3px 7px; border-radius:5px; font-size:13px; color:var(--navy); }
+.login-note a{ color:#1254bd; font-weight:bold; }
+
+/* grid children must be allowed to shrink so the demo table scrolls inside its card on phones */
+.login-grid > *{ min-width:0; }
+@media(max-width:640px){
+  .demo-table th,.demo-table td{ padding:10px 6px; font-size:13px; }
+  .panel{ padding:20px; }
+}

@@ -1,0 +1,1 @@
+# The AI service intentionally uses only the Python standard library.

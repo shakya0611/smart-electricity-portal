@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Officers / JE | UPPCL Sub Divisional Officer Portal</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in SDO (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="SDO"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="top-header">
+
+    <div class="header-left">
+
+        <div class="logo-box">
+            <i class="fa-solid fa-bolt"></i>
+        </div>
+
+        <div>
+            <h1>UPPCL Sub Divisional Officer Portal</h1>
+            <p>Smart Electricity Complaint Management System</p>
+        </div>
+
+    </div>
+
+
+    <div class="header-right">
+
+        <div class="notification">
+            <i class="fa-regular fa-bell"></i>
+            <span>5</span>
+        </div>
+
+        <div class="officer-profile">
+
+            <div class="profile-icon">
+                <i class="fa-solid fa-user-tie"></i>
+            </div>
+
+            <div>
+                <strong>Welcome, Sub Divisional Officer</strong>
+                <small>Sub-Divisional Officer (SDO)</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar">
+
+    <div class="sidebar-title">
+        <i class="fa-solid fa-gauge-high"></i>
+        SUB DIVISIONAL OFFICER PORTAL
+    </div>
+
+
+    <nav>
+
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            <span>Dashboard</span>
+        </a>
+
+
+        <a href="complaints.html">
+            <i class="fa-solid fa-file-circle-exclamation"></i>
+            <span>Complaints</span>
+            <span class="menu-badge">32</span>
+        </a>
+
+
+        <a href="tasks.html">
+            <i class="fa-solid fa-list-check"></i>
+            <span>Task Monitoring</span>
+            <span class="menu-badge">18</span>
+        </a>
+
+
+        <a href="assign-task.html">
+            <i class="fa-solid fa-user-plus"></i>
+            <span>Assign Task</span>
+        </a>
+
+
+        <a href="officers.html" class="active">
+            <i class="fa-solid fa-users"></i>
+            <span>Officers / JE</span>
+        </a>
+
+
+        <a href="escalations.html">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <span>Escalations</span>
+            <span class="menu-badge danger">4</span>
+        </a>
+
+
+        <a href="reports.html">
+            <i class="fa-solid fa-chart-column"></i>
+            <span>Reports</span>
+        </a>
+
+
+        <a href="notices.html">
+            <i class="fa-solid fa-bullhorn"></i>
+            <span>Notices</span>
+        </a>
+
+         <a href="profile.html">
+    <i class="fa-solid fa-user-tie"></i>
+    <span>Profile</span>
+</a>
+
+
+        <div class="sidebar-divider"></div>
+
+
+        <a href="../frontend/index.html">
+            <i class="fa-solid fa-globe"></i>
+            <span>Citizen Portal</span>
+        </a>
+
+    </nav>
+
+
+    <div class="help-box">
+
+        <i class="fa-solid fa-headset"></i>
+
+        <div>
+            <strong>Help Desk</strong>
+            <span>1912</span>
+        </div>
+
+    </div>
+
+
+    <a href="../frontend/login.html?logout=1" class="logout">
+
+        <i class="fa-solid fa-right-from-bracket"></i>
+
+        Logout
+
+    </a>
+
+</aside>
+
+
+<!-- ================= MAIN CONTENT ================= -->
+
+<main class="main-content">
+
+
+    <!-- PAGE HEADING -->
+
+    <div class="page-heading">
+
+        <div>
+
+            <h2>Officers / Junior Engineers</h2>
+
+            <p>
+                Monitor officers and Junior Engineers under your subdivision
+            </p>
+
+        </div>
+
+
+        <div class="heading-actions">
+
+            <button class="secondary-btn">
+                <i class="fa-solid fa-rotate"></i>
+                Refresh
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= OFFICER SUMMARY ================= -->
+
+    <section class="officer-summary">
+
+        <div class="officer-summary-card">
+
+            <div class="officer-summary-icon">
+                <i class="fa-solid fa-users"></i>
+            </div>
+
+            <div>
+                <span>Total JE</span>
+                <strong>8</strong>
+                <small>Under subdivision</small>
+            </div>
+
+        </div>
+
+
+        <div class="officer-summary-card">
+
+            <div class="officer-summary-icon online">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+
+            <div>
+                <span>Available</span>
+                <strong>5</strong>
+                <small>Ready for assignment</small>
+            </div>
+
+        </div>
+
+
+        <div class="officer-summary-card">
+
+            <div class="officer-summary-icon busy">
+                <i class="fa-solid fa-person-walking"></i>
+            </div>
+
+            <div>
+                <span>On Field</span>
+                <strong>3</strong>
+                <small>Currently working</small>
+            </div>
+
+        </div>
+
+
+        <div class="officer-summary-card">
+
+            <div class="officer-summary-icon workload">
+                <i class="fa-solid fa-list-check"></i>
+            </div>
+
+            <div>
+                <span>Active Tasks</span>
+                <strong>18</strong>
+                <small>Currently assigned</small>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FILTER ================= -->
+
+    <section class="content-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>Search Officers</h3>
+
+                <p>
+                    Find a Junior Engineer by name, area or status
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="officer-filters">
+
+            <div class="filter-group">
+
+                <label>Search Officer</label>
+
+                <div class="input-with-icon">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input type="text"
+                           placeholder="Name or employee ID">
+
+                </div>
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <label>Area</label>
+
+                <select>
+
+                    <option>All Areas</option>
+                    <option>Sasni Gate</option>
+                    <option>Ramghat Road</option>
+                    <option>Quarsi</option>
+                    <option>Marris Road</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <label>Status</label>
+
+                <select>
+
+                    <option>All Status</option>
+                    <option>Available</option>
+                    <option>On Field</option>
+                    <option>On Leave</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= OFFICER TABLE ================= -->
+
+    <section class="content-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>Junior Engineers</h3>
+
+                <p>
+                    Officers currently working under this subdivision
+                </p>
+
+            </div>
+
+            <span class="task-count">
+                8 Officers
+            </span>
+
+        </div>
+
+
+        <div class="table-wrapper">
+
+            <table class="officer-table">
+
+                <thead>
+
+                    <tr>
+                        <th>Officer</th>
+                        <th>Employee ID</th>
+                        <th>Area</th>
+                        <th>Contact</th>
+                        <th>Active Tasks</th>
+                        <th>Completed</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <!-- OFFICER 1 -->
+
+                    <tr>
+
+                        <td>
+
+                            <div class="table-officer">
+
+                                <div class="table-avatar">
+                                    <i class="fa-solid fa-user"></i>
+                                </div>
+
+                                <div>
+
+                                    <strong>Rajesh Kumar</strong>
+
+                                    <small>
+                                        Junior Engineer (JE)
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+
+                        <td>
+                            JE-ALIG-001
+                        </td>
+
+
+                        <td>
+                            Ramghat Road
+                        </td>
+
+
+                        <td>
+                            98XXXXXX21
+                        </td>
+
+
+                        <td>
+                            <strong>4</strong>
+                        </td>
+
+
+                        <td>
+                            18
+                        </td>
+
+
+                        <td>
+
+                            <span class="availability available">
+                                <i class="fa-solid fa-circle"></i>
+                                Available
+                            </span>
+
+                        </td>
+
+
+                        <td>
+
+                            <a href="#" class="officer-view-btn">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+                    <!-- OFFICER 2 -->
+
+                    <tr>
+
+                        <td>
+
+                            <div class="table-officer">
+
+                                <div class="table-avatar">
+                                    <i class="fa-solid fa-user"></i>
+                                </div>
+
+                                <div>
+
+                                    <strong>Amit Sharma</strong>
+
+                                    <small>
+                                        Junior Engineer (JE)
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+
+                        <td>
+                            JE-ALIG-002
+                        </td>
+
+
+                        <td>
+                            Sasni Gate
+                        </td>
+
+
+                        <td>
+                            97XXXXXX45
+                        </td>
+
+
+                        <td>
+                            <strong>5</strong>
+                        </td>
+
+
+                        <td>
+                            21
+                        </td>
+
+
+                        <td>
+
+                            <span class="availability field">
+                                <i class="fa-solid fa-circle"></i>
+                                On Field
+                            </span>
+
+                        </td>
+
+
+                        <td>
+
+                            <a href="#" class="officer-view-btn">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+                    <!-- OFFICER 3 -->
+
+                    <tr>
+
+                        <td>
+
+                            <div class="table-officer">
+
+                                <div class="table-avatar">
+                                    <i class="fa-solid fa-user"></i>
+                                </div>
+
+                                <div>
+
+                                    <strong>Mohit Singh</strong>
+
+                                    <small>
+                                        Junior Engineer (JE)
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+
+                        <td>
+                            JE-ALIG-003
+                        </td>
+
+
+                        <td>
+                            Quarsi
+                        </td>
+
+
+                        <td>
+                            96XXXXXX72
+                        </td>
+
+
+                        <td>
+                            <strong>3</strong>
+                        </td>
+
+
+                        <td>
+                            16
+                        </td>
+
+
+                        <td>
+
+                            <span class="availability available">
+                                <i class="fa-solid fa-circle"></i>
+                                Available
+                            </span>
+
+                        </td>
+
+
+                        <td>
+
+                            <a href="#" class="officer-view-btn">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+                    <!-- OFFICER 4 -->
+
+                    <tr>
+
+                        <td>
+
+                            <div class="table-officer">
+
+                                <div class="table-avatar">
+                                    <i class="fa-solid fa-user"></i>
+                                </div>
+
+                                <div>
+
+                                    <strong>Pankaj Kumar</strong>
+
+                                    <small>
+                                        Junior Engineer (JE)
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+
+                        <td>
+                            JE-ALIG-004
+                        </td>
+
+
+                        <td>
+                            Marris Road
+                        </td>
+
+
+                        <td>
+                            95XXXXXX38
+                        </td>
+
+
+                        <td>
+                            <strong>6</strong>
+                        </td>
+
+
+                        <td>
+                            14
+                        </td>
+
+
+                        <td>
+
+                            <span class="availability field">
+                                <i class="fa-solid fa-circle"></i>
+                                On Field
+                            </span>
+
+                        </td>
+
+
+                        <td>
+
+                            <a href="#" class="officer-view-btn">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+                    <!-- OFFICER 5 -->
+
+                    <tr>
+
+                        <td>
+
+                            <div class="table-officer">
+
+                                <div class="table-avatar">
+                                    <i class="fa-solid fa-user"></i>
+                                </div>
+
+                                <div>
+
+                                    <strong>Vikas Yadav</strong>
+
+                                    <small>
+                                        Junior Engineer (JE)
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+
+                        <td>
+                            JE-ALIG-005
+                        </td>
+
+
+                        <td>
+                            Center Point
+                        </td>
+
+
+                        <td>
+                            94XXXXXX64
+                        </td>
+
+
+                        <td>
+                            <strong>2</strong>
+                        </td>
+
+
+                        <td>
+                            20
+                        </td>
+
+
+                        <td>
+
+                            <span class="availability available">
+                                <i class="fa-solid fa-circle"></i>
+                                Available
+                            </span>
+
+                        </td>
+
+
+                        <td>
+
+                            <a href="#" class="officer-view-btn">
+                                View
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <!-- PAGINATION -->
+
+        <div class="pagination">
+
+            <span>
+                Showing 1–5 of 8 officers
+            </span>
+
+
+            <div class="pagination-buttons">
+
+                <button disabled>
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <button class="active">
+                    1
+                </button>
+
+                <button>
+                    2
+                </button>
+
+                <button>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= WORKLOAD ================= -->
+
+    <section class="content-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>JE Workload Overview</h3>
+
+                <p>
+                    Current task distribution among Junior Engineers
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="workload-list">
+
+
+            <div class="workload-row">
+
+                <div class="workload-person">
+
+                    <div class="mini-avatar">
+                        RK
+                    </div>
+
+                    <div>
+
+                        <strong>Rajesh Kumar</strong>
+
+                        <span>4 active tasks</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="workload-bar">
+
+                    <div class="workload-fill"
+                         style="width: 40%;"></div>
+
+                </div>
+
+
+                <strong class="workload-number">
+                    4 / 10
+                </strong>
+
+            </div>
+
+
+            <div class="workload-row">
+
+                <div class="workload-person">
+
+                    <div class="mini-avatar">
+                        AS
+                    </div>
+
+                    <div>
+
+                        <strong>Amit Sharma</strong>
+
+                        <span>5 active tasks</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="workload-bar">
+
+                    <div class="workload-fill"
+                         style="width: 50%;"></div>
+
+                </div>
+
+
+                <strong class="workload-number">
+                    5 / 10
+                </strong>
+
+            </div>
+
+
+            <div class="workload-row">
+
+                <div class="workload-person">
+
+                    <div class="mini-avatar">
+                        MS
+                    </div>
+
+                    <div>
+
+                        <strong>Mohit Singh</strong>
+
+                        <span>3 active tasks</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="workload-bar">
+
+                    <div class="workload-fill"
+                         style="width: 30%;"></div>
+
+                </div>
+
+
+                <strong class="workload-number">
+                    3 / 10
+                </strong>
+
+            </div>
+
+
+            <div class="workload-row">
+
+                <div class="workload-person">
+
+                    <div class="mini-avatar">
+                        PK
+                    </div>
+
+                    <div>
+
+                        <strong>Pankaj Kumar</strong>
+
+                        <span>6 active tasks</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="workload-bar">
+
+                    <div class="workload-fill high-load"
+                         style="width: 60%;"></div>
+
+                </div>
+
+
+                <strong class="workload-number">
+                    6 / 10
+                </strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="dashboard-footer">
+
+        © 2026 Smart Electricity Citizen Portal |
+        Officer Management System
+
+    </footer>
+
+</main>
+<script src="js/script.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+</html>

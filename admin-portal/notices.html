@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Notices | Admin Console – Smart Electricity Portal</title>
+<link rel="stylesheet" href="../shared/theme.css">
+<link rel="stylesheet" href="css/admin.css">
+<link rel="stylesheet" href="../shared/portal.css">
+<script src="../shared/auth.js" data-require="ADMIN"></script>
+    <link rel="stylesheet" href="../shared/admin-workspace.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17.5" cy="8.5" r="2.5"/><path d="M17 14c2.7.2 4.5 2 4.5 5"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></symbol><symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><path d="M12 16.5v.5"/></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h10"/><path d="M18 6h2"/><circle cx="16" cy="6" r="2"/><path d="M4 12h2"/><path d="M10 12h10"/><circle cx="8" cy="12" r="2"/><path d="M4 18h10"/><path d="M18 18h2"/><circle cx="16" cy="18" r="2"/></symbol><symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5V3h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol><symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M18 9a4 4 0 0 1 0 6"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></symbol><symbol id="i-printer" viewBox="0 0 24 24"><path d="M7 9V3h10v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 14h10v7H7z"/></symbol><symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V4h10v17"/><path d="M14 9h6v12"/><path d="M8 8h2M8 12h2M8 16h2"/></symbol></defs></svg>
+<header class="top-header">
+  <div class="header-left">
+    <button class="menu-toggle" data-menu type="button" aria-label="Menu"><svg class="ic " aria-hidden="true"><use href="#i-menu"/></svg></button>
+    <div class="logo"><svg class="ic " aria-hidden="true"><use href="#i-zap"/></svg></div>
+    <div class="portal-title"><h2>UPPCL Admin Console</h2><p>Uttar Pradesh Power Corporation Limited</p></div>
+  </div>
+  <div class="header-right">
+    <button class="notification-btn" type="button" aria-label="Notifications"><svg class="ic " aria-hidden="true"><use href="#i-bell"/></svg><span>5</span></button>
+    <div class="officer-profile"><div class="profile-icon">AD</div>
+      <div><strong>Welcome, Administrator</strong><small>System Admin</small></div></div>
+  </div>
+</header>
+<div class="dashboard-container">
+<aside class="sidebar">
+  <div class="sidebar-title">Admin Console</div>
+  <nav class="sidebar-menu">
+<a href="index.html"><svg class="ic " aria-hidden="true"><use href="#i-home"/></svg><span>Dashboard</span></a>
+<a href="users.html"><svg class="ic " aria-hidden="true"><use href="#i-users"/></svg><span>Users & Officers</span><b>12</b></a>
+<a href="complaints.html"><svg class="ic " aria-hidden="true"><use href="#i-alert"/></svg><span>All Complaints</span><b>86</b></a>
+<a href="districts.html"><svg class="ic " aria-hidden="true"><use href="#i-map"/></svg><span>Districts</span></a>
+<a href="notices.html" class="active"><svg class="ic " aria-hidden="true"><use href="#i-megaphone"/></svg><span>Notices</span></a>
+<a href="reports.html"><svg class="ic " aria-hidden="true"><use href="#i-chart"/></svg><span>Reports</span></a>
+<a href="settings.html"><svg class="ic " aria-hidden="true"><use href="#i-sliders"/></svg><span>Settings</span></a>
+<a href="logout.html"><svg class="ic " aria-hidden="true"><use href="#i-logout"/></svg><span>Logout</span></a>
+  </nav>
+  <div class="sidebar-label">Switch Portal</div>
+  <nav class="sidebar-menu sidebar-switch">
+<a href="../frontend/index.html"><svg class="ic " aria-hidden="true"><use href="#i-home"/></svg><span>Citizen Portal</span></a>
+<a href="../officer-portal/index.html"><svg class="ic " aria-hidden="true"><use href="#i-user"/></svg><span>Junior Engineer Portal</span></a>
+<a href="../upper-officer-portal/index.html"><svg class="ic " aria-hidden="true"><use href="#i-users"/></svg><span>Sub Divisional Officer</span></a>
+<a href="../xen/xen-dashboard.html"><svg class="ic " aria-hidden="true"><use href="#i-shield"/></svg><span>Executive Engineer Portal</span></a>
+  </nav>
+  <div class="help-box"><strong>System Support</strong><span>1912</span></div>
+</aside>
+<main class="main-content">
+<div class="page-head">
+  <div><h1>Notices & Updates</h1><p>Publish shutdown alerts, tenders and relief schemes shown on the citizen portal.</p></div>
+  
+</div>
+<section class="grid-2" style="grid-template-columns:1fr 1.3fr;align-items:start">
+  <div class="card"><div class="card-header"><div><h2>New Notice</h2><p>Visible to citizens once published</p></div></div>
+    <form id="notice-form" class="card-body"><div class="form-grid">
+      <div class="field full"><label for="n-title">Title</label><input id="n-title" name="title" required placeholder="Notice heading"></div>
+      <div class="field"><label for="n-type">Type</label><select id="n-type" name="type"><option>Shutdown</option><option>Tender</option><option>Bill Relief</option><option>Update</option></select></div>
+      <div class="field"><label for="n-dist">District</label><select id="n-dist" name="district"><option>All Districts</option><option>Aligarh</option><option>Hathras</option><option>Agra</option><option>Mathura</option><option>Firozabad</option></select></div>
+      <div class="field full"><label for="n-date">Date</label><input id="n-date" name="date" type="date"></div>
+      <div class="field full"><label for="n-body">Description</label><textarea id="n-body" name="body" required placeholder="Write the notice text…"></textarea></div>
+    </div><div class="form-actions"><button class="primary-btn" type="submit"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-megaphone"/></svg> Publish Notice</button><button class="secondary-btn" type="reset">Clear</button></div></form></div>
+  <div class="card"><div class="card-header"><div><h2>Published & Draft Notices</h2><p>Newest first</p></div></div>
+    <div id="notice-list">
+<div class="notice-item"><div><h3>Planned Power Shutdown – Aligarh City</h3><p>Maintenance work on the 33 kV feeder. Supply will be off from 10 AM to 2 PM on 08 September.</p><div class="notice-meta"><span class="tag red">Shutdown</span><span class="tag">Aligarh</span><span>05 Sep 2026</span></div></div>
+<div class="row-actions" style="align-items:flex-start"><span class="status resolved">Published</span><button class="ghost-btn table-btn" data-toggle-notice type="button">Unpublish</button><button class="danger-btn table-btn" data-del-notice type="button" aria-label="Delete"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-trash"/></svg></button></div></div>
+<div class="notice-item"><div><h3>Bill Payment Relief Scheme</h3><p>One-time surcharge waiver for domestic consumers who clear dues before 30 September.</p><div class="notice-meta"><span class="tag green">Bill Relief</span><span class="tag">All Districts</span><span>03 Sep 2026</span></div></div>
+<div class="row-actions" style="align-items:flex-start"><span class="status resolved">Published</span><button class="ghost-btn table-btn" data-toggle-notice type="button">Unpublish</button><button class="danger-btn table-btn" data-del-notice type="button" aria-label="Delete"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-trash"/></svg></button></div></div>
+<div class="notice-item"><div><h3>Tender: Distribution Transformers</h3><p>Invitation for supply of 100 kVA distribution transformers for the Agra division.</p><div class="notice-meta"><span class="tag gold">Tender</span><span class="tag">Agra</span><span>01 Sep 2026</span></div></div>
+<div class="row-actions" style="align-items:flex-start"><span class="status resolved">Published</span><button class="ghost-btn table-btn" data-toggle-notice type="button">Unpublish</button><button class="danger-btn table-btn" data-del-notice type="button" aria-label="Delete"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-trash"/></svg></button></div></div>
+<div class="notice-item"><div><h3>Smart Meter Installation Drive</h3><p>Smart meter installation will begin in Mathura city wards 1–10 next month.</p><div class="notice-meta"><span class="tag gold">Update</span><span class="tag">Mathura</span><span>28 Aug 2026</span></div></div>
+<div class="row-actions" style="align-items:flex-start"><span class="status draft">Draft</span><button class="ghost-btn table-btn" data-toggle-notice type="button">Publish</button><button class="danger-btn table-btn" data-del-notice type="button" aria-label="Delete"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-trash"/></svg></button></div></div>
+    </div></div>
+</section>
+</main>
+<footer class="dashboard-footer"><p>© 2026 Smart Electricity Portal · Uttar Pradesh Power Corporation Limited · Helpline <strong>1912</strong></p></footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/admin.js"></script>
+    <script src="../shared/admin-portal.js"></script>
+</body>
+</html>

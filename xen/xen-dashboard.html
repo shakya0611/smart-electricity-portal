@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Executive Engineer Dashboard | Smart Electricity Portal</title>
+
+    <link rel="stylesheet" href="css/xen.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in EE (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="EE"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+<div class="xen-container">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="xen-sidebar">
+
+        <div class="xen-logo">
+            <h2>⚡ Executive Engineer Portal</h2>
+            <p>Electricity Department</p>
+        </div>
+
+        <ul class="xen-menu">
+
+            <li>
+                <a href="xen-dashboard.html" class="active">
+                    <span class="menu-icon">▣</span>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-performance.html">
+                    <span class="menu-icon">◉</span>
+                    <span>Officer Performance</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-complaints.html">
+                    <span class="menu-icon">▤</span>
+                    <span>High-Level Complaints</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-notices.html">
+                    <span class="menu-icon">▧</span>
+                    <span>District Notices</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#notifications">
+                    <span class="menu-icon">🔔</span>
+                    <span>Notifications</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-profile.html">
+                    <span class="menu-icon">👤</span>
+                    <span>Profile</span>
+                </a>
+            </li>
+            <li>
+                <a href="../frontend/index.html">
+                    <span class="menu-icon">🌐</span>
+                    <span>Citizen Portal</span>
+                </a>
+            </li>
+            <li>
+                <a href="../frontend/login.html?logout=1">
+                    <span class="menu-icon">🚪</span>
+                    <span>Logout</span>
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="xen-main">
+
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="xen-header">
+
+            <div class="header-left">
+
+                <h1>Executive Engineer Dashboard</h1>
+
+                <p>
+                    Executive Engineer • Electricity Division
+                </p>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <!-- Notification -->
+
+                <div class="notification">
+
+                    🔔
+
+                    <span class="notification-badge">
+                        3
+                    </span>
+
+                </div>
+
+
+                <!-- Profile -->
+
+                <div class="xen-profile">
+
+                    <div class="profile-avatar">
+                        XE
+                    </div>
+
+                    <div class="profile-info">
+
+                        <strong>
+                            Executive Engineer
+                        </strong>
+
+                        <span>
+                            Electricity Division
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= DASHBOARD CONTENT ================= -->
+
+        <section class="xen-content">
+
+
+            <!-- Welcome -->
+
+            <div class="welcome-box">
+
+                <h2>
+                    Welcome, Executive Engineer
+                </h2>
+
+                <p>
+                    Monitor division-level performance, high-level
+                    complaints and important electricity notices.
+                </p>
+
+            </div>
+
+
+            <!-- ================= SUMMARY CARDS ================= -->
+
+            <div class="stats-grid">
+
+
+                <!-- Total Complaints -->
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <h3>
+                            Total Complaints
+                        </h3>
+
+                        <div class="stat-number">
+                            1,248
+                        </div>
+
+                        <p>
+                            This month
+                        </p>
+
+                    </div>
+
+                    <div class="stat-icon">
+                        📋
+                    </div>
+
+                </div>
+
+
+                <!-- Pending -->
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <h3>
+                            Pending Complaints
+                        </h3>
+
+                        <div class="stat-number">
+                            86
+                        </div>
+
+                        <p>
+                            Need monitoring
+                        </p>
+
+                    </div>
+
+                    <div class="stat-icon">
+                        ⏳
+                    </div>
+
+                </div>
+
+
+                <!-- High-Level -->
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <h3>
+                            High-Level Complaints
+                        </h3>
+
+                        <div class="stat-number">
+                            18
+                        </div>
+
+                        <p>
+                            Escalated to Executive Engineer
+                        </p>
+
+                    </div>
+
+                    <div class="stat-icon">
+                        🚨
+                    </div>
+
+                </div>
+
+
+                <!-- Resolved -->
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <h3>
+                            Resolution Rate
+                        </h3>
+
+                        <div class="stat-number">
+                            93%
+                        </div>
+
+                        <p>
+                            Division performance
+                        </p>
+
+                    </div>
+
+                    <div class="stat-icon">
+                        ✅
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= TWO COLUMN SECTION ================= -->
+
+            <div class="dashboard-grid">
+
+
+                <!-- Officer Performance -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <h3>
+                            Officer Performance
+                        </h3>
+
+                        <a
+                            href="xen-performance.html"
+                            class="view-all"
+                        >
+                            View Details
+                        </a>
+
+                    </div>
+
+
+                    <div class="card-body">
+
+
+                        <!-- SDO -->
+
+                        <div class="performance-item">
+
+                            <div class="performance-top">
+
+                                <span>
+                                    SDO Performance
+                                </span>
+
+                                <span class="performance-value">
+                                    92%
+                                </span>
+
+                            </div>
+
+                            <div class="progress-bar">
+
+                                <div
+                                    class="progress-fill"
+                                    style="width:92%;"
+                                ></div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- JE -->
+
+                        <div class="performance-item">
+
+                            <div class="performance-top">
+
+                                <span>
+                                    JE Performance
+                                </span>
+
+                                <span class="performance-value">
+                                    89%
+                                </span>
+
+                            </div>
+
+                            <div class="progress-bar">
+
+                                <div
+                                    class="progress-fill"
+                                    style="width:89%;"
+                                ></div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Complaint Resolution -->
+
+                        <div class="performance-item">
+
+                            <div class="performance-top">
+
+                                <span>
+                                    Complaint Resolution
+                                </span>
+
+                                <span class="performance-value">
+                                    93%
+                                </span>
+
+                            </div>
+
+                            <div class="progress-bar">
+
+                                <div
+                                    class="progress-fill"
+                                    style="width:93%;"
+                                ></div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Response -->
+
+                        <div class="performance-item">
+
+                            <div class="performance-top">
+
+                                <span>
+                                    Average Response
+                                </span>
+
+                                <span class="performance-value">
+                                    91%
+                                </span>
+
+                            </div>
+
+                            <div class="progress-bar">
+
+                                <div
+                                    class="progress-fill"
+                                    style="width:91%;"
+                                ></div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Critical Complaints -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <h3>
+                            Critical Complaints
+                        </h3>
+
+                        <a
+                            href="xen-complaints.html"
+                            class="view-all"
+                        >
+                            View All
+                        </a>
+
+                    </div>
+
+
+                    <div class="card-body">
+
+
+                        <div class="fault-item">
+
+                            <div class="fault-info">
+
+                                <div class="fault-icon">
+                                    🚨
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Transformer Failure
+                                    </strong>
+
+                                    <span>
+                                        City Ward 12
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <span class="status status-critical">
+                                Critical
+                            </span>
+
+                        </div>
+
+
+                        <div class="fault-item">
+
+                            <div class="fault-info">
+
+                                <div class="fault-icon">
+                                    ⚡
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Major Power Outage
+                                    </strong>
+
+                                    <span>
+                                        Rural Zone 4
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <span class="status status-critical">
+                                Critical
+                            </span>
+
+                        </div>
+
+
+                        <div class="fault-item">
+
+                            <div class="fault-info">
+
+                                <div class="fault-icon">
+                                    ⚠️
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Damaged Electric Pole
+                                    </strong>
+
+                                    <span>
+                                        North Colony
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <span class="status status-pending">
+                                High
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= LOWER SECTION ================= -->
+
+            <div class="dashboard-grid">
+
+
+                <!-- Recent Complaints -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <h3>
+                            Recent High-Level Complaints
+                        </h3>
+
+                        <a
+                            href="xen-complaints.html"
+                            class="view-all"
+                        >
+                            View All
+                        </a>
+
+                    </div>
+
+
+                    <div class="card-body">
+
+                        <div class="table-wrapper">
+
+                            <table class="xen-table">
+
+                                <thead>
+
+                                    <tr>
+
+                                        <th>
+                                            Complaint ID
+                                        </th>
+
+                                        <th>
+                                            Issue
+                                        </th>
+
+                                        <th>
+                                            Area
+                                        </th>
+
+                                        <th>
+                                            Status
+                                        </th>
+
+                                    </tr>
+
+                                </thead>
+
+
+                                <tbody>
+
+                                    <tr>
+
+                                        <td>
+                                            <strong>
+                                                CMP-0182
+                                            </strong>
+                                        </td>
+
+                                        <td>
+                                            Transformer Failure
+                                        </td>
+
+                                        <td>
+                                            City Ward 12
+                                        </td>
+
+                                        <td>
+
+                                            <span class="status status-pending">
+                                                Pending
+                                            </span>
+
+                                        </td>
+
+                                    </tr>
+
+
+                                    <tr>
+
+                                        <td>
+                                            <strong>
+                                                CMP-0174
+                                            </strong>
+                                        </td>
+
+                                        <td>
+                                            Long Power Outage
+                                        </td>
+
+                                        <td>
+                                            Rural Zone 4
+                                        </td>
+
+                                        <td>
+
+                                            <span class="status status-progress">
+                                                Under Review
+                                            </span>
+
+                                        </td>
+
+                                    </tr>
+
+
+                                    <tr>
+
+                                        <td>
+                                            <strong>
+                                                CMP-0168
+                                            </strong>
+                                        </td>
+
+                                        <td>
+                                            Damaged Pole
+                                        </td>
+
+                                        <td>
+                                            North Colony
+                                        </td>
+
+                                        <td>
+
+                                            <span class="status status-progress">
+                                                Under Review
+                                            </span>
+
+                                        </td>
+
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- District Notices -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <h3>
+                            District Notices
+                        </h3>
+
+                        <a
+                            href="xen-notices.html"
+                            class="view-all"
+                        >
+                            Manage
+                        </a>
+
+                    </div>
+
+
+                    <div class="card-body">
+
+
+                        <div class="alert-item">
+
+                            <strong>
+                                Planned Power Shutdown
+                            </strong>
+
+                            <p>
+                                District-wide maintenance notice
+                                scheduled for 08 September.
+                            </p>
+
+                        </div>
+
+
+                        <div class="alert-item warning">
+
+                            <strong>
+                                Electricity Safety Notice
+                            </strong>
+
+                            <p>
+                                Public safety advisory for
+                                damaged electrical infrastructure.
+                            </p>
+
+                        </div>
+
+
+                        <div class="alert-item critical">
+
+                            <strong>
+                                Emergency Supply Alert
+                            </strong>
+
+                            <p>
+                                Emergency electricity supply
+                                information for affected areas.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= NOTIFICATIONS ================= -->
+
+            <div
+                class="dashboard-card"
+                id="notifications"
+                style="margin-top:20px;"
+            >
+
+                <div class="card-header">
+
+                    <h3>
+                        Important Notifications
+                    </h3>
+
+                </div>
+
+
+                <div class="card-body">
+
+                    <div class="alert-item critical">
+
+                        <strong>
+                            Critical Complaint Requires Attention
+                        </strong>
+
+                        <p>
+                            A transformer failure complaint has been
+                            escalated from the City Sub-Division.
+                        </p>
+
+                    </div>
+
+
+                    <div class="alert-item warning">
+
+                        <strong>
+                            Officer Performance Alert
+                        </strong>
+
+                        <p>
+                            Some pending complaints require review
+                            at the SDO level.
+                        </p>
+
+                    </div>
+
+
+                    <div class="alert-item">
+
+                        <strong>
+                            District Notice Update
+                        </strong>
+
+                        <p>
+                            A new public electricity notice can be
+                            published from the District Notices section.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= QUICK ACTIONS ================= -->
+
+            <div
+                class="dashboard-card"
+                style="margin-top:20px;"
+            >
+
+                <div class="card-header">
+
+                    <h3>
+                        Quick Actions
+                    </h3>
+
+                </div>
+
+
+                <div class="card-body">
+
+                    <div class="quick-actions">
+
+
+                        <a
+                            href="xen-performance.html"
+                            class="quick-action"
+                        >
+
+                            <div class="quick-action-icon">
+                                👨‍💼
+                            </div>
+
+                            <strong>
+                                Check Performance
+                            </strong>
+
+                            <span>
+                                Monitor SDO & JE performance
+                            </span>
+
+                        </a>
+
+
+                        <a
+                            href="xen-complaints.html"
+                            class="quick-action"
+                        >
+
+                            <div class="quick-action-icon">
+                                📋
+                            </div>
+
+                            <strong>
+                                Review Complaints
+                            </strong>
+
+                            <span>
+                                View high-level complaints
+                            </span>
+
+                        </a>
+
+
+                        <a
+                            href="xen-notices.html"
+                            class="quick-action"
+                        >
+
+                            <div class="quick-action-icon">
+                                📢
+                            </div>
+
+                            <strong>
+                                Publish Notice
+                            </strong>
+
+                            <span>
+                                Create district notice
+                            </span>
+
+                        </a>
+
+
+                        <a
+                            href="xen-profile.html"
+                            class="quick-action"
+                        >
+
+                            <div class="quick-action-icon">
+                                👤
+                            </div>
+
+                            <strong>
+                                My Profile
+                            </strong>
+
+                            <span>
+                                View officer profile
+                            </span>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="xen-footer">
+
+            © 2026 Smart Electricity Citizen Portal
+            • Executive Engineer Dashboard
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<script src="js/xen.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Field Update | UPPCL Junior Engineer Portal</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in JE (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="JE"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="top-header">
+
+        <div class="header-left">
+
+            <div class="logo">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <div class="portal-title">
+                <h2>UPPCL Junior Engineer Portal</h2>
+                <p>Uttar Pradesh Power Corporation Limited</p>
+            </div>
+
+        </div>
+
+        <div class="header-right">
+
+            <button class="notification-btn" type="button">
+                <i class="fa-regular fa-bell"></i>
+                <span>3</span>
+            </button>
+
+            <div class="officer-profile">
+
+                <div class="profile-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div>
+                    <strong>Welcome, Junior Engineer</strong>
+                    <small>Junior Engineer (JE)</small>
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= DASHBOARD ================= -->
+
+    <div class="dashboard-container">
+
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-title">
+                <i class="fa-solid fa-gauge-high"></i>
+                JUNIOR ENGINEER PORTAL
+            </div>
+
+
+            <nav class="sidebar-menu">
+
+                <a href="index.html">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
+
+                <a href="complaints.html">
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+                    My Complaints
+                    <span class="menu-badge">32</span>
+                </a>
+
+                <a href="assigned-tasks.html">
+                    <i class="fa-solid fa-list-check"></i>
+                    Assigned Tasks
+                    <span class="menu-badge">12</span>
+                </a>
+
+                
+
+                <a href="in-progress.html">
+                    <i class="fa-solid fa-spinner"></i>
+                    In Progress
+                    <span class="menu-badge">18</span>
+                </a>
+
+                <a href="resolved.html">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Resolved
+                </a>
+
+                <a href="escalation.html">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    Escalations
+                    <span class="menu-badge">2</span>
+                </a>
+
+                <a href="field-update.html" class="active">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    Field Updates
+                </a>
+
+                <a href="reports.html">
+                    <i class="fa-solid fa-chart-column"></i>
+                    Reports
+                </a>
+
+                <a href="notices.html">
+                    <i class="fa-solid fa-bullhorn"></i>
+                    Notices
+                </a>
+
+                <a href="profile.html">
+                    <i class="fa-solid fa-user"></i>
+                    Profile
+                </a>
+
+                 <a href="../frontend/index.html">
+                     <i class="fa-solid fa-globe"></i>
+                     <span>Citizen Portal</span>
+                 </a>
+                 <a href="logout.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </a>
+
+            </nav>
+
+
+            <!-- Help Desk -->
+
+            <div class="help-desk">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <div>
+                    <strong>Help Desk</strong>
+                    <p>1912</p>
+                </div>
+
+            </div>
+
+
+            <!-- Logout -->
+
+            <a href="../frontend/index.html" class="logout">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+
+        </aside>
+
+
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="main-content">
+
+
+            <!-- PAGE HEADER -->
+
+            <div class="welcome-section">
+
+                <div class="back-link">
+
+                    <a href="task-details.html">
+
+                        <i class="fa-solid fa-arrow-left"></i>
+
+                        Back to Task Details
+
+                    </a>
+
+                </div>
+
+                <h1>Field Update</h1>
+
+                <p>
+                    Submit field work progress and supporting evidence
+                </p>
+
+            </div>
+
+
+
+            <!-- ================= TASK SUMMARY ================= -->
+
+            <div class="content-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>TASK-001</h2>
+
+                        <p>
+                            Transformer Fault
+                        </p>
+
+                    </div>
+
+                    <span class="status pending">
+                        In Progress
+                    </span>
+
+                </div>
+
+
+                <div class="task-details-body">
+
+                    <div class="task-detail-grid">
+
+                        <div class="task-info-box">
+
+                            <span>Complaint ID</span>
+
+                            <strong>
+                                CMP-2026-1024
+                            </strong>
+
+                        </div>
+
+
+                        <div class="task-info-box">
+
+                            <span>Location</span>
+
+                            <strong>
+                                Ramghat Road
+                            </strong>
+
+                        </div>
+
+
+                        <div class="task-info-box">
+
+                            <span>Priority</span>
+
+                            <strong>
+                                High
+                            </strong>
+
+                        </div>
+
+
+                        <div class="task-info-box">
+
+                            <span>Deadline</span>
+
+                            <strong>
+                                06 Sep 2026
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= FIELD UPDATE FORM ================= -->
+
+            <div class="content-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>Submit Field Update</h2>
+
+                        <p>
+                            Enter details of the work performed at site
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-pen-to-square"></i>
+
+                </div>
+
+
+                <div class="task-details-body">
+
+                    <form id="fieldUpdateForm">
+
+
+                        <!-- Work Status -->
+
+                        <div class="form-group">
+
+                            <label for="workStatus">
+
+                                Work Status
+
+                                <span>*</span>
+
+                            </label>
+
+                            <select id="workStatus" name="workStatus" required>
+
+                                <option value="">
+                                    Select Work Status
+                                </option>
+
+                                <option value="site-visited">
+                                    Site Visited
+                                </option>
+
+                                <option value="inspection-completed">
+                                    Inspection Completed
+                                </option>
+
+                                <option value="repair-in-progress">
+                                    Repair In Progress
+                                </option>
+
+                                <option value="repair-completed">
+                                    Repair Completed
+                                </option>
+
+                                <option value="material-required">
+                                    Material Required
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+
+                        <!-- Work Remarks -->
+
+                        <div class="form-group">
+
+                            <label for="workRemarks">
+
+                                Work Remarks
+
+                                <span>*</span>
+
+                            </label>
+
+                            <textarea
+                                id="workRemarks"
+                                name="workRemarks"
+                                rows="6"
+                                placeholder="Enter details of inspection, repair work, fault found, materials used, etc."
+                                required></textarea>
+
+                        </div>
+
+
+
+                        <!-- Material Used -->
+
+                        <div class="form-group">
+
+                            <label for="materialUsed">
+
+                                Material / Equipment Used
+
+                            </label>
+
+                            <input
+                                type="text"
+                                id="materialUsed"
+                                name="materialUsed"
+                                placeholder="Example: Fuse, cable, transformer oil">
+
+                        </div>
+
+
+
+                        <!-- Affected Consumers -->
+
+                        <div class="form-group">
+
+                            <label for="affectedConsumers">
+
+                                Affected Consumers
+
+                            </label>
+
+                            <input
+                                type="number"
+                                id="affectedConsumers"
+                                name="affectedConsumers"
+                                value="86"
+                                min="0">
+
+                        </div>
+
+
+
+                        <!-- Photo Upload -->
+
+                        <div class="form-group">
+
+                            <label for="sitePhoto">
+
+                                Site Photo
+
+                                <span>*</span>
+
+                            </label>
+
+                            <input
+                                type="file"
+                                id="sitePhoto"
+                                name="sitePhoto"
+                                accept="image/*"
+                                required>
+
+                            <small>
+                                Upload a clear photo of the fault/repair work.
+                            </small>
+
+                        </div>
+
+
+
+                        <!-- GPS -->
+
+                        <div class="form-group">
+
+                            <label>
+
+                                Site Location
+
+                            </label>
+
+
+                            <div class="location-input">
+
+                                <button
+                                    type="button"
+                                    class="location-action"
+                                    id="getLocationBtn">
+
+                                    <i class="fa-solid fa-location-crosshairs"></i>
+
+                                    Capture Current Location
+
+                                </button>
+
+
+                                <div id="locationResult">
+
+                                    Location not captured
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Hidden coordinates -->
+
+                        <input
+                            type="hidden"
+                            id="latitude"
+                            name="latitude">
+
+                        <input
+                            type="hidden"
+                            id="longitude"
+                            name="longitude">
+
+
+
+                        <!-- Form Buttons -->
+
+                        <div class="task-actions">
+
+                            <a
+                                href="task-details.html"
+                                class="task-field-btn">
+
+                                <i class="fa-solid fa-arrow-left"></i>
+
+                                Cancel
+
+                            </a>
+
+
+                            <button
+                                type="submit"
+                                class="task-start-btn">
+
+                                <i class="fa-solid fa-paper-plane"></i>
+
+                                Submit Field Update
+
+                            </button>
+
+                        </div>
+
+
+                    </form>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= RECENT UPDATES ================= -->
+
+            <div class="content-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>Recent Field Updates</h2>
+
+                        <p>
+                            Previous updates submitted for this task
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                </div>
+
+
+                <div class="task-details-body">
+
+                    <div class="activity-list">
+
+
+                        <div class="activity-item">
+
+                            <div class="activity-icon">
+
+                                <i class="fa-solid fa-user-tie"></i>
+
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Task assigned by SDO
+                                </strong>
+
+                                <span>
+                                    05 Sep 2026 · 09:15 AM
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="activity-item">
+
+                            <div class="activity-icon">
+
+                                <i class="fa-solid fa-file-circle-exclamation"></i>
+
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Complaint converted into task
+                                </strong>
+
+                                <span>
+                                    05 Sep 2026 · 09:10 AM
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= FOOTER ================= -->
+
+            <footer class="dashboard-footer">
+
+                <span>
+                    © 2026 Electricity Complaint & Task Management System
+                </span>
+
+                <span>
+                    Junior Engineer Portal | Help Desk: 1912
+                </span>
+
+            </footer>
+
+
+        </main>
+
+    </div>
+
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="js/script.js"></script>
+
+
+    <!-- Temporary field update functionality -->
+
+    <script>
+
+        const locationBtn =
+            document.getElementById("getLocationBtn");
+
+        const locationResult =
+            document.getElementById("locationResult");
+
+        const latitude =
+            document.getElementById("latitude");
+
+        const longitude =
+            document.getElementById("longitude");
+
+
+        /* GPS LOCATION */
+
+        if (locationBtn) {
+
+            locationBtn.addEventListener("click", function () {
+
+                if (!navigator.geolocation) {
+
+                    locationResult.textContent =
+                        "Geolocation is not supported by this browser.";
+
+                    return;
+
+                }
+
+
+                locationResult.textContent =
+                    "Getting your location...";
+
+
+                navigator.geolocation.getCurrentPosition(
+
+                    function (position) {
+
+                        const lat =
+                            position.coords.latitude.toFixed(6);
+
+                        const lng =
+                            position.coords.longitude.toFixed(6);
+
+
+                        latitude.value = lat;
+
+                        longitude.value = lng;
+
+
+                        locationResult.innerHTML =
+                            `<strong>Location Captured</strong><br>
+                             Latitude: ${lat}<br>
+                             Longitude: ${lng}`;
+
+                    },
+
+
+                    function () {
+
+                        locationResult.textContent =
+                            "Unable to capture location. Please allow location permission.";
+
+                    }
+
+                );
+
+            });
+
+        }
+
+
+
+        /* FORM SUBMISSION */
+
+        const fieldUpdateForm =
+            document.getElementById("fieldUpdateForm");
+
+
+        if (fieldUpdateForm) {
+
+            fieldUpdateForm.addEventListener("submit", function (event) {
+
+                event.preventDefault();
+
+
+                const workStatus =
+                    document.getElementById("workStatus").value;
+
+                const workRemarks =
+                    document.getElementById("workRemarks").value.trim();
+
+                const sitePhoto =
+                    document.getElementById("sitePhoto").files.length;
+
+
+                if (!workStatus || !workRemarks || !sitePhoto) {
+
+                    alert(
+                        "Please complete all required fields."
+                    );
+
+                    return;
+
+                }
+
+
+                alert(
+                    "Field update submitted successfully."
+                );
+
+
+                window.location.href =
+                    "task-details.html";
+
+            });
+
+        }
+
+    </script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+
+</html>

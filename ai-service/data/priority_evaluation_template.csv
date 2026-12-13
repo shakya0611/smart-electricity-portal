@@ -1,0 +1,2 @@
+incident_id,duplicate_group_id,complaint_type,description,address,district_code,division_code,section_code,reported_at,priority,label_verified_by,label_verified_at,safety_verified
+INC-EXAMPLE-001,DUP-EXAMPLE-001,wire_damage,Example only: verified live wire near a public road,Example locality,UP-EXAMPLE,DIV-EXAMPLE,SEC-EXAMPLE,2026-01-01T09:00:00Z,Critical,reviewer@example.invalid,2026-01-02T09:00:00Z,true

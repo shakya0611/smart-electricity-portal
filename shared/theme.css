@@ -1,0 +1,560 @@
+/* ==========================================================================
+   SMART ELECTRICITY PORTAL - SHARED THEME  (single source of truth)
+   Reference design: citizen index page (frontend/index.html).
+   Load this file LAST on every page of every area:
+     frontend, officer-portal, upper-officer-portal, xen
+   ========================================================================== */
+
+/* ==========================================================================
+   PART A - TOKENS, BASE, GOV BAR, HEADER, NAV, FOOTER (copied from index)
+   ========================================================================== */
+:root{
+  color-scheme: light dark;
+  --navy:#061b3a;
+  --navy2:#08294f;
+  --blue:#1556a8;
+  --gold:#f6a800;
+  --green:#139447;
+  --red:#e22b2b;
+  --purple:#7138d9;
+  --cyan:#00a7bb;
+  --text:#263445;
+  --muted:#526174;
+  --heading:#12345b;
+  --primary:#174a7e;
+  --line:#e3e8ef;
+  --bg:#f4f7fb;
+  --white:#fff;
+  --shadow:0 8px 25px rgba(12,34,62,.08);
+  --radius:12px;
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --font-body:var(--font);
+  --font-size-body:16px;
+  --font-size-secondary:14px;
+  --font-size-label:15px;
+  --font-size-navigation:16px;
+  --space-page:clamp(16px, 3vw, 32px);
+  --space-section:clamp(24px, 4vw, 44px);
+  --radius-card:var(--radius);
+  --shadow-card:var(--shadow);
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  font-family:var(--font-body);
+  color:var(--text);
+  background:
+    linear-gradient(
+      rgba(244,247,251,.90),
+      rgba(244,247,251,.94)
+    ),
+    url("assets/electricity-grid-bg.jpg") center/cover fixed no-repeat;
+  font-size:var(--font-size-body);
+  line-height:1.5;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+button{
+  font:inherit;
+}
+
+/* =========================
+   GOVERNMENT BAR
+body ========================= */
+
+.gov-bar{
+  min-height:42px;
+  padding:0 4%;
+  background:var(--navy);
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  font-size:15px;
+  font-weight:600;
+}
+
+body .gov-links{
+  display:flex;
+  gap:13px;
+  align-items:center;
+}
+
+body .gov-links a:hover{
+  color:#ffd36a;
+}
+
+body .gov-links button{
+  border:0;
+  background:none;
+  color:#fff;
+  font-weight:bold;
+  cursor:pointer;
+  font-size:15px;
+}
+
+/* =========================
+   HEADER
+body ========================= */
+
+.brand-header{
+  min-height:125px;
+  padding:20px 4%;
+  background:#fff;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+body .brand{
+  display:flex;
+  gap:18px;
+  align-items:center;
+}
+
+body .seal,
+body .footer-seal{
+  width:82px;
+  height:82px;
+  border:3px solid #777;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  font-size:40px;
+  color:#253d5c;
+  background:#fafafa;
+}
+
+body .brand h1{
+  margin:0;
+  font-size:32px;
+  color:var(--navy);
+  line-height:1.2;
+}
+
+body .brand h2{
+  margin:5px 0;
+  font-size:20px;
+  color:#1b3151;
+}
+
+body .brand p{
+  margin:0;
+  font-size:16px;
+  color:var(--muted);
+}
+
+body .helpline{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  text-align:right;
+}
+
+body .phone-icon{
+  font-size:38px;
+  color:var(--navy);
+}
+
+body .helpline small,
+body .helpline span{
+  display:block;
+}
+
+body .helpline small{
+  font-weight:bold;
+  font-size:15px;
+}
+
+body .helpline strong{
+  display:block;
+  color:#875600;
+  font-size:34px;
+  line-height:1.1;
+}
+
+body .helpline span{
+  font-size:14px;
+}
+
+/* =========================
+   NAVIGATION
+body ========================= */
+
+.main-nav{
+  background:var(--navy2);
+  color:#fff;
+}
+
+body .nav-inner{
+  max-width:1400px;
+  margin:auto;
+  display:flex;
+  justify-content:center;
+}
+
+body .nav-inner>a{
+  padding:17px 21px;
+  font-size:var(--font-size-navigation);
+  font-weight:bold;
+  white-space:nowrap;
+}
+
+body .nav-inner>a:hover,
+body .nav-inner>a.active{
+  background:var(--gold);
+  color:#111;
+}
+
+body .nav-inner span{
+  opacity:.8;
+}
+
+
+/* =========================
+   FOOTER
+body ========================= */
+
+footer{
+  background:var(--navy);
+  color:#fff;
+}
+
+body .footer-main{
+  max-width:1350px;
+  margin:auto;
+  padding:40px 4%;
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1.25fr 1fr 1.35fr;
+  gap:28px;
+}
+
+body .footer-brand{
+  display:grid;
+  grid-template-columns:60px 1fr;
+  gap:12px;
+}
+
+body .footer-seal{
+  width:58px;
+  height:58px;
+  font-size:26px;
+  color:#fff;
+  border-color:#ccd6e4;
+  background:transparent;
+}
+
+body .footer-brand h3{
+  margin:4px 0;
+  font-size:17px;
+}
+
+body .footer-brand p{
+  font-size:14px;
+  color:#e4ebf4;
+}
+
+body .footer-brand strong{
+  color:#ffb000;
+  font-size:14px;
+}
+
+body .socials{
+  grid-column:1/-1;
+  display:flex;
+  gap:11px;
+}
+
+body .socials a{
+  width:34px;
+  height:34px;
+  border:1px solid #fff;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+}
+
+body .footer-col{
+  border-left:1px solid rgba(255,255,255,.2);
+  padding-left:22px;
+}
+
+body .footer-col h4{
+  margin:0 0 14px;
+  font-size:16px;
+}
+
+body .footer-col a,
+body .footer-col p{
+  display:block;
+  font-size:15px;
+  color:#e4ebf4;
+  margin:9px 0;
+}
+
+body .helpline-footer>strong{
+  font-size:30px;
+  color:#ffb000;
+}
+
+body .dial{
+  display:inline-block!important;
+  border:1px solid #ffb000;
+  padding:9px 17px;
+  border-radius:6px;
+  color:#fff!important;
+}
+
+body .footer-bottom{
+  border-top:1px solid rgba(255,255,255,.2);
+  padding:17px 4%;
+  display:flex;
+  justify-content:space-between;
+  font-size:14px;
+  color:#e4ebf4;
+}
+
+body .footer-bottom i{
+  display:inline-block;
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:#15bf60;
+  margin-left:4px;
+}
+
+
+/* responsive rules for the shared chrome - identical to the index page's own mobile rules */
+@media(max-width:1050px){
+  body .nav-inner{ overflow:auto; justify-content:flex-start; }
+  body .nav-inner>a{ padding:14px 13px; }
+  body .footer-main{ grid-template-columns:repeat(2,1fr); }
+}
+@media(max-width:700px){
+  body .gov-bar{ display:none; }
+  body .brand-header{ padding:15px; min-height:auto; }
+  body .brand h1{ font-size:23px; }
+  body .brand h2{ font-size:16px; }
+  body .brand p{ font-size:14px; }
+  body .seal{ width:58px; height:58px; font-size:28px; }
+  body .helpline{ display:none; }
+  body .footer-main{ grid-template-columns:1fr; padding:28px 18px; }
+  body .footer-col{ border-left:0; border-top:1px solid rgba(255,255,255,.2); padding:20px 0 0; }
+  body .footer-bottom{ flex-direction:column; gap:9px; padding:15px 18px; }
+}
+@media(max-width:450px){
+  body .brand h1{ font-size:20px; }
+}
+
+/* Shared collapsible citizen navigation at narrow viewports. */
+.citizen-menu-toggle{display:none}
+@media(max-width:700px){
+  body .main-nav{position:relative}
+  body .citizen-menu-toggle{display:block;width:100%;border:0;background:var(--navy2);color:#fff;text-align:left;padding:12px 18px;font:600 16px/1.3 var(--font);cursor:pointer}
+  body .nav-inner{display:none;flex-direction:column;align-items:stretch;overflow:visible;max-height:calc(100dvh - 140px);overflow-y:auto}
+  body .main-nav.is-open .nav-inner{display:flex}
+  body .nav-inner>a{justify-content:flex-start;min-height:48px;padding:12px 18px;border-top:1px solid rgba(255,255,255,.12)}
+}
+
+/* ==========================================================================
+   PART A2 - CONSISTENT PAGE BACKGROUNDS (same grid photo as the index)
+   ========================================================================== */
+
+/* heroes that were a flat blue gradient -> same photo + navy overlay as the other heroes */
+body .notice-hero,
+body .help-hero,
+body .guide-detail-hero{
+  background:
+    linear-gradient(rgba(6,27,58,.78), rgba(8,41,79,.82)),
+    url("assets/electricity-grid-bg.jpg") center/cover no-repeat;
+  color:#fff;
+}
+
+/* full-width solid bands hid the page background -> let the grid photo show through */
+body .search-section,
+body .tender-section,
+body .relief-section,
+body .emergency-section,
+body .faq-section,
+body .complaint-assistance,
+body .contact-section,
+body .process-section,
+body .complaint-form-section,
+body .status-section,
+body .next-guide{
+  background:transparent;
+}
+
+/* ==========================================================================
+   PART A3 - SERVICES + ELECTRICITY GUIDE HEROES = SAME AS COMPLAINTS / NOTICES
+   (dark navy overlay on the grid photo, gold pill label, white title,
+    light paragraph, gold + outline buttons, white card on the right)
+   ========================================================================== */
+
+/* services: same structure as complaints, only the navy overlay was missing */
+body .services-hero{
+  background:
+    linear-gradient(rgba(6,27,58,.78), rgba(8,41,79,.82)),
+    url("assets/electricity-grid-bg.jpg") center/cover no-repeat;
+  color:#fff;
+}
+body .services-hero-content{ min-height:450px; }
+
+/* electricity guide: was the light index-style hero -> convert */
+body .guide-hero{
+  min-height:0;
+  overflow:visible;
+  background:
+    linear-gradient(rgba(6,27,58,.78), rgba(8,41,79,.82)),
+    url("assets/electricity-grid-bg.jpg") center/cover no-repeat;
+  color:#fff;
+}
+body .guide-hero-overlay{ display:none; }
+body .guide-hero-content{
+  max-width:1250px;
+  min-height:450px;
+  padding:65px 25px;
+  gap:50px;
+}
+body .guide-copy .eyebrow{
+  display:inline-block;
+  margin:0;
+  padding:8px 14px;
+  background:var(--gold);
+  color:var(--navy);
+  border-radius:5px;
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+body .guide-copy h2{
+  margin:20px 0 15px;
+  font-size:48px;
+  line-height:1.15;
+  color:#fff;
+}
+body .guide-copy > p:not(.eyebrow){
+  max-width:620px;
+  color:#d9e7f6;
+  font-size:18px;
+  line-height:1.7;
+}
+body .guide-copy .hero-buttons{ margin-top:28px; display:flex; gap:15px; }
+body .guide-copy .btn{ padding:14px 22px; border-radius:7px; font-weight:bold; }
+body .guide-copy .btn-primary{ background:var(--gold); color:#111; border:0; }
+body .guide-copy .btn-outline{ background:transparent; border:2px solid #fff; color:#fff; }
+
+/* right-hand card: white, like the complaints / services cards */
+body .guide-highlight{
+  background:#fff;
+  color:var(--text);
+  border-radius:16px;
+  padding:25px;
+  box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+body .guide-highlight h3{ margin:0 0 12px; font-size:22px; color:var(--navy); }
+body .highlight-item{ border-bottom:1px solid var(--line); }
+body .highlight-item:last-child{ border-bottom:0; }
+body .highlight-item small{ color:var(--muted); }
+
+/* first guide card had no colour (its rule was deleted) -> brand gold gradient */
+body .safety-visual{
+  background:linear-gradient(135deg, #f6a800, #e07b00);
+}
+
+/* System preferences: follow the operating-system theme and accessibility settings. */
+@media (prefers-color-scheme: dark) {
+  :root{
+    --text:#dbe7f5;
+    --muted:#aebdd0;
+    --heading:#f1f5fb;
+    --primary:#79aef0;
+    --line:#304158;
+    --bg:#0d1726;
+    --white:#132238;
+    --shadow:0 8px 25px rgba(0,0,0,.28);
+  }
+
+  html, body{
+    background-color:#0d1726;
+  }
+
+  body{
+    background:
+      linear-gradient(rgba(9,18,31,.94), rgba(9,18,31,.97)),
+      url("assets/electricity-grid-bg.jpg") center/cover fixed no-repeat;
+  }
+
+  body .brand-header,
+  body .seal,
+  body .footer-seal,
+  body .guide-highlight,
+  body :is(.card,.panel,.info-card,.citizen-card,.district-card,.service-card,
+    .status-card,.complaint-form,.quick-access,.content-card,.dashboard-card,
+    .stat-card,.filter-card,.table-card,.notice-card,.report-card,.profile-card){
+    background:#132238 !important;
+  }
+
+  body :is(.brand h1,.brand h2,.brand p,.helpline small,.helpline span,
+    h1,h2,h3,h4,h5,h6,p,small,label,td,th,dt,dd){
+    color:var(--text);
+  }
+
+  body :is(input,select,textarea){
+    background:#0d1726;
+    color:#f1f5fb;
+    border-color:var(--line);
+  }
+
+  body :is(input,select,textarea)::placeholder{
+    color:#98a9c0;
+  }
+
+  body :is(table,tr,thead,tbody){
+    border-color:var(--line);
+  }
+
+  body :is(.table-wrap,.table-container,.table-responsive){
+    background:#132238;
+  }
+
+  body .highlight-item,
+  body .footer-col,
+  body .footer-bottom{
+    border-color:rgba(174,189,208,.22);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html{
+    scroll-behavior:auto;
+  }
+
+  *, *::before, *::after{
+    animation-duration:.01ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.01ms !important;
+  }
+}
+
+@media (pointer: coarse) {
+  body :is(button,a,input,select,textarea){
+    min-height:44px;
+  }
+
+  body .nav-inner>a{
+    min-height:48px;
+  }
+}

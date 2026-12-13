@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Complaints | Sub Divisional Officer Portal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in SDO (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="SDO"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="top-header">
+
+    <div class="header-left">
+
+        <div class="electric-logo">
+            <i class="fa-solid fa-bolt"></i>
+        </div>
+
+        <div>
+            <h1>Smart Electricity Portal</h1>
+            <p>Sub Divisional Officer Monitoring Portal</p>
+        </div>
+
+    </div>
+
+
+    <div class="header-right">
+
+        <div class="notification">
+            <i class="fa-solid fa-bell"></i>
+            <span>4</span>
+        </div>
+
+
+        <div class="officer-profile">
+
+            <div class="profile-icon">
+                <i class="fa-solid fa-user-tie"></i>
+            </div>
+
+            <div>
+                <strong>Welcome, Sub Divisional Officer</strong>
+                <small>Sub Divisional Officer (SDO)</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar">
+
+    <div class="sidebar-title">
+        <i class="fa-solid fa-gauge-high"></i>
+        SUB DIVISIONAL OFFICER PORTAL
+    </div>
+
+
+    <nav>
+
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            Dashboard
+        </a>
+
+
+        <a href="complaints.html" class="active">
+            <i class="fa-solid fa-file-circle-exclamation"></i>
+            Complaints
+            <span class="menu-badge">32</span>
+        </a>
+
+
+        <a href="tasks.html">
+            <i class="fa-solid fa-list-check"></i>
+            Task Monitoring
+            <span class="menu-badge">18</span>
+        </a>
+
+
+        <a href="assign-task.html">
+            <i class="fa-solid fa-user-plus"></i>
+            Assign Task
+        </a>
+
+
+        <a href="officers.html">
+            <i class="fa-solid fa-users"></i>
+            Officers / JE
+        </a>
+
+
+        <a href="escalations.html">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            Escalations
+            <span class="menu-badge danger">5</span>
+        </a>
+
+
+        <a href="reports.html">
+            <i class="fa-solid fa-chart-column"></i>
+            Reports
+        </a>
+
+
+        <a href="notices.html">
+            <i class="fa-solid fa-bullhorn"></i>
+            Notices
+        </a>
+
+        <a href="profile.html">
+    <i class="fa-solid fa-user-tie"></i>
+    <span>Profile</span>
+</a>
+
+
+        <a href="../frontend/index.html">
+            <i class="fa-solid fa-globe"></i>
+            Citizen Portal
+        </a>
+
+    </nav>
+
+
+    <div class="sidebar-bottom">
+
+        <div class="help-box">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <div>
+                <strong>Help Desk</strong>
+                <span>1912</span>
+            </div>
+
+        </div>
+
+
+        <a href="../frontend/login.html?logout=1" class="logout">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Logout
+
+        </a>
+
+    </div>
+
+</aside>
+
+
+<!-- ================= MAIN CONTENT ================= -->
+
+<main class="main-content">
+
+
+    <!-- PAGE HEADING -->
+
+    <section class="page-heading">
+
+        <div>
+
+            <h2>Complaint Monitoring</h2>
+
+            <p>
+                View and monitor complaints under your jurisdiction.
+            </p>
+
+        </div>
+
+
+        <div class="dashboard-date">
+
+            <i class="fa-regular fa-calendar"></i>
+
+            <span id="currentDate">Today</span>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= FILTER AREA ================= -->
+
+    <section class="complaint-filter-card">
+
+        <div class="filter-header">
+
+            <div>
+
+                <h3>Search & Filter Complaints</h3>
+
+                <p>
+                    Find complaints by ID, area, priority or status.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="filter-grid">
+
+
+            <div class="filter-group">
+
+                <label>Search Complaint</label>
+
+                <div class="search-input">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        id="complaintSearch"
+                        placeholder="Complaint ID or issue..."
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <label>Status</label>
+
+                <select id="statusFilter">
+
+                    <option value="all">All Status</option>
+
+                    <option value="pending">Pending</option>
+
+                    <option value="progress">In Progress</option>
+
+                    <option value="resolved">Resolved</option>
+
+                    <option value="escalated">Escalated</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <label>Priority</label>
+
+                <select id="priorityFilter">
+
+                    <option value="all">All Priority</option>
+
+                    <option value="high">High</option>
+
+                    <option value="medium">Medium</option>
+
+                    <option value="low">Low</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <label>Area</label>
+
+                <select id="areaFilter">
+
+                    <option value="all">All Areas</option>
+
+                    <option value="Aligarh">Aligarh</option>
+
+                    <option value="Quarsi">Quarsi</option>
+
+                    <option value="Ramghat Road">Ramghat Road</option>
+
+                    <option value="Gandhi Park">Gandhi Park</option>
+
+                </select>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= SUMMARY ================= -->
+
+    <section class="complaint-summary">
+
+
+        <div class="summary-box">
+
+            <span>Total</span>
+
+            <strong>128</strong>
+
+        </div>
+
+
+        <div class="summary-box pending-box">
+
+            <span>Pending</span>
+
+            <strong>32</strong>
+
+        </div>
+
+
+        <div class="summary-box progress-box">
+
+            <span>In Progress</span>
+
+            <strong>18</strong>
+
+        </div>
+
+
+        <div class="summary-box resolved-box">
+
+            <span>Resolved</span>
+
+            <strong>78</strong>
+
+        </div>
+
+
+        <div class="summary-box escalated-box">
+
+            <span>Escalated</span>
+
+            <strong>5</strong>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= COMPLAINT TABLE ================= -->
+
+    <section class="content-card complaints-card">
+
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>All Complaints</h3>
+
+                <p>
+                    Complaints received from citizens
+                </p>
+
+            </div>
+
+
+            <button class="refresh-btn" onclick="location.reload()">
+
+                <i class="fa-solid fa-rotate"></i>
+
+                Refresh
+
+            </button>
+
+        </div>
+
+
+
+        <div class="table-container">
+
+            <table id="complaintsTable">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Complaint ID</th>
+
+                        <th>Issue</th>
+
+                        <th>Area</th>
+
+                        <th>Assigned JE</th>
+
+                        <th>Source</th>
+
+                        <th>Priority</th>
+
+                        <th>Status</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <tr>
+
+                        <td>UPPCL26090021</td>
+
+                        <td>Transformer Fault</td>
+
+                        <td>Aligarh</td>
+
+                        <td>Rajesh Kumar</td>
+
+                        <td>
+                            <span class="assignment auto">
+                                <i class="fa-solid fa-robot"></i>
+                                Auto
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="priority high">
+                                High
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="status pending">
+                                Pending
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="task-details.html" class="view-btn">
+                                View
+                            </a>
+                        </td>
+
+                    </tr>
+
+
+
+                    <tr>
+
+                        <td>UPPCL26090020</td>
+
+                        <td>Power Outage</td>
+
+                        <td>Ramghat Road</td>
+
+                        <td>Mohit Sharma</td>
+
+                        <td>
+                            <span class="assignment auto">
+                                <i class="fa-solid fa-robot"></i>
+                                Auto
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="priority medium">
+                                Medium
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="status progress">
+                                In Progress
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="task-details.html" class="view-btn">
+                                View
+                            </a>
+                        </td>
+
+                    </tr>
+
+
+
+                    <tr>
+
+                        <td>UPPCL26090019</td>
+
+                        <td>Damaged Pole</td>
+
+                        <td>Quarsi</td>
+
+                        <td>Amit Singh</td>
+
+                        <td>
+                            <span class="assignment manual">
+                                <i class="fa-solid fa-user-tie"></i>
+                                SDO
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="priority high">
+                                High
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="status progress">
+                                In Progress
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="task-details.html" class="view-btn">
+                                View
+                            </a>
+                        </td>
+
+                    </tr>
+
+
+
+                    <tr>
+
+                        <td>UPPCL26090018</td>
+
+                        <td>Voltage Fluctuation</td>
+
+                        <td>Gandhi Park</td>
+
+                        <td>Vikash Kumar</td>
+
+                        <td>
+                            <span class="assignment auto">
+                                <i class="fa-solid fa-robot"></i>
+                                Auto
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="priority low">
+                                Low
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="status resolved">
+                                Resolved
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="task-details.html" class="view-btn">
+                                View
+                            </a>
+                        </td>
+
+                    </tr>
+
+
+
+                    <tr>
+
+                        <td>UPPCL26090017</td>
+
+                        <td>Electric Line Fault</td>
+
+                        <td>Aligarh</td>
+
+                        <td>Rajesh Kumar</td>
+
+                        <td>
+                            <span class="assignment manual">
+                                <i class="fa-solid fa-user-tie"></i>
+                                Executive Engineer
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="priority high">
+                                High
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="status escalated">
+                                Escalated
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="task-details.html" class="view-btn">
+                                View
+                            </a>
+                        </td>
+
+                    </tr>
+
+
+
+                    <tr>
+
+                        <td>UPPCL26090016</td>
+
+                        <td>Street Light Fault</td>
+
+                        <td>Quarsi</td>
+
+                        <td>Amit Singh</td>
+
+                        <td>
+                            <span class="assignment auto">
+                                <i class="fa-solid fa-robot"></i>
+                                Auto
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="priority low">
+                                Low
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="status resolved">
+                                Resolved
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="task-details.html" class="view-btn">
+                                View
+                            </a>
+                        </td>
+
+                    </tr>
+
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <!-- PAGINATION -->
+
+        <div class="pagination">
+
+            <button class="page-btn active">1</button>
+
+            <button class="page-btn">2</button>
+
+            <button class="page-btn">3</button>
+
+            <span>...</span>
+
+            <button class="page-btn">10</button>
+
+            <button class="next-btn">
+                Next
+                <i class="fa-solid fa-angle-right"></i>
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= ASSIGNMENT INFORMATION ================= -->
+
+    <section class="content-card assignment-info-card">
+
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>Complaint Assignment System</h3>
+
+                <p>
+                    How complaints reach the responsible officer
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="assignment-workflow">
+
+
+            <div class="assignment-step">
+
+                <div class="assignment-icon">
+                    <i class="fa-solid fa-file-circle-plus"></i>
+                </div>
+
+                <strong>Citizen Complaint</strong>
+
+                <span>
+                    Complaint submitted
+                </span>
+
+            </div>
+
+
+            <i class="fa-solid fa-arrow-right assignment-arrow"></i>
+
+
+            <div class="assignment-step">
+
+                <div class="assignment-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <strong>Location Identified</strong>
+
+                <span>
+                    Area determined
+                </span>
+
+            </div>
+
+
+            <i class="fa-solid fa-arrow-right assignment-arrow"></i>
+
+
+            <div class="assignment-step">
+
+                <div class="assignment-icon">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+
+                <strong>Auto Assignment</strong>
+
+                <span>
+                    Responsible JE selected
+                </span>
+
+            </div>
+
+
+            <i class="fa-solid fa-arrow-right assignment-arrow"></i>
+
+
+            <div class="assignment-step">
+
+                <div class="assignment-icon">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+
+                <strong>SDO / Executive Engineer</strong>
+
+                <span>
+                    Monitor or reassign
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="dashboard-footer">
+
+        <p>
+            © 2026 Smart Electricity Citizen Portal |
+            Officer Monitoring System
+        </p>
+
+        <p>
+            Emergency Helpline:
+            <strong>1912</strong>
+        </p>
+
+    </footer>
+
+
+</main>
+
+
+<script src="js/script.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+</html>

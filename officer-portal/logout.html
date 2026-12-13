@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Logout | UPPCL Junior Engineer Portal</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+
+        /* =====================================================
+           LOGOUT PAGE
+        ===================================================== */
+
+        .logout-page {
+            min-height: calc(100vh - 80px);
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            padding: 40px 20px;
+        }
+
+
+        .logout-card {
+            width: 100%;
+            max-width: 520px;
+
+            background: #ffffff;
+
+            border: 1px solid #dce3ec;
+
+            border-radius: 12px;
+
+            padding: 40px;
+
+            text-align: center;
+
+            box-shadow: 0 8px 30px rgba(20, 50, 90, 0.08);
+        }
+
+
+        /* Icon */
+
+        .logout-icon {
+            width: 75px;
+            height: 75px;
+
+            margin: 0 auto 20px;
+
+            border-radius: 50%;
+
+            background: #e7f0ff;
+
+            color: #0b3d91;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 30px;
+        }
+
+
+        /* Heading */
+
+        .logout-card h1 {
+            margin: 0 0 10px;
+
+            color: #17365d;
+
+            font-size: 25px;
+
+            font-weight: 700;
+        }
+
+
+        .logout-card > p {
+            margin: 0 auto 25px;
+
+            max-width: 410px;
+
+            color: #52647a;
+
+            font-size: 14px;
+
+            line-height: 1.6;
+        }
+
+
+        /* Officer information */
+
+        .logout-user {
+            display: flex;
+
+            align-items: center;
+
+            text-align: left;
+
+            gap: 13px;
+
+            padding: 15px;
+
+            margin-bottom: 25px;
+
+            background: #f7f9fc;
+
+            border: 1px solid #e3e9ef;
+
+            border-radius: 8px;
+        }
+
+
+        .logout-user-icon {
+            width: 45px;
+            height: 45px;
+
+            flex-shrink: 0;
+
+            border-radius: 50%;
+
+            background: #e7f0ff;
+
+            color: #0b3d91;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+        }
+
+
+        .logout-user-info {
+            display: flex;
+
+            flex-direction: column;
+        }
+
+
+        .logout-user-info strong {
+            color: #17365d;
+
+            font-size: 14px;
+        }
+
+
+        .logout-user-info span {
+            margin-top: 3px;
+
+            color: #64748b;
+
+            font-size: 11px;
+        }
+
+
+        /* Security message */
+
+        .logout-security {
+            display: flex;
+
+            align-items: flex-start;
+
+            gap: 10px;
+
+            text-align: left;
+
+            padding: 13px;
+
+            margin-bottom: 25px;
+
+            background: #f8fafc;
+
+            border-left: 3px solid #0b3d91;
+
+            border-radius: 5px;
+        }
+
+
+        .logout-security i {
+            color: #0b3d91;
+
+            margin-top: 2px;
+
+            font-size: 14px;
+        }
+
+
+        .logout-security p {
+            margin: 0;
+
+            color: #52647a;
+
+            font-size: 11px;
+
+            line-height: 1.5;
+        }
+
+
+        /* Buttons */
+
+        .logout-actions {
+            display: flex;
+
+            justify-content: center;
+
+            gap: 12px;
+        }
+
+
+        .logout-cancel-btn,
+        .logout-confirm-btn {
+            display: inline-flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            gap: 8px;
+
+            min-width: 145px;
+
+            padding: 11px 18px;
+
+            border-radius: 6px;
+
+            font-size: 13px;
+
+            font-weight: 600;
+
+            text-decoration: none;
+
+            cursor: pointer;
+
+            transition: 0.2s;
+        }
+
+
+        .logout-cancel-btn {
+            background: #ffffff;
+
+            color: #52647a;
+
+            border: 1px solid #d4dee7;
+        }
+
+
+        .logout-cancel-btn:hover {
+            background: #f1f5f9;
+
+            color: #17365d;
+        }
+
+
+        .logout-confirm-btn {
+            background: #0b3d91;
+
+            color: #ffffff;
+
+            border: 1px solid #0b3d91;
+        }
+
+
+        .logout-confirm-btn:hover {
+            background: #082f70;
+
+            border-color: #082f70;
+        }
+
+
+        /* Footer */
+
+        .logout-footer {
+            margin-top: 25px;
+
+            padding-top: 18px;
+
+            border-top: 1px solid #edf1f4;
+
+            color: #8a98a5;
+
+            font-size: 10px;
+
+            line-height: 1.5;
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width: 700px) {
+
+            .logout-page {
+                padding: 25px 15px;
+            }
+
+
+            .logout-card {
+                padding: 30px 20px;
+            }
+
+
+            .logout-actions {
+                flex-direction: column;
+            }
+
+
+            .logout-cancel-btn,
+            .logout-confirm-btn {
+                width: 100%;
+            }
+
+        }
+
+    </style>
+
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in JE (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="JE"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header class="top-header">
+
+    <div class="header-left">
+
+        <div class="logo">
+            <i class="fa-solid fa-bolt"></i>
+        </div>
+
+        <div class="portal-title">
+
+            <h2>UPPCL Junior Engineer Portal</h2>
+
+            <p>
+                Uttar Pradesh Power Corporation Limited
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="header-right">
+
+        <button class="notification-btn">
+
+            <i class="fa-regular fa-bell"></i>
+
+            <span>3</span>
+
+        </button>
+
+
+        <div class="officer-profile">
+
+            <div class="profile-icon">
+
+                <i class="fa-solid fa-user"></i>
+
+            </div>
+
+
+            <div class="profile-text">
+
+                <strong>Welcome, Junior Engineer</strong>
+
+                <small>Junior Engineer (JE)</small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<!-- =========================================================
+     MAIN CONTENT
+========================================================= -->
+
+<main class="main-content"
+      style="margin-left:0; width:100%; padding-top:35px;">
+
+
+    <div class="logout-page">
+
+
+        <!-- =================================================
+             LOGOUT CARD
+        ================================================== -->
+
+        <div class="logout-card">
+
+
+            <!-- ICON -->
+
+            <div class="logout-icon">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+            </div>
+
+
+            <!-- TITLE -->
+
+            <h1>
+                Sign Out of Junior Engineer Portal?
+            </h1>
+
+
+            <p>
+                You are about to sign out from the UPPCL Junior Engineer Portal.
+                Make sure you have completed your current activities
+                before logging out.
+            </p>
+
+
+            <!-- OFFICER -->
+
+            <div class="logout-user">
+
+                <div class="logout-user-icon">
+
+                    <i class="fa-solid fa-user"></i>
+
+                </div>
+
+
+                <div class="logout-user-info">
+
+                    <strong>
+                        Rajesh Kumar
+                    </strong>
+
+                    <span>
+                        Junior Engineer (JE) • Aligarh Division
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- SECURITY MESSAGE -->
+
+            <div class="logout-security">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <p>
+                    For security, always sign out when using a shared
+                    or departmental computer.
+                </p>
+
+            </div>
+
+
+            <!-- BUTTONS -->
+
+            <div class="logout-actions">
+
+
+                <a href="index.html"
+                   class="logout-cancel-btn">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Stay Logged In
+
+                </a>
+
+
+                <a href="../frontend/login.html?logout=1"
+                   class="logout-confirm-btn">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Sign Out
+
+                </a>
+
+
+            </div>
+
+
+            <!-- FOOTER -->
+
+            <div class="logout-footer">
+
+                <i class="fa-solid fa-bolt"></i>
+
+                UPPCL Junior Engineer Portal
+
+                <br>
+
+                Uttar Pradesh Power Corporation Limited
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</main>
+
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assigned Tasks | UPPCL Junior Engineer Portal</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in JE (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="JE"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="top-header">
+
+    <div class="header-left">
+
+        <div class="logo">
+            <i class="fa-solid fa-bolt"></i>
+        </div>
+
+        <div class="portal-title">
+            <h2>UPPCL Junior Engineer Portal</h2>
+            <p>Uttar Pradesh Power Corporation Limited</p>
+        </div>
+
+    </div>
+
+    <div class="header-right">
+
+        <button class="notification-btn">
+            <i class="fa-regular fa-bell"></i>
+            <span>3</span>
+        </button>
+
+        <div class="officer-profile">
+
+            <div class="profile-icon">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div>
+                <strong>Welcome, Junior Engineer</strong>
+                <small>Junior Engineer (JE)</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================= MAIN LAYOUT ================= -->
+<div class="dashboard-container">
+
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+
+        <div class="sidebar-title">
+            <i class="fa-solid fa-gauge-high"></i>
+            JUNIOR ENGINEER PORTAL
+        </div>
+
+
+        <nav class="sidebar-menu">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+
+            <a href="complaints.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                My Complaints
+                <span class="menu-badge">32</span>
+            </a>
+
+            <a href="assigned-tasks.html" class="active">
+                <i class="fa-solid fa-list-check"></i>
+                Assigned Tasks
+                <span class="menu-badge">12</span>
+            </a>
+
+            
+
+            <a href="in-progress.html">
+                <i class="fa-solid fa-spinner"></i>
+                In Progress
+                <span class="menu-badge">18</span>
+            </a>
+
+            <a href="resolved.html">
+                <i class="fa-solid fa-circle-check"></i>
+                Resolved
+                <span class="menu-badge">78</span>
+            </a>
+
+            <a href="escalation.html">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                Escalations
+                <span class="menu-badge">3</span>
+            </a>
+
+            <a href="field-update.html">
+                <i class="fa-solid fa-camera"></i>
+                Field Updates
+            </a>
+
+            <a href="reports.html">
+                <i class="fa-solid fa-chart-column"></i>
+                Reports
+            </a>
+
+           
+
+            <a href="notices.html">
+                <i class="fa-solid fa-bullhorn"></i>
+                Notices
+            </a>
+
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </a>
+
+            <a href="../frontend/index.html">
+                <i class="fa-solid fa-globe"></i>
+                <span>Citizen Portal</span>
+            </a>
+            <a href="logout.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+
+        </nav>
+
+
+        <!-- Help Desk -->
+        <div class="help-desk">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <div>
+                <strong>Help Desk</strong>
+                <p>1912</p>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- ================= CONTENT ================= -->
+    <main class="main-content">
+
+        <div class="page-heading">
+
+            <div>
+                <h1>Assigned Tasks</h1>
+
+                <p>
+                    View and manage tasks assigned to you
+                </p>
+            </div>
+
+            <button class="filter-btn">
+                <i class="fa-solid fa-filter"></i>
+                Filter
+            </button>
+
+        </div>
+
+
+        <!-- ================= TASK SUMMARY ================= -->
+        <div class="stats-grid">
+
+            <div class="stat-card">
+
+                <div>
+                    <p>Total Tasks</p>
+                    <h2>12</h2>
+                </div>
+
+                <div class="stat-icon blue">
+                    <i class="fa-solid fa-list-check"></i>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div>
+                    <p>Pending</p>
+                    <h2>5</h2>
+                </div>
+
+                <div class="stat-icon orange">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div>
+                    <p>In Progress</p>
+                    <h2>4</h2>
+                </div>
+
+                <div class="stat-icon purple">
+                    <i class="fa-solid fa-spinner"></i>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div>
+                    <p>Completed</p>
+                    <h2>3</h2>
+                </div>
+
+                <div class="stat-icon green">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= TASK TABLE ================= -->
+        <div class="content-card">
+
+            <div class="card-header">
+
+                <div>
+                    <h2>My Assigned Tasks</h2>
+
+                    <p>
+                        Tasks assigned by SDO / Executive Engineer
+                    </p>
+                </div>
+
+                <span class="complaint-count">
+                    12 Tasks
+                </span>
+
+            </div>
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Task ID</th>
+                            <th>Task Type</th>
+                            <th>Location</th>
+                            <th>Priority</th>
+                            <th>Deadline</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>
+                                <strong>TASK-001</strong>
+                            </td>
+
+                            <td>
+                                Transformer Fault
+                            </td>
+
+                            <td>
+                                Ramghat Road
+                            </td>
+
+                            <td>
+                                <span class="priority high">
+                                    High
+                                </span>
+                            </td>
+
+                            <td>
+                                05 Sep 2026
+                            </td>
+
+                            <td>
+                                <span class="status pending">
+                                    Pending
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="task-details.html" class="action-btn">
+                                    View
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <strong>TASK-002</strong>
+                            </td>
+
+                            <td>
+                                Damaged Pole
+                            </td>
+
+                            <td>
+                                Sasni Gate
+                            </td>
+
+                            <td>
+                                <span class="priority high">
+                                    High
+                                </span>
+                            </td>
+
+                            <td>
+                                05 Sep 2026
+                            </td>
+
+                            <td>
+                                <span class="status progress">
+                                    In Progress
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="task-details.html" class="action-btn">
+                                    View
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <strong>TASK-003</strong>
+                            </td>
+
+                            <td>
+                                Power Outage
+                            </td>
+
+                            <td>
+                                Quarsi
+                            </td>
+
+                            <td>
+                                <span class="priority medium">
+                                    Medium
+                                </span>
+                            </td>
+
+                            <td>
+                                06 Sep 2026
+                            </td>
+
+                            <td>
+                                <span class="status pending">
+                                    Pending
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="task-details.html" class="action-btn">
+                                    View
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <strong>TASK-004</strong>
+                            </td>
+
+                            <td>
+                                Cable Fault
+                            </td>
+
+                            <td>
+                                Marris Road
+                            </td>
+
+                            <td>
+                                <span class="priority medium">
+                                    Medium
+                                </span>
+                            </td>
+
+                            <td>
+                                07 Sep 2026
+                            </td>
+
+                            <td>
+                                <span class="status progress">
+                                    In Progress
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="task-details.html" class="action-btn">
+                                    View
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <strong>TASK-005</strong>
+                            </td>
+
+                            <td>
+                                Meter Complaint
+                            </td>
+
+                            <td>
+                                Civil Lines
+                            </td>
+
+                            <td>
+                                <span class="priority low">
+                                    Low
+                                </span>
+                            </td>
+
+                            <td>
+                                08 Sep 2026
+                            </td>
+
+                            <td>
+                                <span class="status completed">
+                                    Completed
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="task-details.html" class="action-btn">
+                                    View
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= TASK INFORMATION ================= -->
+        <div class="content-card task-info-card">
+
+            <div class="card-header">
+
+                <div>
+                    <h2>Officer Task Workflow</h2>
+
+                    <p>
+                        Follow the standard workflow for assigned field tasks.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="workflow">
+
+                <div class="workflow-step">
+
+                    <div class="workflow-icon">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+
+                    <strong>Task Assigned</strong>
+
+                    <p>
+                        SDO / Executive Engineer assigns the task
+                    </p>
+
+                </div>
+
+
+                <div class="workflow-arrow">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+
+
+                <div class="workflow-step">
+
+                    <div class="workflow-icon">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+
+                    <strong>Review Task</strong>
+
+                    <p>
+                        JE reviews complaint details
+                    </p>
+
+                </div>
+
+
+                <div class="workflow-arrow">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+
+
+                <div class="workflow-step">
+
+                    <div class="workflow-icon">
+                        <i class="fa-solid fa-person-digging"></i>
+                    </div>
+
+                    <strong>Field Work</strong>
+
+                    <p>
+                        Visit location and perform work
+                    </p>
+
+                </div>
+
+
+                <div class="workflow-arrow">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+
+
+                <div class="workflow-step">
+
+                    <div class="workflow-icon">
+                        <i class="fa-solid fa-camera"></i>
+                    </div>
+
+                    <strong>Update Proof</strong>
+
+                    <p>
+                        Upload photo/GPS proof
+                    </p>
+
+                </div>
+
+
+                <div class="workflow-arrow">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+
+
+                <div class="workflow-step">
+
+                    <div class="workflow-icon">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+
+                    <strong>Complete</strong>
+
+                    <p>
+                        Submit task for verification
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<script src="js/script.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+</html>

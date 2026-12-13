@@ -1,0 +1,560 @@
+/* ==========================================================================
+   SMART ELECTRICITY PORTAL - PORTAL THEME (officer / upper-officer / xen)
+   Load AFTER ../shared/theme.css and the portal's own stylesheet.
+   Applies the citizen index design (font, colours, borders, radius,
+   shadows, background) to the internal portals.
+   ========================================================================== */
+
+/* ---- page background: same grid image + overlay as citizen body ---- */
+/* theme.css sets it on <body>; portals set a solid colour on <html>, so clear it */
+html{ background:none; }
+body .dashboard-container,
+body .xen-container{
+  background:transparent;
+}
+
+/* ---- typography ---- */
+body h1,body h2,body h3,body h4,body h5,body h6{
+  font-family:var(--font);
+  color:var(--navy);
+}
+body input,body select,body textarea,body button,body table{
+  font-family:var(--font);
+}
+body p{ color:var(--muted); }
+
+/* ---- header (white bar, same as citizen .brand-header) ---- */
+body .top-header,
+body .xen-header{
+  background:#fff;
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 10px rgba(12,34,62,.06);
+  font-family:var(--font);
+}
+/* logo = same seal look as citizen */
+body .logo,
+body .electric-logo{
+  width:50px;
+  height:50px;
+  border-radius:50%;
+  border:3px solid #777;
+  background:#fafafa;
+  color:var(--navy);
+  display:grid;
+  place-items:center;
+  font-size:22px;
+}
+body .portal-title h2,
+body .header-left h1,
+body .xen-header h1{
+  margin:0;
+  font-size:22px;
+  font-weight:700;
+  color:var(--navy);
+  line-height:1.2;
+}
+body .portal-title p,
+body .header-left p,
+body .xen-header p{
+  margin:2px 0 0;
+  font-size:14px;
+  color:var(--muted);
+}
+body .officer-profile strong,
+body .xen-profile strong{ color:var(--navy); }
+body .officer-profile small,
+body .xen-profile span{ color:var(--muted); }
+body .profile-icon,
+body .profile-avatar{
+  background:var(--navy2);
+  color:#fff;
+  border:2px solid var(--gold);
+}
+body .notification-btn,
+body .notification{
+  color:var(--navy);
+}
+body .notification-btn span,
+body .notification span,
+body .notification-badge{
+  background:var(--red);
+  color:#fff;
+}
+
+/* ---- sidebar = citizen nav bar colours ---- */
+body .sidebar,
+body .xen-sidebar{
+  background:var(--navy2);
+  color:#fff;
+  border-right:0;
+}
+body .sidebar-title{
+  background:var(--navy);
+  color:#fff;
+  font-size:14px;
+  font-weight:700;
+  letter-spacing:1.3px;
+  text-transform:uppercase;
+  border-bottom:0;
+}
+body .xen-logo{
+  background:var(--navy);
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+body .xen-logo h2{ color:#fff; font-size:22px; }
+body .xen-logo p{ color:#ccd7e7; }
+
+body .sidebar-menu a,
+body .sidebar nav a,
+body .xen-menu a{
+  color:#fff;
+  font-size:15px;
+  font-weight:700;
+  border-left:0;
+  border-radius:0;
+  background:transparent;
+}
+body .sidebar-menu a i,
+body .sidebar nav a i,
+body .menu-icon{ color:inherit; }
+body .sidebar-menu a:hover,
+body .sidebar-menu a.active,
+body .sidebar nav a:hover,
+body .sidebar nav a.active,
+body .xen-menu a:hover,
+body .xen-menu a.active{
+  background:var(--gold);
+  color:#111;
+  border-left:0;
+}
+/* count badges in menu */
+body .sidebar-menu a b,
+body .menu-badge{
+  background:var(--gold);
+  color:#111;
+  border-radius:20px;
+  font-weight:700;
+  font-size:12px;
+  line-height:1;
+  min-width:26px;
+  height:22px;
+  padding:0 8px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+}
+body .menu-badge.danger{ background:var(--red); color:#fff; }
+body .sidebar-menu a.active b,
+body .sidebar nav a.active .menu-badge{
+  background:var(--navy);
+  color:#fff;
+}
+
+/* help-desk block at bottom of sidebar */
+body .help-desk,
+body .help-box{
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.17);
+  border-radius:var(--radius);
+  color:#fff;
+}
+body .help-desk strong,
+body .help-box strong{ color:#fff; }
+body .help-desk p,
+body .help-box span{
+  color:var(--gold);       /* same gold as citizen helpline number */
+  font-weight:700;
+  font-size:22px;
+  opacity:1;
+}
+body .help-desk > i,
+body .help-box > i{ color:var(--gold); }
+body .logout{ color:#fff; }
+body .logout:hover{ background:var(--gold); color:#111; }
+
+/* ---- content area ---- */
+body .main-content,
+body .xen-main{
+  background:transparent;
+  color:var(--text);
+}
+body .xen-content{ padding:30px; }
+body .main-content{ padding-left:30px; padding-right:30px; }
+
+body .dashboard-header h1,
+body .page-heading h2,
+body .main-content > h1{
+  color:var(--navy);
+  font-weight:700;
+}
+body .dashboard-header p,
+body .page-heading p{ color:var(--muted); }
+
+/* ---- cards: same border / radius / shadow as .info-card ---- */
+body .card,
+body .dashboard-card,
+body .stat-card,
+body .panel-card,
+body .content-card,
+body .task-actions-card,
+body .field-update-card,
+body .action-card,
+body .summary-card,
+body .filter-card,
+body .complaints-card,
+body .performance-card,
+body .profile-card,
+body .security-card,
+body .report-card,
+body .report-export-card,
+body .report-filter-card,
+body .report-summary-card,
+body .workflow-card,
+body .notice-card,
+body .notice-filter-card,
+body .notice-summary-card,
+body .escalation-summary-card,
+body .escalation-table-card,
+body .officer-summary-card,
+body .complaint-filter-card,
+body .jurisdiction-card,
+body .assign-card,
+body .assignment-info-card,
+body .wide-report-card,
+body .profile-header-card,
+body .xen-welcome{
+  background:rgba(255,255,255,.97);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+body .card-header h2,
+body .card-header h3,
+body .section-header h3,
+body .section-title h3{
+  color:var(--navy);
+  font-weight:700;
+}
+body .card-header p,
+body .section-header p{ color:var(--muted); }
+body .card-header > a:not([class*="btn"]){ color:#1254bd; font-weight:700; }
+
+/* ---- buttons: citizen .btn / .btn-primary ---- */
+body .primary-btn,
+body .assign-btn,
+body .add-notice-btn,
+body .submit-update-btn,
+body .upload-btn,
+body .report-generate-btn,
+body .edit-profile-btn,
+body .next-btn,
+body .refresh-btn,
+body .filter-btn,
+body .notice-filter-btn,
+body .export-btn,
+body .view-btn,
+body .officer-view-btn,
+body .escalation-view-btn,
+body .notice-view-btn,
+body .table-btn,
+body .action-btn,
+body .task-start-btn,
+body .task-field-btn,
+body .map-btn{
+  background:var(--gold);
+  color:#111;
+  border:0;
+  border-radius:7px;
+  font-family:var(--font);
+  font-weight:700;
+  cursor:pointer;
+}
+body .primary-btn:hover,
+body .assign-btn:hover,
+body .add-notice-btn:hover,
+body .submit-update-btn:hover,
+body .upload-btn:hover,
+body .report-generate-btn:hover,
+body .edit-profile-btn:hover,
+body .next-btn:hover,
+body .refresh-btn:hover,
+body .filter-btn:hover,
+body .notice-filter-btn:hover,
+body .export-btn:hover,
+body .view-btn:hover,
+body .officer-view-btn:hover,
+body .escalation-view-btn:hover,
+body .notice-view-btn:hover,
+body .table-btn:hover,
+body .action-btn:hover,
+body .task-start-btn:hover,
+body .task-field-btn:hover,
+body .map-btn:hover{
+  background:#ffb81f;
+  color:#111;
+}
+/* secondary = citizen .btn-outline */
+body .secondary-btn,
+body .cancel-btn,
+body .security-btn{
+  background:rgba(255,255,255,.65);
+  color:#172b46;
+  border:2px solid #172b46;
+  border-radius:7px;
+  font-family:var(--font);
+  font-weight:700;
+}
+body .secondary-btn:hover,
+body .cancel-btn:hover,
+body .security-btn:hover{
+  background:#172b46;
+  color:#fff;
+}
+/* danger = citizen .theft-btn */
+body .task-escalate-btn,
+body .warning-btn{
+  background:#ed2929;
+  color:#fff;
+  border:0;
+  border-radius:7px;
+  font-weight:700;
+}
+
+/* ---- tables ---- */
+body table{ color:var(--text); }
+body th{
+  background:#f4f7fb;
+  color:var(--navy);
+  font-weight:700;
+  border-bottom:1px solid var(--line);
+}
+body td{ border-bottom:1px solid var(--line); }
+body tbody tr:hover{ background:#f8fbff; }
+body .table-container,
+body .table-wrapper,
+body .escalation-table-wrapper{
+  border-radius:var(--radius);
+}
+
+/* ---- forms ---- */
+body input,
+body select,
+body textarea{
+  border:1px solid var(--line);
+  border-radius:9px;
+  color:var(--text);
+  background:#fff;
+}
+body input:focus,
+body select:focus,
+body textarea:focus{
+  outline:0;
+  border-color:var(--blue);
+  box-shadow:0 0 0 3px rgba(21,86,168,.14);
+}
+body label{ color:var(--navy); font-weight:700; }
+
+/* ---- status / priority pills: citizen semantic colours ---- */
+body .priority.high,body .priority-high,
+body .status.critical,body .status-critical,
+body .escalation-status.critical{
+  background:#fde8e8; color:var(--red);
+}
+body .priority.medium,
+body .status.pending,body .status-pending,
+body .escalation-status.pending,body .status-badge.pending{
+  background:#fff3d6; color:#9a6200;
+}
+body .priority.low,
+body .status.resolved,body .status-resolved,
+body .status.completed,
+body .escalation-status.resolved{
+  background:#e3f4ea; color:var(--green);
+}
+body .status.in-progress,body .status.progress,body .status-progress,
+body .escalation-status.review{
+  background:#e8f1ff; color:var(--blue);
+}
+
+/* ---- xen footer ---- */
+body .xen-footer,
+body .dashboard-footer{
+  background:var(--navy);
+  color:#c9d3e1;
+  border-top:0;
+  font-size:12px;
+}
+body .dashboard-footer strong{ color:var(--gold); }
+
+/* ---- links ---- */
+body .main-content a:not([class]),
+body .xen-content a:not([class]){ color:#1254bd; }
+
+/* ---- xen: table was forced to 850px inside a ~700px card (Status column cut off) ---- */
+body .xen-table{ min-width:620px; }
+body .progress-fill{ background:var(--blue); }
+body .progress-bar{ background:var(--line); }
+
+/* ---- remaining primary / active states -> citizen gold ---- */
+body .logout-confirm-btn,
+body .location-action,
+body .task-actions .task-start-btn,
+body .task-actions .task-field-btn,
+body .pagination-buttons button.active,
+body .escalation-page-btn.active,
+body .page-btn.active,
+body button.active{
+  background:var(--gold);
+  color:#111;
+  border-color:var(--gold);
+  font-weight:700;
+}
+body .logout-confirm-btn:hover,
+body .location-action:hover,
+body .task-actions .task-start-btn:hover,
+body .task-actions .task-field-btn:hover,
+body .escalation-page-btn.active:hover,
+body .pagination-buttons button.active:hover{
+  background:#ffb81f;
+  color:#111;
+}
+body .task-actions .task-escalate-btn{ background:#ed2929; color:#fff; }
+
+/* ---------- phones: let grid cards shrink instead of pushing the page wider ---------- */
+body .main-content > *,
+body .main-content [class*="grid"] > *,
+body .main-content [class*="layout"] > *,
+body .main-content [class*="row"] > *,
+body .xen-content [class*="grid"] > *,
+body .xen-content [class*="layout"] > *{ min-width:0; }
+body .stat-card{ min-width:0; }
+@media(max-width:640px){
+  body :has(> .stat-card){ grid-template-columns:1fr !important; }
+  body .main-content{ padding-left:16px; padding-right:16px; overflow-x:clip; }
+}
+
+/* Shared mobile drawer and content sizing for JE, SDO and XEN workspaces. */
+.officer-mobile-menu,.officer-menu-backdrop{display:none}
+@media(max-width:900px){
+  body:has(.officer-mobile-menu) .sidebar,
+  body:has(.officer-mobile-menu) .xen-sidebar{position:fixed!important;z-index:1200!important;top:70px!important;bottom:0!important;left:0!important;width:min(290px,86vw)!important;height:auto!important;min-width:0!important;max-height:calc(100dvh - 70px);overflow-y:auto;transform:translateX(-105%)!important;transition:transform .22s ease;box-shadow:0 8px 28px rgba(0,0,0,.3)}
+  body:has(.officer-mobile-menu).officer-nav-open .sidebar,
+  body:has(.officer-mobile-menu).officer-nav-open .xen-sidebar{transform:translateX(0)!important}
+  body:has(.officer-mobile-menu) .main-content,
+  body:has(.officer-mobile-menu) .xen-main{margin-left:0!important;width:100%!important;max-width:100%}
+  body:has(.officer-mobile-menu) .sidebar-title{font-size:16px!important;text-align:left!important;padding:18px 22px!important}
+  body:has(.officer-mobile-menu) .sidebar nav a{font-size:15px!important;justify-content:flex-start!important;padding:12px 16px!important}
+  body:has(.officer-mobile-menu) .sidebar nav a i{margin-right:12px!important;width:20px!important}
+  body:has(.officer-mobile-menu) .sidebar-bottom .help-box div,
+  body:has(.officer-mobile-menu) .sidebar-bottom .logout{display:initial!important}
+  body:has(.officer-mobile-menu) .xen-logo h2{font-size:20px!important}
+  body:has(.officer-mobile-menu) .xen-logo h2:before{content:none!important}
+  body:has(.officer-mobile-menu) .xen-logo p,
+  body:has(.officer-mobile-menu) .xen-menu a span:not(.menu-icon){display:initial!important}
+  body:has(.officer-mobile-menu) .xen-menu a{justify-content:flex-start!important;padding:13px 15px!important}
+  .officer-mobile-menu{display:block;position:fixed;z-index:1220;top:76px;left:12px;border:1px solid #c8d4e1;border-radius:7px;background:#fff;color:#12345b;padding:9px 12px;font:600 15px/1.2 Arial,sans-serif;box-shadow:0 2px 9px #12345b20;cursor:pointer}
+  .officer-menu-backdrop{display:none;position:fixed;z-index:1190;inset:70px 0 0;border:0;background:rgba(11,25,43,.45)}
+  body.officer-nav-open .officer-menu-backdrop{display:block}
+  body:has(.officer-mobile-menu) .officer-workspace{width:100%;max-width:100%;min-width:0;padding:18px 16px}
+}
+@media(max-width:600px){
+  body:has(.officer-mobile-menu) .officer-work-head h1{font-size:clamp(25px,7vw,32px)!important;overflow-wrap:anywhere}
+  body:has(.officer-mobile-menu) .officer-work-actions>*{flex:1 1 auto}
+  body:has(.officer-mobile-menu) .officer-filter>*{width:100%;min-width:0}
+  body:has(.officer-mobile-menu) .officer-panel{min-width:0;padding:14px}
+  body:has(.officer-mobile-menu) .officer-panel :is(input,select,textarea,button){width:100%;max-width:100%;min-width:0}
+  body:has(.officer-mobile-menu) .officer-detail-grid{grid-template-columns:minmax(0,1fr)}
+  body:has(.officer-mobile-menu) .officer-table-wrap{max-width:100%;overscroll-behavior-x:contain}
+}
+
+/* Keep the legacy portal layouts inside the viewport at phone and tablet sizes. */
+body:has(.officer-mobile-menu), body:has(.officer-mobile-menu) .dashboard-container,
+body:has(.officer-mobile-menu) .xen-container { min-width:0; max-width:100%; }
+body:has(.officer-mobile-menu) .main-content,
+body:has(.officer-mobile-menu) .xen-main,
+body:has(.officer-mobile-menu) .xen-content,
+body:has(.officer-mobile-menu) .officer-workspace { box-sizing:border-box; min-width:0; }
+body:has(.officer-mobile-menu) :is(.card,.panel-card,.content-card,.report-card,.profile-card,.dashboard-card),
+body:has(.officer-mobile-menu) [class*="grid"] > *,
+body:has(.officer-mobile-menu) [class*="row"] > * { min-width:0; max-width:100%; }
+body:has(.officer-mobile-menu) :is(.table-wrap,.table-container,.table-responsive,.officer-table-wrap) {
+  width:100%; max-width:100%; overflow-x:auto; overscroll-behavior-x:contain; -webkit-overflow-scrolling:touch;
+}
+body:has(.officer-mobile-menu) main :is(input,select,textarea) { width:100%; max-width:100%; min-width:0; }
+body:has(.officer-mobile-menu) main textarea { resize:vertical; }
+body:has(.officer-mobile-menu) main :is(button,a[class*="btn"],input[type="submit"]) { max-width:100%; overflow-wrap:anywhere; }
+body:has(.officer-mobile-menu) .officer-panel dl { grid-template-columns:minmax(0, .7fr) minmax(0, 1.3fr); }
+body:has(.officer-mobile-menu) .xen-header { min-width:0; gap:12px; padding-inline:clamp(14px,3vw,32px); }
+body:has(.officer-mobile-menu) .xen-header .header-left,
+body:has(.officer-mobile-menu) .xen-header .header-right { min-width:0; }
+@media(max-width:600px){
+  body:has(.officer-mobile-menu) .officer-panel dl { grid-template-columns:minmax(0,1fr); }
+  body:has(.officer-mobile-menu) .officer-report-actions { align-items:stretch; }
+  body:has(.officer-mobile-menu) .officer-report-actions label { flex:1 1 100%; justify-content:space-between; }
+  body:has(.officer-mobile-menu) .officer-report-actions input { min-width:0; }
+  body:has(.officer-mobile-menu) .xen-content { padding:14px; }
+  body:has(.officer-mobile-menu) .xen-header { min-height:70px; padding-inline:12px; }
+}
+
+/* --------------------------------------------------------------------------
+   Sidebar / main-content separation for JE, SDO and XEN portals
+   Keep every fixed sidebar inside its own width and prevent legacy CSS
+   breakpoints from placing the content beneath or outside the viewport.
+   -------------------------------------------------------------------------- */
+body:has(.officer-mobile-menu) .top-header,
+body:has(.officer-mobile-menu) .xen-header{
+  box-sizing:border-box;
+  min-width:0;
+}
+
+@media (min-width:901px){
+  body:has(.officer-mobile-menu) .dashboard-container{
+    box-sizing:border-box;
+  }
+
+  body:has(.officer-mobile-menu) .sidebar{
+    width:250px;
+    min-width:250px;
+  }
+
+  body:has(.officer-mobile-menu) .main-content{
+    width:calc(100% - 250px);
+    margin-left:250px;
+  }
+
+  body:has(.officer-mobile-menu) .xen-sidebar{
+    width:270px;
+    min-width:270px;
+  }
+
+  body:has(.officer-mobile-menu) .xen-main{
+    width:calc(100% - 270px);
+    margin-left:270px;
+  }
+}
+
+@media (max-width:900px){
+  body:has(.officer-mobile-menu) .top-header,
+  body:has(.officer-mobile-menu) .xen-header{
+    width:100%;
+  }
+
+  body:has(.officer-mobile-menu) .main-content,
+  body:has(.officer-mobile-menu) .xen-main{
+    width:100%;
+    max-width:100%;
+    margin-left:0;
+  }
+
+  body:has(.officer-mobile-menu) .dashboard-container,
+  body:has(.officer-mobile-menu) .xen-container{
+    width:100%;
+    max-width:100%;
+  }
+
+  body:has(.officer-mobile-menu) .officer-workspace,
+  body:has(.officer-mobile-menu) .xen-content,
+  body:has(.officer-mobile-menu) .main-content{
+    overflow-x:hidden;
+  }
+}

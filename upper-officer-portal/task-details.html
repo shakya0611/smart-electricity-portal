@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task Details | UPPCL Sub Divisional Officer Portal</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in SDO (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="SDO"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="top-header">
+
+    <div class="header-left">
+
+        <div class="logo-box">
+            <i class="fa-solid fa-bolt"></i>
+        </div>
+
+        <div>
+            <h1>UPPCL Sub Divisional Officer Portal</h1>
+            <p>Smart Electricity Complaint Management System</p>
+        </div>
+
+    </div>
+
+
+    <div class="header-right">
+
+        <div class="notification">
+            <i class="fa-regular fa-bell"></i>
+            <span>5</span>
+        </div>
+
+        <div class="officer-profile">
+
+            <div class="profile-icon">
+                <i class="fa-solid fa-user-tie"></i>
+            </div>
+
+            <div>
+                <strong>Welcome, Sub Divisional Officer</strong>
+                <small>Sub-Divisional Officer (SDO)</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar">
+
+    <div class="sidebar-title">
+        <i class="fa-solid fa-gauge-high"></i>
+        SUB DIVISIONAL OFFICER PORTAL
+    </div>
+
+
+    <nav>
+
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            <span>Dashboard</span>
+        </a>
+
+
+        <a href="complaints.html">
+            <i class="fa-solid fa-file-circle-exclamation"></i>
+            <span>Complaints</span>
+            <span class="menu-badge">32</span>
+        </a>
+
+
+        <a href="tasks.html" class="active">
+            <i class="fa-solid fa-list-check"></i>
+            <span>Task Monitoring</span>
+            <span class="menu-badge">18</span>
+        </a>
+
+
+        <a href="assign-task.html">
+            <i class="fa-solid fa-user-plus"></i>
+            <span>Assign Task</span>
+        </a>
+
+
+        <a href="officers.html">
+            <i class="fa-solid fa-users"></i>
+            <span>Officers / JE</span>
+        </a>
+
+
+        <a href="escalations.html">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <span>Escalations</span>
+            <span class="menu-badge danger">4</span>
+        </a>
+
+
+        <a href="reports.html">
+            <i class="fa-solid fa-chart-column"></i>
+            <span>Reports</span>
+        </a>
+
+
+        <a href="notices.html">
+            <i class="fa-solid fa-bullhorn"></i>
+            <span>Notices</span>
+        </a>
+         
+        <a href="profile.html">
+    <i class="fa-solid fa-user-tie"></i>
+    <span>Profile</span>
+</a>
+
+
+        <div class="sidebar-divider"></div>
+
+
+        <a href="../frontend/index.html">
+            <i class="fa-solid fa-globe"></i>
+            <span>Citizen Portal</span>
+        </a>
+
+    </nav>
+
+
+    <div class="help-box">
+
+        <i class="fa-solid fa-headset"></i>
+
+        <div>
+            <strong>Help Desk</strong>
+            <span>1912</span>
+        </div>
+
+    </div>
+
+
+    <a href="../frontend/login.html?logout=1" class="logout">
+
+        <i class="fa-solid fa-right-from-bracket"></i>
+
+        Logout
+
+    </a>
+
+</aside>
+
+
+<!-- ================= MAIN CONTENT ================= -->
+
+<main class="main-content">
+
+    <!-- PAGE HEADING -->
+
+    <div class="page-heading">
+
+        <div>
+
+            <div class="breadcrumb">
+                <a href="tasks.html">Task Monitoring</a>
+                <i class="fa-solid fa-chevron-right"></i>
+                <span>Task Details</span>
+            </div>
+
+            <h2>Task Details</h2>
+
+            <p>View complete information and progress of the assigned task</p>
+
+        </div>
+
+
+        <div class="heading-actions">
+
+            <a href="tasks.html" class="secondary-btn">
+                <i class="fa-solid fa-arrow-left"></i>
+                Back to Tasks
+            </a>
+
+            <button class="primary-btn">
+                <i class="fa-solid fa-user-plus"></i>
+                Reassign Task
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= TASK HEADER ================= -->
+
+    <section class="task-detail-header">
+
+        <div class="task-main-info">
+
+            <div class="task-id-box">
+
+                <span>Task ID</span>
+
+                <strong>TASK-002</strong>
+
+            </div>
+
+
+            <div>
+
+                <h3>Damaged Electricity Pole</h3>
+
+                <p>
+                    Complaint ID:
+                    <strong>UPPCL26090002</strong>
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="task-status-area">
+
+            <span class="priority high">
+                High Priority
+            </span>
+
+            <span class="status progress">
+                In Progress
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= BASIC INFORMATION ================= -->
+
+    <section class="content-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>Task Information</h3>
+
+                <p>Basic information related to this task</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="detail-grid">
+
+            <div class="detail-item">
+
+                <span>Task ID</span>
+
+                <strong>TASK-002</strong>
+
+            </div>
+
+
+            <div class="detail-item">
+
+                <span>Complaint ID</span>
+
+                <strong>UPPCL26090002</strong>
+
+            </div>
+
+
+            <div class="detail-item">
+
+                <span>Task Type</span>
+
+                <strong>Damaged Pole</strong>
+
+            </div>
+
+
+            <div class="detail-item">
+
+                <span>Assignment Source</span>
+
+                <strong class="assignment manual">
+                    <i class="fa-solid fa-user-tie"></i>
+                    SDO Assigned
+                </strong>
+
+            </div>
+
+
+            <div class="detail-item">
+
+                <span>Assigned Date</span>
+
+                <strong>04 Sep 2026</strong>
+
+            </div>
+
+
+            <div class="detail-item">
+
+                <span>Deadline</span>
+
+                <strong>05 Sep 2026</strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= LOCATION ================= -->
+
+    <section class="content-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Complaint Location
+                </h3>
+
+                <p>Location reported by the citizen</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="location-box">
+
+            <div class="location-details">
+
+                <div class="location-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <div>
+
+                    <strong>Sasni Gate</strong>
+
+                    <span>
+                        Aligarh, Uttar Pradesh
+                    </span>
+
+                    <small>
+                        Latitude: 27.8974° |
+                        Longitude: 78.0880°
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <button class="map-btn">
+
+                <i class="fa-solid fa-map-location-dot"></i>
+
+                View Location
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ASSIGNED OFFICER ================= -->
+
+    <section class="content-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>Assigned Officer</h3>
+
+                <p>Officer currently responsible for this task</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="officer-detail">
+
+            <div class="officer-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+
+            <div class="officer-info">
+
+                <strong>Amit Sharma</strong>
+
+                <span>Junior Engineer (JE)</span>
+
+                <small>
+                    Subdivision: Sasni Gate
+                </small>
+
+            </div>
+
+
+            <div class="officer-contact">
+
+                <span>
+                    <i class="fa-solid fa-phone"></i>
+                    98XXXXXX21
+                </span>
+
+                <span>
+                    <i class="fa-solid fa-envelope"></i>
+                    amit.je@uppcl.example
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= TASK DESCRIPTION ================= -->
+
+    <section class="content-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>Task Description</h3>
+
+                <p>Instructions provided to the assigned JE</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="description-box">
+
+            <p>
+                Inspect the damaged electricity pole reported by the
+                citizen at Sasni Gate. Check the structural condition
+                of the pole and associated electrical lines.
+            </p>
+
+            <p>
+                If the pole requires replacement, arrange the required
+                field resources and complete the repair work safely.
+                Upload photographs and GPS location after completion.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PROGRESS ================= -->
+
+    <section class="content-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>Task Progress</h3>
+
+                <p>Current progress of the field work</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="progress-container">
+
+            <div class="progress-line">
+
+                <div class="progress-filled"></div>
+
+            </div>
+
+
+            <div class="progress-steps">
+
+                <div class="progress-step completed">
+
+                    <div class="progress-icon">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+
+                    <strong>Assigned</strong>
+
+                    <span>04 Sep, 09:15 AM</span>
+
+                </div>
+
+
+                <div class="progress-step completed">
+
+                    <div class="progress-icon">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+
+                    <strong>Accepted</strong>
+
+                    <span>04 Sep, 09:40 AM</span>
+
+                </div>
+
+
+                <div class="progress-step active">
+
+                    <div class="progress-icon">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+
+                    <strong>Work In Progress</strong>
+
+                    <span>04 Sep, 11:20 AM</span>
+
+                </div>
+
+
+                <div class="progress-step">
+
+                    <div class="progress-icon">
+                        <i class="fa-solid fa-camera"></i>
+                    </div>
+
+                    <strong>Proof Upload</strong>
+
+                    <span>Waiting</span>
+
+                </div>
+
+
+                <div class="progress-step">
+
+                    <div class="progress-icon">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+
+                    <strong>Completed</strong>
+
+                    <span>Waiting</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FIELD UPDATE ================= -->
+
+    <section class="content-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>Latest Field Update</h3>
+
+                <p>Most recent update submitted by the JE</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="field-update">
+
+            <div class="update-icon">
+
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+
+            </div>
+
+
+            <div class="update-content">
+
+                <strong>Work In Progress</strong>
+
+                <span>Updated by Amit Sharma • 04 Sep 2026, 11:20 AM</span>
+
+                <p>
+                    Field inspection completed. Pole condition has been
+                    checked and replacement material is being arranged.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ACTIONS ================= -->
+
+    <section class="content-card task-actions-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>Officer Actions</h3>
+
+                <p>Actions available for monitoring this task</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="detail-actions">
+
+            <button class="primary-btn">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                Reassign Task
+
+            </button>
+
+
+            <button class="warning-btn">
+
+                <i class="fa-solid fa-arrow-up"></i>
+
+                Escalate Task
+
+            </button>
+
+
+            <button class="secondary-btn">
+
+                <i class="fa-solid fa-comment"></i>
+
+                Send Instruction
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="dashboard-footer">
+
+        © 2026 Smart Electricity Citizen Portal |
+        Officer Task Monitoring System
+
+    </footer>
+
+</main>
+<script src="js/script.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+</html>

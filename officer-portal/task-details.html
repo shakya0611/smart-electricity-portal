@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task Details | UPPCL Junior Engineer Portal</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in JE (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="JE"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+
+<body>
+
+<!-- =====================================================
+     HEADER
+     ===================================================== -->
+
+<header class="top-header">
+
+    <div class="header-left">
+
+        <div class="logo">
+            <i class="fa-solid fa-bolt"></i>
+        </div>
+
+        <div class="portal-title">
+
+            <h2>UPPCL Junior Engineer Portal</h2>
+
+            <p>
+                Uttar Pradesh Power Corporation Limited
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="header-right">
+
+        <!-- Notification -->
+
+        <button class="notification-btn">
+
+            <i class="fa-regular fa-bell"></i>
+
+            <span>3</span>
+
+        </button>
+
+
+        <!-- Officer Profile -->
+
+        <div class="officer-profile">
+
+            <div class="profile-icon">
+
+                <i class="fa-solid fa-user"></i>
+
+            </div>
+
+            <div>
+
+                <strong>Welcome, Junior Engineer</strong>
+
+                <small>
+                    Junior Engineer (JE)
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     DASHBOARD CONTAINER
+     ===================================================== -->
+
+<div class="dashboard-container">
+
+
+    <!-- =================================================
+         SIDEBAR
+         ================================================= -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-title">
+
+            <i class="fa-solid fa-gauge-high"></i>
+
+            JUNIOR ENGINEER PORTAL
+
+        </div>
+
+
+        <nav class="sidebar-menu">
+
+
+            <!-- Dashboard -->
+
+            <a href="index.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                Dashboard
+
+            </a>
+
+
+            <!-- Complaints -->
+
+            <a href="complaints.html">
+
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+
+                My Complaints
+
+                <span class="menu-badge">
+                    32
+                </span>
+
+            </a>
+
+
+            <!-- Assigned Tasks -->
+
+            <a href="assigned-tasks.html" class="active">
+
+                <i class="fa-solid fa-list-check"></i>
+
+                Assigned Tasks
+
+                <span class="menu-badge">
+                    12
+                </span>
+
+            </a>
+
+            
+
+            <!-- In Progress -->
+
+            <a href="in-progress.html">
+
+                <i class="fa-solid fa-spinner"></i>
+
+                In Progress
+
+                <span class="menu-badge">
+                    18
+                </span>
+
+            </a>
+
+
+            <!-- Resolved -->
+
+            <a href="resolved.html">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                Resolved
+
+            </a>
+
+
+            <!-- Escalations -->
+
+            <a href="escalation.html">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+                Escalations
+
+                <span class="menu-badge">
+                    2
+                </span>
+
+            </a>
+
+
+            <!-- Field Updates -->
+
+           <a href="field-update.html">
+                <i class="fa-solid fa-pen-to-square"></i>
+
+                Field Updates
+
+            </a>
+
+
+            <!-- Reports -->
+
+            <a href="reports.html">
+
+                <i class="fa-solid fa-chart-column"></i>
+
+                Reports
+
+            </a>
+
+
+            <!-- Notices -->
+
+            <a href="notices.html">
+
+                <i class="fa-solid fa-bullhorn"></i>
+
+                Notices
+
+            </a>
+
+
+            <!-- Profile -->
+
+            <a href="profile.html">
+
+                <i class="fa-solid fa-user"></i>
+
+                Profile
+
+            </a>
+
+             <a href="logout.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </a>
+
+        </nav>
+
+
+        <!-- Help Desk -->
+
+        <div class="help-desk">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <div>
+
+                <strong>
+                    Help Desk
+                </strong>
+
+                <p>
+                    1912
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Logout -->
+
+        <a href="../frontend/index.html" class="logout">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Logout
+
+        </a>
+
+    </aside>
+
+
+
+    <!-- =================================================
+         MAIN CONTENT
+         ================================================= -->
+
+    <main class="main-content">
+
+
+        <!-- PAGE HEADER -->
+
+        <div class="welcome-section">
+
+            <div class="back-link">
+
+                <a href="assigned-tasks.html">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Back to Assigned Tasks
+
+                </a>
+
+            </div>
+
+
+            <h1>
+                Task Details
+            </h1>
+
+
+            <p>
+                View task information and manage field work
+            </p>
+
+        </div>
+
+
+
+        <!-- =================================================
+             TASK SUMMARY
+             ================================================= -->
+
+        <div class="content-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>
+                        TASK-001
+                    </h2>
+
+                    <p>
+                        Transformer Fault
+                    </p>
+
+                </div>
+
+
+                <span class="status pending">
+                    Pending
+                </span>
+
+            </div>
+
+
+            <div class="task-details-body">
+
+                <div class="task-detail-grid">
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            Priority
+                        </span>
+
+                        <strong>
+                            High
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            Assigned Date
+                        </span>
+
+                        <strong>
+                            05 Sep 2026
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            Deadline
+                        </span>
+
+                        <strong>
+                            06 Sep 2026
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            Assigned By
+                        </span>
+
+                        <strong>
+                            SDO
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             COMPLAINT INFORMATION
+             ================================================= -->
+
+        <div class="content-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>
+                        Complaint Information
+                    </h2>
+
+                    <p>
+                        Complaint associated with this task
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+
+            </div>
+
+
+            <div class="task-details-body">
+
+                <div class="task-detail-grid">
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            Complaint ID
+                        </span>
+
+                        <strong>
+                            CMP-2026-1024
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            Complaint Type
+                        </span>
+
+                        <strong>
+                            Transformer Fault
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            Reported Date
+                        </span>
+
+                        <strong>
+                            05 Sep 2026
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-info-box">
+
+                        <span>
+                            Affected Consumers
+                        </span>
+
+                        <strong>
+                            86
+                        </strong>
+
+                    </div>
+
+
+                    <div class="task-description">
+
+                        <span>
+                            Complaint Description
+                        </span>
+
+                        <p>
+
+                            Local transformer has stopped functioning
+                            and electricity supply is interrupted in
+                            the surrounding area. Field inspection and
+                            necessary repair are required.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             FAULT LOCATION
+             ================================================= -->
+
+        <div class="content-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>
+                        Fault Location
+                    </h2>
+
+                    <p>
+                        Reported location of the electrical fault
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-location-dot"></i>
+
+            </div>
+
+
+            <div class="task-details-body">
+
+                <div class="location-section">
+
+
+                    <!-- Map -->
+
+                    <div class="location-map">
+
+                        <i class="fa-solid fa-map-location-dot"></i>
+
+                        <strong>
+                            Fault Location
+                        </strong>
+
+                        <span>
+                            Interactive map will be connected later
+                        </span>
+
+                    </div>
+
+
+                    <!-- Location Information -->
+
+                    <div class="location-information">
+
+
+                        <div>
+
+                            <span>
+                                Address
+                            </span>
+
+                            <strong>
+                                Ramghat Road, Aligarh
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                Latitude
+                            </span>
+
+                            <strong>
+                                27.897400
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                Longitude
+                            </span>
+
+                            <strong>
+                                78.088000
+                            </strong>
+
+                        </div>
+
+
+                        <button class="location-action"
+                                type="button">
+
+                            <i class="fa-solid fa-location-arrow"></i>
+
+                            Open Location
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             CITIZEN INFORMATION
+             ================================================= -->
+
+        <div class="content-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>
+                        Citizen Information
+                    </h2>
+
+                    <p>
+                        Information related to the complaint
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-user"></i>
+
+            </div>
+
+
+            <div class="task-details-body">
+
+                <div class="citizen-section">
+
+
+                    <div class="citizen-avatar">
+
+                        <i class="fa-solid fa-user"></i>
+
+                    </div>
+
+
+                    <div class="citizen-details">
+
+                        <strong>
+                            Citizen
+                        </strong>
+
+                        <span>
+                            Complaint registered through Citizen Portal
+                        </span>
+
+                    </div>
+
+
+                    <div class="citizen-contact">
+
+                        <span>
+                            Contact
+                        </span>
+
+                        <strong>
+                            ********45
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             WORK STATUS
+             ================================================= -->
+
+        <div class="content-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>
+                        Work Status
+                    </h2>
+
+                    <p>
+                        Current progress of this task
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-list-check"></i>
+
+            </div>
+
+
+            <div class="task-details-body">
+
+                <div class="work-status">
+
+
+                    <!-- Assigned -->
+
+                    <div class="work-step active">
+
+                        <div class="work-icon">
+
+                            <i class="fa-solid fa-file-circle-check"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Task Assigned
+                            </strong>
+
+                            <span>
+                                Task assigned by SDO
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="work-line"></div>
+
+
+                    <!-- Started -->
+
+                    <div class="work-step">
+
+                        <div class="work-icon">
+
+                            <i class="fa-solid fa-play"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Work Started
+                            </strong>
+
+                            <span>
+                                Field work not started
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="work-line"></div>
+
+
+                    <!-- Progress -->
+
+                    <div class="work-step">
+
+                        <div class="work-icon">
+
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Work In Progress
+                            </strong>
+
+                            <span>
+                                Repair work pending
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="work-line"></div>
+
+
+                    <!-- Completed -->
+
+                    <div class="work-step">
+
+                        <div class="work-icon">
+
+                            <i class="fa-solid fa-check"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Completed
+                            </strong>
+
+                            <span>
+                                Awaiting completion
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             TASK ACTIONS
+             ================================================= -->
+
+        <div class="content-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>
+                        Task Action
+                    </h2>
+
+                    <p>
+                        Manage the assigned task
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-gears"></i>
+
+            </div>
+
+
+            <div class="task-actions">
+
+
+                <button type="button"
+                        class="task-start-btn">
+
+                    <i class="fa-solid fa-play"></i>
+
+                    Start Task
+
+                </button>
+
+<a href="field-update.html" class="task-field-btn">
+    <i class="fa-solid fa-pen-to-square"></i>
+    Add Field Update
+</a>
+                
+
+
+                <button type="button"
+                        class="task-escalate-btn">
+
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    Escalate Task
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             ACTIVITY HISTORY
+             ================================================= -->
+
+        <div class="content-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>
+                        Task Activity
+                    </h2>
+
+                    <p>
+                        Task action history
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-clock-rotate-left"></i>
+
+            </div>
+
+
+            <div class="task-details-body">
+
+                <div class="activity-list">
+
+
+                    <div class="activity-item">
+
+                        <div class="activity-icon">
+
+                            <i class="fa-solid fa-user-tie"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Task assigned by SDO
+                            </strong>
+
+                            <span>
+                                05 Sep 2026 · 09:15 AM
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="activity-item">
+
+                        <div class="activity-icon">
+
+                            <i class="fa-solid fa-file-circle-exclamation"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Complaint converted into task
+                            </strong>
+
+                            <span>
+                                05 Sep 2026 · 09:10 AM
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="activity-item">
+
+                        <div class="activity-icon">
+
+                            <i class="fa-solid fa-user"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Complaint received from Citizen Portal
+                            </strong>
+
+                            <span>
+                                05 Sep 2026 · 08:55 AM
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             FOOTER
+             ================================================= -->
+
+        <footer class="dashboard-footer">
+
+            <span>
+                © 2026 Electricity Complaint & Task Management System
+            </span>
+
+            <span>
+                Junior Engineer Portal | Help Desk: 1912
+            </span>
+
+        </footer>
+
+
+    </main>
+
+</div>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+     ===================================================== -->
+
+<script src="js/script.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+
+</html>

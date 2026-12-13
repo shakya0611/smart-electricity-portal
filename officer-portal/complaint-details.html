@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Complaint Details | UPPCL Junior Engineer Portal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in JE (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="JE"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="top-header">
+
+        <div class="logo-section">
+            <div class="logo">⚡</div>
+
+            <div class="portal-title">
+                <h2>UPPCL Junior Engineer Portal</h2>
+                <p>Uttar Pradesh Power Corporation Limited</p>
+            </div>
+        </div>
+
+        <div class="header-right">
+
+            <button class="notification-btn">
+                <i class="fa-regular fa-bell"></i>
+                <span class="notification-count">3</span>
+            </button>
+
+            <div class="officer-profile">
+                <i class="fa-regular fa-user"></i>
+
+                <div>
+                    <strong>Welcome, Junior Engineer</strong>
+                    <p>Junior Engineer (JE)</p>
+                </div>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN LAYOUT -->
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="sidebar-title">
+                <i class="fa-solid fa-bolt"></i>
+                JUNIOR ENGINEER PORTAL
+            </div>
+
+            <nav class="sidebar-menu">
+
+                <a href="index.html">
+                    <i class="fa-solid fa-table-columns"></i>
+                    Dashboard
+                </a>
+
+                <a href="complaints.html" class="active">
+                    <i class="fa-solid fa-file-lines"></i>
+                    My Complaints
+                </a>
+
+                <a href="assigned-tasks.html">
+                    <i class="fa-solid fa-list-check"></i>
+                    Assigned Tasks
+                </a>
+
+                
+                <a href="in-progress.html">
+                    <i class="fa-solid fa-spinner"></i>
+                    In Progress
+                    <span class="badge orange">8</span>
+                </a>
+
+                <a href="resolved.html">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Resolved
+                    <span class="badge green">45</span>
+                </a>
+
+                <a href="escalation.html">
+                    <i class="fa-solid fa-arrow-up"></i>
+                    Escalations
+                    <span class="badge red">3</span>
+                </a>
+
+                <a href="field-update.html">
+                    <i class="fa-solid fa-camera"></i>
+                    Field Updates
+                </a>
+
+                <a href="reports.html">
+                    <i class="fa-solid fa-chart-column"></i>
+                    Reports
+                </a>
+
+                <a href="notices.html">
+                    <i class="fa-solid fa-bullhorn"></i>
+                    Notices
+                </a>
+
+                <a href="profile.html">
+                    <i class="fa-regular fa-user"></i>
+                    Profile
+                </a>
+
+                <a href="../frontend/index.html">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>Citizen Portal</span>
+                </a>
+                <a href="logout.html">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Logout
+                </a>
+
+            </nav>
+
+            <div class="help-desk">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <div>
+                    <strong>Officer Help Desk</strong>
+                    <p>1912</p>
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content" id="officer-workspace" aria-live="polite">
+
+            <!-- PAGE HEADING -->
+            <div class="page-heading">
+
+                <div>
+                    <a href="complaints.html" class="back-link">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        Back to My Complaints
+                    </a>
+
+                    <h1>Complaint Details</h1>
+                    <p>Complaint ID: <strong>UPPCL26090001</strong></p>
+                </div>
+
+                <span class="status pending">
+                    Pending
+                </span>
+
+            </div>
+
+
+            <!-- COMPLAINT INFORMATION -->
+            <section class="details-grid">
+
+                <!-- LEFT SIDE -->
+                <div class="details-card">
+
+                    <h2>
+                        <i class="fa-solid fa-file-lines"></i>
+                        Complaint Information
+                    </h2>
+
+                    <div class="details-row">
+                        <span>Complaint Type</span>
+                        <strong>Power Outage</strong>
+                    </div>
+
+                    <div class="details-row">
+                        <span>Priority</span>
+                        <span class="priority high">High</span>
+                    </div>
+
+                    <div class="details-row">
+                        <span>Registered Date</span>
+                        <strong>02 Sep 2026, 10:30 AM</strong>
+                    </div>
+
+                    <div class="details-row">
+                        <span>Current Status</span>
+                        <span class="status pending">Pending</span>
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT SIDE -->
+                <div class="details-card">
+
+                    <h2>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Location Information
+                    </h2>
+
+                    <div class="details-row">
+                        <span>District</span>
+                        <strong>Aligarh</strong>
+                    </div>
+
+                    <div class="details-row">
+                        <span>Area</span>
+                        <strong>Centre Point</strong>
+                    </div>
+
+                    <div class="details-row">
+                        <span>Address</span>
+                        <strong>Near Main Road, Aligarh</strong>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- DESCRIPTION -->
+            <section class="details-card full-card">
+
+                <h2>
+                    <i class="fa-solid fa-align-left"></i>
+                    Complaint Description
+                </h2>
+
+                <p class="complaint-description">
+                    There has been a power outage in the area for the last
+                    two hours. Multiple houses are affected.
+                </p>
+
+            </section>
+
+
+            <!-- CITIZEN INFORMATION -->
+            <section class="details-card full-card">
+
+                <h2>
+                    <i class="fa-solid fa-user"></i>
+                    Citizen Information
+                </h2>
+
+                <div class="citizen-grid">
+
+                    <div>
+                        <span>Name</span>
+                        <strong>Rahul Kumar</strong>
+                    </div>
+
+                    <div>
+                        <span>Mobile Number</span>
+                        <strong>98XXXXXX45</strong>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- UPDATE COMPLAINT -->
+            <section class="details-card full-card update-card">
+
+                <h2>
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    Update Complaint
+                </h2>
+
+                <div class="update-form">
+
+                    <div class="form-group">
+
+                        <label>Update Status</label>
+
+                        <select>
+                            <option>Pending</option>
+                            <option>In Progress</option>
+                            <option>Resolved</option>
+                            <option>Escalated</option>
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Add Remarks</label>
+
+                        <textarea
+                            placeholder="Enter work progress or remarks..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <button class="update-btn">
+                        <i class="fa-solid fa-floppy-disk"></i>
+                        Save Update
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+</html>

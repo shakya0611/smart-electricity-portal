@@ -1,0 +1,1031 @@
+/* =========================================================
+   SMART ELECTRICITY PORTAL
+   DISTRICT PAGE CSS
+   ========================================================= */
+
+/* =========================
+   MAIN CONTAINER
+   ========================= */
+
+.district-main{
+    max-width:1250px;
+    margin:0 auto;
+    padding:30px 20px 50px;
+}
+
+
+/* =========================
+   DISTRICT HERO
+   ========================= */
+
+.district-hero{
+    min-height:230px;
+    border-radius:16px;
+    padding:35px 40px;
+
+    color:#fff;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(4,25,55,.96),
+            rgba(9,58,105,.82),
+            rgba(10,82,126,.55)
+        ),
+        url("../assets/electricity-grid-bg.jpg")
+        center/cover no-repeat;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:30px;
+
+    box-shadow:0 12px 30px rgba(5,28,58,.18);
+}
+
+.district-eyebrow{
+    color:#ffc02e;
+    font-size:14px;
+    font-weight:800;
+    letter-spacing:1.5px;
+    margin:0 0 10px;
+}
+
+.district-hero h2{
+    font-size:38px;
+    line-height:1.15;
+    margin:0 0 12px;
+}
+
+.district-hero p:not(.district-eyebrow){
+    max-width:700px;
+    color:#e3edf8;
+    font-size:16px;
+    line-height:1.6;
+    margin:0;
+}
+
+.district-hero-badge{
+    width:110px;
+    height:110px;
+
+    border:1px solid rgba(255,255,255,.35);
+    border-radius:50%;
+
+    background:rgba(255,255,255,.1);
+
+    display:grid;
+    place-items:center;
+
+    text-align:center;
+    flex:none;
+}
+
+.district-hero-badge span{
+    display:block;
+    font-size:27px;
+    font-weight:800;
+    color:#ffc02e;
+}
+
+.district-hero-badge small{
+    display:block;
+    color:#fff;
+    font-size:13px;
+    line-height:1.3;
+}
+
+
+/* =========================
+   DISTRICT SELECTOR
+   ========================= */
+
+.selector-card{
+    margin:-28px 20px 28px;
+
+    position:relative;
+    z-index:3;
+
+    background:rgba(255,255,255,.96);
+
+    border:1px solid #e3e8ef;
+    border-radius:13px;
+
+    padding:22px;
+
+    box-shadow:0 10px 28px rgba(12,34,62,.13);
+
+    display:grid;
+    grid-template-columns:1fr 1fr 190px;
+
+    gap:18px;
+    align-items:end;
+
+    backdrop-filter:blur(6px);
+}
+
+.selector label{
+    display:block;
+
+    font-size:13px;
+    font-weight:800;
+
+    color:#52637b;
+
+    margin-bottom:8px;
+
+    text-transform:uppercase;
+    letter-spacing:.4px;
+}
+
+.selector select{
+    width:100%;
+    height:48px;
+
+    border:1px solid #cfd8e4;
+    border-radius:7px;
+
+    padding:0 13px;
+
+    background:#fff;
+    color:#10294b;
+
+    font-size:15px;
+    font-weight:600;
+
+    outline:none;
+}
+
+.selector select:focus{
+    border-color:#1764b8;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(23,100,184,.1);
+}
+
+.view-btn{
+    height:48px;
+
+    border:0;
+    border-radius:7px;
+
+    background:#f5a800;
+    color:#111;
+
+    font-size:15px;
+    font-weight:800;
+
+    cursor:pointer;
+
+    transition:.2s;
+}
+
+.view-btn:hover{
+    background:#e99d00;
+    transform:translateY(-1px);
+}
+
+
+/* =========================
+   SELECTION HEADING
+   ========================= */
+
+.selection-heading{
+    background:rgba(255,255,255,.93);
+
+    border:1px solid #e1e7ef;
+    border-radius:12px;
+
+    padding:22px 24px;
+
+    margin-bottom:18px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    gap:20px;
+
+    box-shadow:
+        0 5px 18px
+        rgba(12,34,62,.06);
+
+    backdrop-filter:blur(6px);
+}
+
+.small-label{
+    color:#bd7000;
+
+    font-size:12px;
+    font-weight:800;
+
+    letter-spacing:1px;
+}
+
+.selection-heading h2{
+    margin:6px 0 4px;
+
+    color:#092b54;
+
+    font-size:27px;
+    line-height:1.2;
+}
+
+.selection-heading p{
+    margin:0;
+
+    color:#65758d;
+
+    font-size:14px;
+}
+
+.status-pill{
+    background:#eaf8ef;
+    color:#14753d;
+
+    border:1px solid #bfe3cb;
+
+    border-radius:20px;
+
+    padding:9px 14px;
+
+    font-size:13px;
+    font-weight:800;
+
+    white-space:nowrap;
+}
+
+.status-pill i{
+    display:inline-block;
+
+    width:8px;
+    height:8px;
+
+    border-radius:50%;
+
+    background:#19a653;
+
+    margin-right:6px;
+}
+
+
+/* =========================
+   DISTRICT GRID
+   ========================= */
+
+.district-grid{
+    display:grid;
+
+    grid-template-columns:1.5fr 1fr;
+
+    gap:18px;
+
+    margin-bottom:18px;
+}
+
+.district-card{
+    background:rgba(255,255,255,.93);
+
+    border:1px solid #e1e7ef;
+    border-radius:12px;
+
+    padding:22px;
+
+    box-shadow:
+        0 6px 20px
+        rgba(12,34,62,.06);
+
+    backdrop-filter:blur(5px);
+}
+
+.district-public-notices{
+    margin-bottom:18px;
+}
+
+.district-notice-list{
+    display:grid;
+    gap:12px;
+}
+
+.district-public-notice{
+    padding:16px;
+    border:1px solid #e1e7ef;
+    border-radius:9px;
+    background:#f8fbff;
+}
+
+.district-public-notice h4{
+    margin:6px 0;
+    color:#0b2d56;
+}
+
+.district-public-notice p{
+    margin:0;
+    white-space:pre-wrap;
+}
+
+.district-public-notice .notice-category{
+    color:#1768a8;
+    font-size:12px;
+    font-weight:700;
+    text-transform:capitalize;
+}
+
+.district-notice-details{
+    display:flex;
+    justify-content:space-between;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-top:10px;
+    color:#526174;
+    font-size:13px;
+}
+
+
+/* =========================
+   CARD TITLE
+   ========================= */
+
+.card-title{
+    display:flex;
+
+    justify-content:space-between;
+    align-items:flex-start;
+
+    gap:12px;
+
+    margin-bottom:16px;
+}
+
+.card-title h3{
+    margin:0;
+
+    color:#0b2d56;
+
+    font-size:21px;
+    line-height:1.25;
+}
+
+.card-title p{
+    color:#6b7890;
+
+    margin:6px 0 0;
+
+    font-size:13px;
+}
+
+.card-title>span,
+.card-title>a{
+    color:#2366ae;
+
+    font-size:12px;
+    font-weight:800;
+}
+
+
+/* =========================
+   ISSUE ROW
+   ========================= */
+
+.issue-row{
+    min-height:68px;
+
+    border-top:1px solid #edf0f4;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:13px;
+}
+
+.issue-row:first-of-type{
+    border-top:0;
+}
+
+.issue-symbol{
+    width:44px;
+    height:44px;
+
+    border-radius:50%;
+
+    display:grid;
+    place-items:center;
+
+    flex:none;
+
+    font-size:23px;
+}
+
+.yellow-bg{
+    background:#fff1c8;
+}
+
+.orange-bg{
+    background:#ffe9d2;
+}
+
+.green-bg{
+    background:#dff5e8;
+}
+
+.blue-bg{
+    background:#e4edff;
+}
+
+.issue-row div{
+    flex:1;
+}
+
+.issue-row b,
+.issue-row small{
+    display:block;
+}
+
+.issue-row b{
+    font-size:15px;
+    color:#1a3151;
+}
+
+.issue-row small{
+    font-size:12px;
+    color:#75839a;
+
+    margin-top:4px;
+}
+
+.issue-row>strong{
+    font-size:24px;
+    color:#123a68;
+}
+
+
+/* =========================
+   RESTORATION CARD
+   ========================= */
+
+.restoration-card{
+    background:
+        linear-gradient(
+            145deg,
+            rgba(247,251,255,.96),
+            rgba(237,245,255,.96)
+        );
+}
+
+.restoration-icon{
+    width:62px;
+    height:62px;
+
+    border-radius:50%;
+
+    background:#ffe8ad;
+    color:#bd7100;
+
+    display:grid;
+    place-items:center;
+
+    font-size:31px;
+}
+
+.restoration-card>p{
+    color:#738198;
+
+    font-size:12px;
+
+    margin:13px 0 4px;
+
+    text-transform:uppercase;
+    font-weight:800;
+}
+
+.restoration-card h3{
+    margin:0;
+
+    color:#10345f;
+
+    font-size:21px;
+}
+
+.restoration-card>strong{
+    display:block;
+
+    color:#16703e;
+
+    font-size:22px;
+
+    margin-top:5px;
+}
+
+.restoration-line{
+    height:1px;
+
+    background:#d8e3ef;
+
+    margin:18px 0;
+}
+
+.restoration-card>small{
+    color:#65758d;
+
+    font-size:13px;
+    line-height:1.5;
+}
+
+
+/* =========================
+   COMPLAINTS
+   ========================= */
+
+.complaints-card{
+    margin-bottom:18px;
+}
+
+.complaints-list{
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap:12px;
+}
+
+.complaint{
+    border:1px solid #e6ebf1;
+    border-radius:9px;
+
+    padding:16px;
+
+    background:rgba(251,252,254,.94);
+
+    min-height:145px;
+}
+
+.complaint-top{
+    display:flex;
+
+    justify-content:space-between;
+    align-items:flex-start;
+
+    gap:8px;
+}
+
+.complaint-id{
+    font-size:12px;
+    font-weight:800;
+
+    color:#174f94;
+}
+
+.complaint-status{
+    border-radius:12px;
+
+    padding:5px 8px;
+
+    font-size:10px;
+    font-weight:800;
+}
+
+.status-open{
+    background:#fff0d2;
+    color:#9a6000;
+}
+
+.status-progress{
+    background:#e5efff;
+    color:#1c5aa7;
+}
+
+.status-resolved{
+    background:#e1f5e8;
+    color:#14753d;
+}
+
+.complaint h4{
+    margin:13px 0 6px;
+
+    font-size:15px;
+    color:#112e52;
+}
+
+.complaint p{
+    font-size:12px;
+
+    color:#68778f;
+
+    margin:0;
+
+    line-height:1.5;
+}
+
+.complaint time{
+    display:block;
+
+    color:#9aa4b3;
+
+    font-size:11px;
+
+    margin-top:10px;
+}
+
+
+/* =========================
+   OFFICERS
+   ========================= */
+
+.officer-grid{
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:14px;
+}
+
+.officer{
+    border:1px solid #e4e9ef;
+    border-radius:10px;
+
+    padding:17px;
+
+    background:rgba(251,252,254,.94);
+}
+
+.officer-head{
+    display:flex;
+
+    gap:11px;
+
+    align-items:center;
+}
+
+.officer-avatar{
+    width:46px;
+    height:46px;
+
+    border-radius:50%;
+
+    background:#e6effc;
+    color:#1557a0;
+
+    display:grid;
+    place-items:center;
+
+    font-weight:800;
+    font-size:15px;
+
+    flex:none;
+}
+
+.officer h4{
+    margin:0;
+
+    font-size:14px;
+    color:#12345d;
+}
+
+.officer .designation{
+    font-size:11px;
+
+    color:#b16a00;
+
+    font-weight:800;
+
+    margin-top:4px;
+}
+
+.officer p{
+    font-size:12px;
+
+    color:#68778f;
+
+    line-height:1.5;
+
+    margin:11px 0 0;
+}
+
+.officer .phone{
+    color:#1557a0;
+
+    font-weight:800;
+}
+
+
+/* =========================
+   STATION UPDATE
+   ========================= */
+
+.station-update-grid{
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:16px;
+
+    margin-bottom:18px;
+}
+
+.station-update{
+    min-height:200px;
+
+    border-radius:12px;
+
+    padding:22px;
+
+    background:rgba(255,255,255,.94);
+
+    border:1px solid #e1e7ef;
+
+    box-shadow:
+        0 6px 20px
+        rgba(12,34,62,.06);
+}
+
+.station-update.je-update{
+    border-top:4px solid #1764b8;
+}
+
+.station-update.progress-update{
+    border-top:4px solid #f0a400;
+}
+
+.station-update.shutdown-update{
+    border-top:4px solid #dc3636;
+
+    background:rgba(255,250,250,.95);
+}
+
+.update-label{
+    display:block;
+
+    font-size:11px;
+    font-weight:900;
+
+    letter-spacing:1px;
+
+    color:#697890;
+
+    margin-bottom:11px;
+}
+
+.station-update h3{
+    color:#0b2d56;
+
+    font-size:18px;
+
+    margin:0 0 9px;
+
+    line-height:1.3;
+}
+
+.station-update p{
+    color:#66758d;
+
+    font-size:13px;
+
+    line-height:1.55;
+
+    min-height:58px;
+
+    margin:0;
+}
+
+.station-update small{
+    color:#909bad;
+
+    font-size:11px;
+}
+
+
+/* =========================
+   PROGRESS BAR
+   ========================= */
+
+.progress-track{
+    height:9px;
+
+    background:#e6ebf1;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    margin:14px 0 8px;
+}
+
+.progress-track span{
+    display:block;
+
+    height:100%;
+
+    width:0;
+
+    background:#f0a400;
+
+    border-radius:10px;
+
+    transition:width .3s;
+}
+
+
+/* =========================
+   STATION CONTACT
+   ========================= */
+
+.station-contact-card{
+    margin-bottom:18px;
+}
+
+.contact-grid{
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:14px;
+}
+
+.contact-person{
+    border:1px solid #e3e8ef;
+    border-radius:10px;
+
+    padding:18px;
+
+    background:rgba(251,252,254,.94);
+}
+
+.contact-person .contact-role{
+    font-size:11px;
+
+    font-weight:900;
+
+    color:#b06d00;
+
+    text-transform:uppercase;
+}
+
+.contact-person h4{
+    margin:7px 0 4px;
+
+    font-size:16px;
+
+    color:#12345d;
+}
+
+.contact-person p{
+    margin:4px 0;
+
+    color:#6a7890;
+
+    font-size:12px;
+}
+
+.contact-person .contact-phone{
+    display:inline-block;
+
+    margin-top:11px;
+
+    color:#145cad;
+
+    font-size:13px;
+
+    font-weight:800;
+}
+
+
+/* =========================
+   HIDDEN
+   ========================= */
+
+[hidden]{
+    display:none !important;
+}
+
+
+/* =========================================================
+   DISTRICT PAGE BACKGROUND
+   IMPORTANT:
+   Keep background ONLY for district page.
+   ========================================================= */
+
+html{
+    min-height:100%;
+}
+
+body{
+    min-height:100vh;
+
+    background:
+        linear-gradient(
+            rgba(235,242,249,.45),
+            rgba(235,242,249,.55)
+        ),
+        url("../assets/electricity-grid-bg.jpg")
+        center center / cover fixed no-repeat;
+}
+
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media(max-width:1050px){
+
+    .district-main{
+        padding-left:15px;
+        padding-right:15px;
+    }
+
+    .district-hero{
+        padding:32px;
+    }
+
+    .selector-card{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .view-btn{
+        grid-column:1/-1;
+    }
+
+    .district-grid{
+        grid-template-columns:1fr;
+    }
+
+    .complaints-list{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .officer-grid,
+    .contact-grid,
+    .station-update-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+
+@media(max-width:650px){
+
+    .district-main{
+        padding:18px 10px 35px;
+    }
+
+    .district-hero{
+        padding:28px 22px;
+
+        min-height:auto;
+    }
+
+    .district-eyebrow{
+        font-size:11px;
+    }
+
+    .district-hero h2{
+        font-size:29px;
+    }
+
+    .district-hero p:not(.district-eyebrow){
+        font-size:14px;
+    }
+
+    .district-hero-badge{
+        display:none;
+    }
+
+    .selector-card{
+        margin:-15px 8px 20px;
+
+        grid-template-columns:1fr;
+
+        padding:16px;
+    }
+
+    .view-btn{
+        grid-column:auto;
+    }
+
+    .selection-heading{
+        align-items:flex-start;
+
+        gap:13px;
+
+        flex-direction:column;
+    }
+
+    .selection-heading h2{
+        font-size:23px;
+    }
+
+    .district-card{
+        padding:17px;
+    }
+
+    .complaints-list,
+    .officer-grid,
+    .contact-grid,
+    .station-update-grid{
+        grid-template-columns:1fr;
+    }
+}

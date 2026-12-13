@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Executive Engineer | District Notices</title>
+
+    <link rel="stylesheet" href="css/xen.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in EE (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="EE"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+<div class="xen-container">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="xen-sidebar">
+
+        <div class="xen-logo">
+            <h2>⚡ Executive Engineer Portal</h2>
+            <p>Electricity Department</p>
+        </div>
+
+        <ul class="xen-menu">
+
+            <li>
+                <a href="xen-dashboard.html">
+                    <span class="menu-icon">▣</span>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-performance.html">
+                    <span class="menu-icon">◉</span>
+                    <span>Officer Performance</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-complaints.html">
+                    <span class="menu-icon">▤</span>
+                    <span>High-Level Complaints</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-notices.html" class="active">
+                    <span class="menu-icon">▧</span>
+                    <span>District Notices</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-dashboard.html#notifications">
+                    <span class="menu-icon">🔔</span>
+                    <span>Notifications</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-profile.html">
+                    <span class="menu-icon">👤</span>
+                    <span>Profile</span>
+                </a>
+            </li>
+            <li>
+                <a href="../frontend/index.html">
+                    <span class="menu-icon">🌐</span>
+                    <span>Citizen Portal</span>
+                </a>
+            </li>
+            <li>
+                <a href="../frontend/login.html?logout=1">
+                    <span class="menu-icon">🚪</span>
+                    <span>Logout</span>
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="xen-main">
+
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="xen-header">
+
+            <div class="header-left">
+
+                <h1>District Notices</h1>
+
+                <p>
+                    Publish important electricity information for citizens
+                </p>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <div class="notification">
+
+                    🔔
+
+                    <span class="notification-badge">
+                        3
+                    </span>
+
+                </div>
+
+
+                <div class="xen-profile">
+
+                    <div class="profile-avatar">
+                        XE
+                    </div>
+
+                    <div class="profile-info">
+
+                        <strong>
+                            Executive Engineer
+                        </strong>
+
+                        <span>
+                            Electricity Division
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= CONTENT ================= -->
+
+        <section class="xen-content">
+
+
+            <!-- INTRO -->
+
+            <div class="welcome-box">
+
+                <h2>
+                    District Notice Management
+                </h2>
+
+                <p>
+                    Publish and manage important electricity notices,
+                    planned shutdown information, safety advisories
+                    and emergency announcements for citizens.
+                </p>
+
+            </div>
+
+
+            <!-- ================= SUMMARY ================= -->
+
+            <div class="stats-grid">
+
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <h3>
+                            Published Notices
+                        </h3>
+
+                        <div class="stat-number">
+                            24
+                        </div>
+
+                        <p>
+                            Current year
+                        </p>
+
+                    </div>
+
+                    <div class="stat-icon">
+                        📢
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <h3>
+                            Active Notices
+                        </h3>
+
+                        <div class="stat-number">
+                            07
+                        </div>
+
+                        <p>
+                            Currently visible
+                        </p>
+
+                    </div>
+
+                    <div class="stat-icon">
+                        📌
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <h3>
+                            Shutdown Notices
+                        </h3>
+
+                        <div class="stat-number">
+                            04
+                        </div>
+
+                        <p>
+                            Active shutdowns
+                        </p>
+
+                    </div>
+
+                    <div class="stat-icon">
+                        ⚡
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <h3>
+                            Emergency Notices
+                        </h3>
+
+                        <div class="stat-number">
+                            02
+                        </div>
+
+                        <p>
+                            Important alerts
+                        </p>
+
+                    </div>
+
+                    <div class="stat-icon">
+                        🚨
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= CREATE NOTICE ================= -->
+
+            <div class="dashboard-card">
+
+                <div class="card-header">
+
+                    <h3>
+                        Publish New Notice
+                    </h3>
+
+                </div>
+
+
+                <div class="card-body">
+
+
+                    <form id="noticeForm">
+
+
+                        <div class="notice-form-grid">
+
+
+                            <!-- Notice Title -->
+
+                            <div class="form-group">
+
+                                <label for="noticeTitle">
+                                    Notice Title
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="noticeTitle"
+                                    name="noticeTitle"
+                                    placeholder="Enter notice title"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- Notice Type -->
+
+                            <div class="form-group">
+
+                                <label for="noticeType">
+                                    Notice Type
+                                </label>
+
+                                <select
+                                    id="noticeType"
+                                    name="noticeType"
+                                    required
+                                >
+
+                                    <option value="">
+                                        Select notice type
+                                    </option>
+
+                                    <option value="shutdown">
+                                        Planned Power Shutdown
+                                    </option>
+
+                                    <option value="emergency">
+                                        Emergency Notice
+                                    </option>
+
+                                    <option value="safety">
+                                        Safety Advisory
+                                    </option>
+
+                                    <option value="general">
+                                        General Announcement
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <!-- Area -->
+
+                            <div class="form-group">
+
+                                <label for="noticeArea">
+                                    Affected Area
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="noticeArea"
+                                    name="noticeArea"
+                                    placeholder="District / Area / Ward"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- Date -->
+
+                            <div class="form-group">
+
+                                <label for="noticeDate">
+                                    Notice Date
+                                </label>
+
+                                <input
+                                    type="date"
+                                    id="noticeDate"
+                                    name="noticeDate"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- Notice Description -->
+
+                            <div class="form-group full-width">
+
+                                <label for="noticeDescription">
+                                    Notice Details
+                                </label>
+
+                                <textarea
+                                    id="noticeDescription"
+                                    name="noticeDescription"
+                                    rows="5"
+                                    placeholder="Enter complete notice details..."
+                                    required
+                                ></textarea>
+
+                            </div>
+
+
+                            <!-- Publish Status -->
+
+                            <div class="form-group">
+
+                                <label for="noticeStatus">
+                                    Status
+                                </label>
+
+                                <select
+                                    id="noticeStatus"
+                                    name="noticeStatus"
+                                >
+
+                                    <option value="publish">
+                                        Publish Now
+                                    </option>
+
+                                    <option value="draft">
+                                        Save as Draft
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <!-- Submit -->
+
+                            <div class="form-group form-submit">
+
+                                <button
+                                    type="submit"
+                                    class="primary-btn"
+                                >
+                                    📢 Publish Notice
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= NOTICE LIST ================= -->
+
+            <div
+                class="dashboard-card"
+                style="margin-top:20px;"
+            >
+
+                <div class="card-header">
+
+                    <h3>
+                        Recent District Notices
+                    </h3>
+
+                    <span>
+                        07 Active
+                    </span>
+
+                </div>
+
+
+                <div class="card-body">
+
+                    <div class="table-wrapper">
+
+                        <table class="xen-table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>
+                                        Notice
+                                    </th>
+
+                                    <th>
+                                        Type
+                                    </th>
+
+                                    <th>
+                                        Area
+                                    </th>
+
+                                    <th>
+                                        Published
+                                    </th>
+
+                                    <th>
+                                        Status
+                                    </th>
+
+                                    <th>
+                                        Action
+                                    </th>
+
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody>
+
+
+                                <!-- Notice 1 -->
+
+                                <tr>
+
+                                    <td>
+                                        <strong>
+                                            Planned Power Shutdown
+                                        </strong>
+                                    </td>
+
+                                    <td>
+                                        Shutdown
+                                    </td>
+
+                                    <td>
+                                        City Ward 10–15
+                                    </td>
+
+                                    <td>
+                                        06 Sep 2026
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status status-resolved">
+                                            Published
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <button
+                                            class="table-btn"
+                                            onclick="viewNotice('N001')"
+                                        >
+                                            View
+                                        </button>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Notice 2 -->
+
+                                <tr>
+
+                                    <td>
+                                        <strong>
+                                            Electrical Safety Advisory
+                                        </strong>
+                                    </td>
+
+                                    <td>
+                                        Safety
+                                    </td>
+
+                                    <td>
+                                        Entire District
+                                    </td>
+
+                                    <td>
+                                        04 Sep 2026
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status status-resolved">
+                                            Published
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <button
+                                            class="table-btn"
+                                            onclick="viewNotice('N002')"
+                                        >
+                                            View
+                                        </button>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Notice 3 -->
+
+                                <tr>
+
+                                    <td>
+                                        <strong>
+                                            Emergency Supply Alert
+                                        </strong>
+                                    </td>
+
+                                    <td>
+                                        Emergency
+                                    </td>
+
+                                    <td>
+                                        Rural Zone 4
+                                    </td>
+
+                                    <td>
+                                        03 Sep 2026
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status status-critical">
+                                            Important
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <button
+                                            class="table-btn"
+                                            onclick="viewNotice('N003')"
+                                        >
+                                            View
+                                        </button>
+
+                                    </td>
+
+                                </tr>
+
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= NOTICE INFORMATION ================= -->
+
+            <div
+                class="alert-item"
+                style="margin-top:20px;"
+            >
+
+                <strong>
+                    District Communication
+                </strong>
+
+                <p>
+                    Published notices will be displayed on the citizen
+                    portal so residents can receive important electricity
+                    information for their area.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="xen-footer">
+
+            © 2026 Smart Electricity Citizen Portal
+            • Executive Engineer Portal
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<script src="js/xen.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+
+</html>

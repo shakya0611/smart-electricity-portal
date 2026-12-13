@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Track Complaint | Smart Electricity Portal</title>
+
+    <link rel="stylesheet" href="../css/complaints.css">
+    <link rel="stylesheet" href="../css/citizen.css">
+
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../../shared/theme.css">
+  <link rel="stylesheet" href="../css/portal-overrides.css">
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     GOVERNMENT BAR
+========================= -->
+
+<!-- Top Government Bar -->
+  <div class="gov-bar">
+    <div>◉ Government of Uttar Pradesh</div>
+    <div class="gov-links">
+      <a href="#main-content">Skip to Main Content</a><span aria-hidden="true">|</span>
+      <a href="../help-desk.html">Help</a><span aria-hidden="true">|</span>
+      <a href="../citizen-login.html">Login</a>
+    </div>
+  </div>
+
+  <!-- Brand Header -->
+  <header class="brand-header">
+    <div class="brand">
+      <div class="seal">⚜</div>
+      <div>
+        <h1>Smart Electricity Portal</h1>
+        <h2>Uttar Pradesh Power Corporation Limited</h2>
+        <p>Electricity Complaint &amp; Fault Management System</p>
+      </div>
+    </div>
+    <div class="helpline">
+      <div class="phone-icon">☎</div>
+      <div>
+        <small>24x7 Helpline</small>
+        <strong>1912</strong>
+        <span>Power to Empower</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="main-nav" aria-label="Main navigation"><div class="nav-inner">
+      <a href="../index.html"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path d="M7 3h10v7H7z M4 10h16v11H4z"/></svg><span>Home</span></a>
+      <a href="../district.html"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2z M9 3v16 M15 5v16"/></svg><span>District</span></a>
+      <a href="../electricity-guide.html"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path d="M5 3h14v18H5z M8 7h8 M8 11h8 M8 15h5"/></svg><span>Electricity Guide</span></a>
+      <a class="active" aria-current="page" href="../complaints/complaints.html"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path d="M4 4h16v13H8l-4 4z M8 8h8 M8 12h5"/></svg><span>Complaints</span></a>
+      <a href="../services.html"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path d="M4 4h7v7H4z M14 4h6v7h-6z M4 14h7v6H4z M14 14h6v6h-6z"/></svg><span>Services</span></a>
+      <a href="../help-desk.html"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path d="M12 18h.01 M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2-3 5 M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z"/></svg><span>Help Desk</span></a>
+      <a href="../notices.html"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path d="M5 3h14v18H5z M8 7h8 M8 11h8 M8 15h6"/></svg><span>Notices & Update</span></a>
+    </div></nav>
+
+
+
+<!-- =========================
+     PAGE HERO
+========================= -->
+
+<section id="main-content" class="track-hero">
+
+    <div class="track-hero-content">
+
+
+        <div>
+
+            <p class="track-label">
+                COMPLAINT STATUS
+            </p>
+
+
+            <h1>
+                Track Your Complaint
+            </h1>
+
+
+            <p>
+                Enter your complaint details to check the current
+                status and progress of your electricity complaint.
+            </p>
+
+
+        </div>
+
+
+        <div class="track-hero-icon">
+
+            🔍
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     TRACK COMPLAINT SECTION
+========================= -->
+
+<section class="track-section">
+
+
+    <!-- TRACK FORM -->
+
+    <div class="track-card">
+
+
+        <div class="track-card-header">
+
+            <div class="track-icon">
+
+                📋
+
+            </div>
+
+
+            <div>
+
+                <h2>
+                    Track Complaint Status
+                </h2>
+
+
+                <p>
+                Sign in to view complaint progress, officer remarks, and the status history.
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+
+        <form class="track-form" id="track-form">
+
+
+            <!-- COMPLAINT ID -->
+
+            <div class="form-group">
+
+                <label for="complaint-id">
+
+                    Complaint ID
+
+                </label>
+
+
+                <input
+                    type="text"
+                    id="complaint-id"
+                    required
+                    placeholder="Example: CMP-2026-00125"
+                >
+
+            </div>
+
+
+
+            <!-- BUTTON -->
+
+            <button type="submit" class="track-btn">
+
+                🔍 Track Complaint
+
+            </button>
+
+
+        </form>
+
+        <div id="track-message" class="complaint-message alert" role="status" aria-live="polite" hidden></div>
+
+
+
+        <div class="track-help">
+
+            <p>
+
+                <strong>
+                    Don't have your Complaint ID?
+                </strong>
+
+                Find the complaint ID in the confirmation message or in your citizen dashboard.
+
+            </p>
+
+        </div>
+
+
+    </div>
+
+    <div id="track-result" class="track-card track-result" hidden></div>
+
+
+
+    <!-- INFORMATION CARD -->
+
+    <aside class="track-info-card">
+
+
+        <h3>
+
+            📌 How to Track Your Complaint
+
+        </h3>
+
+
+
+        <div class="track-step">
+
+            <span>
+                1
+            </span>
+
+
+            <div>
+
+                <strong>
+                    Enter Complaint ID
+                </strong>
+
+
+                <p>
+                    Enter the complaint number received after submission.
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="track-step">
+
+            <span>
+                2
+            </span>
+
+
+            <div>
+
+                <strong>
+                    Sign In to Your Account
+                </strong>
+
+
+                <p>
+                    Sign in with the citizen account that submitted the complaint.
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="track-step">
+
+            <span>
+                3
+            </span>
+
+
+            <div>
+
+                <strong>
+                    View Status
+                </strong>
+
+
+                <p>
+                    Check the latest progress of your complaint.
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+    </aside>
+
+
+</section>
+
+
+
+<!-- =========================
+     COMPLAINT STATUS PREVIEW
+========================= -->
+
+<section class="status-section">
+
+
+    <div class="status-heading">
+
+
+        <p>
+            COMPLAINT PROCESS
+        </p>
+
+
+        <h2>
+            How Your Complaint Progresses
+        </h2>
+
+
+        <span>
+            You can track your complaint through every stage.
+        </span>
+
+
+    </div>
+
+
+
+    <!-- STATUS STEPS -->
+
+    <div class="status-timeline">
+
+
+
+        <!-- STEP 1 -->
+
+        <div class="status-step active-step">
+
+
+            <div class="status-circle">
+
+                ✓
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Complaint Received
+                </h3>
+
+
+                <p>
+                    Your complaint has been successfully registered.
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- STEP 2 -->
+
+        <div class="status-step">
+
+
+            <div class="status-circle">
+
+                2
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Assigned to Officer
+                </h3>
+
+
+                <p>
+                    The complaint is assigned to the responsible officer.
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- STEP 3 -->
+
+        <div class="status-step">
+
+
+            <div class="status-circle">
+
+                3
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Work in Progress
+                </h3>
+
+
+                <p>
+                    The electricity issue is currently being addressed.
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- STEP 4 -->
+
+        <div class="status-step">
+
+
+            <div class="status-circle">
+
+                ✓
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Resolved
+                </h3>
+
+
+                <p>
+                    The complaint has been resolved successfully.
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =========================
+     COMPLAINT RESULT
+     FUTURE BACKEND CONNECTION
+========================= -->
+
+<section class="complaint-result">
+
+
+    <div class="result-header">
+
+
+        <div>
+
+            <p>
+                COMPLAINT DETAILS
+            </p>
+
+            <h2>
+                Complaint Status
+            </h2>
+
+        </div>
+
+
+        <span class="status-badge">
+
+            In Progress
+
+        </span>
+
+
+    </div>
+
+
+
+    <div class="result-grid">
+
+
+        <div class="result-item">
+
+            <span>
+                Complaint ID
+            </span>
+
+            <strong>
+                CMP-2026-00125
+            </strong>
+
+        </div>
+
+
+
+        <div class="result-item">
+
+            <span>
+                Complaint Type
+            </span>
+
+            <strong>
+                Power Outage
+            </strong>
+
+        </div>
+
+
+
+        <div class="result-item">
+
+            <span>
+                Registered Date
+            </span>
+
+            <strong>
+                02 September 2026
+            </strong>
+
+        </div>
+
+
+
+        <div class="result-item">
+
+            <span>
+                Current Status
+            </span>
+
+            <strong class="progress-text">
+
+                Work in Progress
+
+            </strong>
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="officer-update">
+
+
+        <div class="update-icon">
+
+            🔧
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Latest Update
+            </h3>
+
+
+            <p>
+                The complaint has been assigned to the field engineer.
+                The repair team is currently working on the issue.
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =========================
+     NEED HELP
+========================= -->
+
+<section class="complaint-help">
+
+
+    <div>
+
+
+        <h2>
+            Need Immediate Assistance?
+        </h2>
+
+
+        <p>
+            For emergency electricity complaints, contact the
+            electricity helpline.
+        </p>
+
+
+    </div>
+
+
+
+    <a href="tel:1912">
+
+        ☎ Call 1912
+
+    </a>
+
+
+</section>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer id="footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <div class="footer-seal">⚜</div>
+        <div>
+          <h3>Smart Electricity Portal</h3>
+          <p>Uttar Pradesh Power Corporation Limited</p>
+          <strong>Power to Empower</strong>
+        </div>
+        <div class="socials"><a href="#">f</a><a href="#">𝕏</a><a href="#">▶</a><a href="#">◎</a></div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="../index.html">Home</a><a href="../about.html">About Us</a><a href="../about.html#rti">RTI</a><a href="../sitemap.html">Sitemap</a><a href="../about.html#privacy">Privacy Policy</a><a href="../about.html#terms">Terms &amp; Conditions</a><a href="../help-desk.html">Contact Us</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Consumer Services</h4>
+        <a href="../services.html">New Connection</a><a href="../notices.html">Tariff &amp; Policies</a><a href="../guides/energy-saving.html">Energy Conservation Tips</a><a href="../complaints/complaints.html">Grievance Redressal</a><a href="../help-desk.html">Frequently Asked Questions</a><a href="../services.html">Bill Calculator</a>
+      </div>
+
+      <div class="footer-col helpline-footer">
+        <h4>Helpline</h4>
+        <strong>☎ 1912</strong>
+        <p>24x7 | Toll Free</p>
+        <p>In Case of Power Emergency</p>
+        <a class="dial" href="tel:1912">Dial 1912</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <p>⌖ Uttar Pradesh Power Corporation Limited</p>
+        <p>14, Ashok Marg, Lucknow,<br>Uttar Pradesh - 226001</p>
+        <p>✉ Email: info@uppcl.org</p>
+        <p>◉ Website: www.uppcl.org</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Uttar Pradesh Power Corporation Limited. All Rights Reserved.</span>
+      <span>Last Updated: 10-05-2026 11:30 AM <i></i></span>
+    </div>
+  </footer>
+
+
+
+<script src="../js/citizen-api.js"></script>
+<script src="../js/citizen-track.js"></script>
+<script src="../../shared/citizen-navigation.js"></script>
+</body>
+
+</html>

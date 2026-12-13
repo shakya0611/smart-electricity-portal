@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Escalations | UPPCL Junior Engineer Portal</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Existing Officer Portal CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in JE (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="JE"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         HEADER
+         ===================================================== -->
+
+    <header class="top-header">
+
+        <div class="header-left">
+
+            <div class="logo">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <div class="portal-title">
+                <h2>UPPCL Junior Engineer Portal</h2>
+                <p>Uttar Pradesh Power Corporation Limited</p>
+            </div>
+
+        </div>
+
+
+        <div class="header-right">
+
+            <button class="notification-btn" type="button">
+
+                <i class="fa-regular fa-bell"></i>
+
+                <span>3</span>
+
+            </button>
+
+
+            <div class="officer-profile">
+
+                <div class="profile-icon">
+
+                    <i class="fa-solid fa-user"></i>
+
+                </div>
+
+                <div class="profile-text">
+
+                    <strong>Welcome, Junior Engineer</strong>
+
+                    <small>Junior Engineer (JE)</small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         DASHBOARD CONTAINER
+         ===================================================== -->
+
+    <div class="dashboard-container">
+
+
+        <!-- =================================================
+             SIDEBAR
+             ================================================= -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-title">
+
+                <i class="fa-solid fa-gauge-high"></i>
+
+                JUNIOR ENGINEER PORTAL
+
+            </div>
+
+
+            <nav class="sidebar-menu">
+
+
+                <a href="index.html">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Dashboard
+
+                </a>
+
+
+                <a href="complaints.html">
+
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+
+                    My Complaints
+
+                    <b>32</b>
+
+                </a>
+
+
+                <a href="assigned-tasks.html">
+
+                    <i class="fa-solid fa-list-check"></i>
+
+                    Assigned Tasks
+
+                    <b>12</b>
+
+                </a>
+
+
+                
+
+
+                <a href="in-progress.html">
+
+                    <i class="fa-solid fa-spinner"></i>
+
+                    In Progress
+
+                    <b>18</b>
+
+                </a>
+
+
+                <a href="resolved.html">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    Resolved
+
+                    <b>78</b>
+
+                </a>
+
+
+                <a href="escalation.html" class="active">
+
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    Escalations
+
+                    <b>2</b>
+
+                </a>
+
+
+                <a href="field-update.html">
+
+                    <i class="fa-solid fa-pen-to-square"></i>
+
+                    Field Updates
+
+                </a>
+
+
+                <a href="reports.html">
+
+                    <i class="fa-solid fa-chart-column"></i>
+
+                    Reports
+
+                </a>
+
+
+                <a href="notices.html">
+
+                    <i class="fa-solid fa-bullhorn"></i>
+
+                    Notices
+
+                </a>
+
+
+                <a href="profile.html">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    Profile
+
+                </a>
+
+                 <a href="../frontend/index.html">
+                     <i class="fa-solid fa-globe"></i>
+                     <span>Citizen Portal</span>
+                 </a>
+                 <a href="logout.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </a>
+
+            </nav>
+
+
+
+            <!-- Help Desk -->
+
+            <div class="help-desk">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <div>
+
+                    <strong>Help Desk</strong>
+
+                    <p>1912</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Logout -->
+
+            <a href="../frontend/index.html" class="logout">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Logout
+
+            </a>
+
+        </aside>
+
+
+
+        <!-- =================================================
+             MAIN CONTENT
+             ================================================= -->
+
+        <main class="main-content">
+
+
+            <!-- Page Heading -->
+
+            <div class="dashboard-header">
+
+                <div>
+
+                    <h1>Escalations</h1>
+
+                    <p>
+                        Raise and manage task escalations
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ESCALATION SUMMARY
+                 ================================================= -->
+
+            <div class="stats-grid">
+
+
+                <!-- Open -->
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <p>Open Escalations</p>
+
+                        <h2>2</h2>
+
+                        <span class="stat-description">
+                            Awaiting action
+                        </span>
+
+                    </div>
+
+                    <div class="stat-icon orange">
+
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Under Review -->
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <p>Under Review</p>
+
+                        <h2>1</h2>
+
+                        <span class="stat-description">
+                            Being reviewed
+                        </span>
+
+                    </div>
+
+                    <div class="stat-icon blue">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Resolved -->
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <p>Resolved</p>
+
+                        <h2>5</h2>
+
+                        <span class="stat-description">
+                            Successfully resolved
+                        </span>
+
+                    </div>
+
+                    <div class="stat-icon green">
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Total -->
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <p>Total Escalations</p>
+
+                        <h2>8</h2>
+
+                        <span class="stat-description">
+                            All escalations
+                        </span>
+
+                    </div>
+
+                    <div class="stat-icon purple">
+
+                        <i class="fa-solid fa-list-check"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 RAISE ESCALATION
+                 ================================================= -->
+
+            <div class="content-card">
+
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>Raise New Escalation</h2>
+
+                        <p>
+                            Send a task-related issue to SDO or Executive Engineer
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+
+                </div>
+
+
+
+                <form class="task-form" id="escalationForm">
+
+
+                    <!-- Row 1 -->
+
+                    <div class="form-row">
+
+
+                        <div class="form-group">
+
+                            <label for="task">
+
+                                Assigned Task
+
+                            </label>
+
+                            <select id="task" required>
+
+                                <option value="">
+                                    Select Assigned Task
+                                </option>
+
+                                <option value="TASK-001">
+                                    TASK-001 - Transformer Fault
+                                </option>
+
+                                <option value="TASK-002">
+                                    TASK-002 - Damaged Pole
+                                </option>
+
+                                <option value="TASK-003">
+                                    TASK-003 - Power Outage
+                                </option>
+
+                                <option value="TASK-004">
+                                    TASK-004 - Cable Fault
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+
+                        <div class="form-group">
+
+                            <label for="escalateTo">
+
+                                Escalate To
+
+                            </label>
+
+                            <select id="escalateTo" required>
+
+                                <option value="">
+                                    Select Officer
+                                </option>
+
+                                <option value="SDO">
+                                    SDO
+                                </option>
+
+                                <option value="XEN">
+                                    Executive Engineer
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Row 2 -->
+
+                    <div class="form-row">
+
+
+                        <div class="form-group">
+
+                            <label for="reason">
+
+                                Escalation Reason
+
+                            </label>
+
+                            <select id="reason" required>
+
+                                <option value="">
+                                    Select Reason
+                                </option>
+
+                                <option value="Material Required">
+                                    Material Required
+                                </option>
+
+                                <option value="Technical Issue">
+                                    Technical Issue
+                                </option>
+
+                                <option value="Manpower Required">
+                                    Manpower Required
+                                </option>
+
+                                <option value="Site Access Problem">
+                                    Site Access Problem
+                                </option>
+
+                                <option value="Repair Delay">
+                                    Repair Delay
+                                </option>
+
+                                <option value="Safety Concern">
+                                    Safety Concern
+                                </option>
+
+                                <option value="Other">
+                                    Other
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+
+                        <div class="form-group">
+
+                            <label for="priority">
+
+                                Priority
+
+                            </label>
+
+                            <select id="priority" required>
+
+                                <option value="">
+                                    Select Priority
+                                </option>
+
+                                <option value="Low">
+                                    Low
+                                </option>
+
+                                <option value="Medium">
+                                    Medium
+                                </option>
+
+                                <option value="High">
+                                    High
+                                </option>
+
+                                <option value="Critical">
+                                    Critical
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Remarks -->
+
+                    <div class="form-group full-width">
+
+                        <label for="remarks">
+
+                            Escalation Remarks
+
+                        </label>
+
+                        <textarea
+                            id="remarks"
+                            rows="6"
+                            placeholder="Describe the issue and explain why escalation is required..."
+                            required></textarea>
+
+                    </div>
+
+
+
+                    <!-- Supporting Document -->
+
+                    <div class="form-group full-width">
+
+                        <label for="proof">
+
+                            Supporting Proof
+
+                        </label>
+
+                        <input
+                            type="file"
+                            id="proof"
+                            accept="image/*,.pdf">
+
+                        <small>
+                            Upload a site photo or supporting document.
+                        </small>
+
+                    </div>
+
+
+
+                    <!-- Buttons -->
+
+                    <div class="form-actions">
+
+                        <a
+                            href="task-details.html"
+                            class="cancel-btn">
+
+                            <i class="fa-solid fa-arrow-left"></i>
+
+                            Cancel
+
+                        </a>
+
+
+                        <button
+                            type="submit"
+                            class="assign-btn">
+
+                            <i class="fa-solid fa-paper-plane"></i>
+
+                            Submit Escalation
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ESCALATION HISTORY
+                 ================================================= -->
+
+            <div class="content-card">
+
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>Previous Escalations</h2>
+
+                        <p>
+                            Track your submitted escalations
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                </div>
+
+
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Escalation ID</th>
+
+                                <th>Task ID</th>
+
+                                <th>Reason</th>
+
+                                <th>Priority</th>
+
+                                <th>Escalated To</th>
+
+                                <th>Date</th>
+
+                                <th>Status</th>
+
+                                <th>Action</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+
+                            <!-- ESC-001 -->
+
+                            <tr>
+
+                                <td>
+                                    <strong>ESC-001</strong>
+                                </td>
+
+                                <td>
+                                    TASK-001
+                                </td>
+
+                                <td>
+                                    Material Required
+                                </td>
+
+                                <td>
+
+                                    <span class="priority high">
+                                        High
+                                    </span>
+
+                                </td>
+
+                                <td>
+                                    SDO
+                                </td>
+
+                                <td>
+                                    05 Sep 2026
+                                </td>
+
+                                <td>
+
+                                    <span class="status pending">
+                                        Open
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <button
+                                        class="action-btn"
+                                        type="button">
+
+                                        View
+
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <!-- ESC-002 -->
+
+                            <tr>
+
+                                <td>
+                                    <strong>ESC-002</strong>
+                                </td>
+
+                                <td>
+                                    TASK-004
+                                </td>
+
+                                <td>
+                                    Technical Issue
+                                </td>
+
+                                <td>
+
+                                    <span class="priority high">
+                                        Critical
+                                    </span>
+
+                                </td>
+
+                                <td>
+                                    Executive Engineer
+                                </td>
+
+                                <td>
+                                    04 Sep 2026
+                                </td>
+
+                                <td>
+
+                                    <span class="status progress">
+                                        Under Review
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <button
+                                        class="action-btn"
+                                        type="button">
+
+                                        View
+
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <!-- ESC-003 -->
+
+                            <tr>
+
+                                <td>
+                                    <strong>ESC-003</strong>
+                                </td>
+
+                                <td>
+                                    TASK-007
+                                </td>
+
+                                <td>
+                                    Manpower Required
+                                </td>
+
+                                <td>
+
+                                    <span class="priority medium">
+                                        Medium
+                                    </span>
+
+                                </td>
+
+                                <td>
+                                    SDO
+                                </td>
+
+                                <td>
+                                    02 Sep 2026
+                                </td>
+
+                                <td>
+
+                                    <span class="status completed">
+                                        Resolved
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <button
+                                        class="action-btn"
+                                        type="button">
+
+                                        View
+
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ESCALATION WORKFLOW
+                 ================================================= -->
+
+            <div class="content-card">
+
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>Escalation Workflow</h2>
+
+                        <p>
+                            Standard process for handling field-level issues
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-diagram-project"></i>
+
+                </div>
+
+
+                <div class="assignment-info">
+
+
+                    <div class="assignment-step">
+
+                        <div class="workflow-icon">
+
+                            <i class="fa-solid fa-user"></i>
+
+                        </div>
+
+                        <strong>Issue Identified</strong>
+
+                        <span>
+                            JE identifies a field issue
+                        </span>
+
+                    </div>
+
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+
+                    <div class="assignment-step">
+
+                        <div class="workflow-icon">
+
+                            <i class="fa-solid fa-file-circle-exclamation"></i>
+
+                        </div>
+
+                        <strong>Escalation Raised</strong>
+
+                        <span>
+                            JE submits escalation
+                        </span>
+
+                    </div>
+
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+
+                    <div class="assignment-step">
+
+                        <div class="workflow-icon">
+
+                            <i class="fa-solid fa-user-tie"></i>
+
+                        </div>
+
+                        <strong>SDO / Executive Engineer Review</strong>
+
+                        <span>
+                            Officer reviews the issue
+                        </span>
+
+                    </div>
+
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+
+                    <div class="assignment-step">
+
+                        <div class="workflow-icon">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                        </div>
+
+                        <strong>Action Taken</strong>
+
+                        <span>
+                            Issue is resolved
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 FOOTER
+                 ================================================= -->
+
+            <footer class="dashboard-footer">
+
+                <span>
+                    © 2026 Electricity Complaint & Task Management System
+                </span>
+
+                <span>
+                    Junior Engineer Portal | Help Desk: 1912
+                </span>
+
+            </footer>
+
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+         ===================================================== -->
+
+    <script src="js/script.js"></script>
+
+
+    <script>
+
+        const escalationForm =
+            document.getElementById("escalationForm");
+
+
+        escalationForm.addEventListener(
+            "submit",
+            function (event) {
+
+                event.preventDefault();
+
+
+                const task =
+                    document.getElementById("task").value;
+
+                const officer =
+                    document.getElementById("escalateTo").value;
+
+                const reason =
+                    document.getElementById("reason").value;
+
+                const priority =
+                    document.getElementById("priority").value;
+
+                const remarks =
+                    document.getElementById("remarks").value.trim();
+
+
+                if (
+                    !task ||
+                    !officer ||
+                    !reason ||
+                    !priority ||
+                    !remarks
+                ) {
+
+                    alert(
+                        "Please fill all required fields."
+                    );
+
+                    return;
+
+                }
+
+
+                alert(
+                    "Escalation submitted successfully."
+                );
+
+
+                escalationForm.reset();
+
+            }
+
+        );
+
+    </script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+
+</html>

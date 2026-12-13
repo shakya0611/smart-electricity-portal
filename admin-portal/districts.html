@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Districts | Admin Console – Smart Electricity Portal</title>
+<link rel="stylesheet" href="../shared/theme.css">
+<link rel="stylesheet" href="css/admin.css">
+<link rel="stylesheet" href="../shared/portal.css">
+<script src="../shared/auth.js" data-require="ADMIN"></script>
+    <link rel="stylesheet" href="../shared/admin-workspace.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17.5" cy="8.5" r="2.5"/><path d="M17 14c2.7.2 4.5 2 4.5 5"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></symbol><symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><path d="M12 16.5v.5"/></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h10"/><path d="M18 6h2"/><circle cx="16" cy="6" r="2"/><path d="M4 12h2"/><path d="M10 12h10"/><circle cx="8" cy="12" r="2"/><path d="M4 18h10"/><path d="M18 18h2"/><circle cx="16" cy="18" r="2"/></symbol><symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5V3h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol><symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M18 9a4 4 0 0 1 0 6"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></symbol><symbol id="i-printer" viewBox="0 0 24 24"><path d="M7 9V3h10v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 14h10v7H7z"/></symbol><symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V4h10v17"/><path d="M14 9h6v12"/><path d="M8 8h2M8 12h2M8 16h2"/></symbol></defs></svg>
+<header class="top-header">
+  <div class="header-left">
+    <button class="menu-toggle" data-menu type="button" aria-label="Menu"><svg class="ic " aria-hidden="true"><use href="#i-menu"/></svg></button>
+    <div class="logo"><svg class="ic " aria-hidden="true"><use href="#i-zap"/></svg></div>
+    <div class="portal-title"><h2>UPPCL Admin Console</h2><p>Uttar Pradesh Power Corporation Limited</p></div>
+  </div>
+  <div class="header-right">
+    <button class="notification-btn" type="button" aria-label="Notifications"><svg class="ic " aria-hidden="true"><use href="#i-bell"/></svg><span>5</span></button>
+    <div class="officer-profile"><div class="profile-icon">AD</div>
+      <div><strong>Welcome, Administrator</strong><small>System Admin</small></div></div>
+  </div>
+</header>
+<div class="dashboard-container">
+<aside class="sidebar">
+  <div class="sidebar-title">Admin Console</div>
+  <nav class="sidebar-menu">
+<a href="index.html"><svg class="ic " aria-hidden="true"><use href="#i-home"/></svg><span>Dashboard</span></a>
+<a href="users.html"><svg class="ic " aria-hidden="true"><use href="#i-users"/></svg><span>Users & Officers</span><b>12</b></a>
+<a href="complaints.html"><svg class="ic " aria-hidden="true"><use href="#i-alert"/></svg><span>All Complaints</span><b>86</b></a>
+<a href="districts.html" class="active"><svg class="ic " aria-hidden="true"><use href="#i-map"/></svg><span>Districts</span></a>
+<a href="notices.html"><svg class="ic " aria-hidden="true"><use href="#i-megaphone"/></svg><span>Notices</span></a>
+<a href="reports.html"><svg class="ic " aria-hidden="true"><use href="#i-chart"/></svg><span>Reports</span></a>
+<a href="settings.html"><svg class="ic " aria-hidden="true"><use href="#i-sliders"/></svg><span>Settings</span></a>
+<a href="logout.html"><svg class="ic " aria-hidden="true"><use href="#i-logout"/></svg><span>Logout</span></a>
+  </nav>
+  <div class="sidebar-label">Switch Portal</div>
+  <nav class="sidebar-menu sidebar-switch">
+<a href="../frontend/index.html"><svg class="ic " aria-hidden="true"><use href="#i-home"/></svg><span>Citizen Portal</span></a>
+<a href="../officer-portal/index.html"><svg class="ic " aria-hidden="true"><use href="#i-user"/></svg><span>Junior Engineer Portal</span></a>
+<a href="../upper-officer-portal/index.html"><svg class="ic " aria-hidden="true"><use href="#i-users"/></svg><span>Sub Divisional Officer</span></a>
+<a href="../xen/xen-dashboard.html"><svg class="ic " aria-hidden="true"><use href="#i-shield"/></svg><span>Executive Engineer Portal</span></a>
+  </nav>
+  <div class="help-box"><strong>System Support</strong><span>1912</span></div>
+</aside>
+<main class="main-content">
+<div class="page-head">
+  <div><h1>Districts & Sub-stations</h1><p>Coverage, staffing and workload for every district.</p></div>
+  <div class="head-actions"><button class="primary-btn" data-open="ss-modal" type="button"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-plus"/></svg> Add Sub-station</button></div>
+</div>
+<section class="district-grid"><div class="card district-card"><h3>Aligarh</h3><p class="sub">Uttar Pradesh · Distribution Division</p>
+<div class="metric-row"><div><b>4</b><small>Sub-stations</small></div><div><b>12</b><small>JEs</small></div><div><b>31</b><small>Open</small></div></div>
+<div class="bar-row" style="grid-template-columns:90px 1fr 48px"><span>Resolution</span><div class="bar"><i style="width:91%;background:#139447"></i></div><b>91%</b></div></div><div class="card district-card"><h3>Hathras</h3><p class="sub">Uttar Pradesh · Distribution Division</p>
+<div class="metric-row"><div><b>2</b><small>Sub-stations</small></div><div><b>7</b><small>JEs</small></div><div><b>14</b><small>Open</small></div></div>
+<div class="bar-row" style="grid-template-columns:90px 1fr 48px"><span>Resolution</span><div class="bar"><i style="width:88%;background:#139447"></i></div><b>88%</b></div></div><div class="card district-card"><h3>Agra</h3><p class="sub">Uttar Pradesh · Distribution Division</p>
+<div class="metric-row"><div><b>5</b><small>Sub-stations</small></div><div><b>15</b><small>JEs</small></div><div><b>22</b><small>Open</small></div></div>
+<div class="bar-row" style="grid-template-columns:90px 1fr 48px"><span>Resolution</span><div class="bar"><i style="width:86%;background:#139447"></i></div><b>86%</b></div></div><div class="card district-card"><h3>Mathura</h3><p class="sub">Uttar Pradesh · Distribution Division</p>
+<div class="metric-row"><div><b>3</b><small>Sub-stations</small></div><div><b>9</b><small>JEs</small></div><div><b>12</b><small>Open</small></div></div>
+<div class="bar-row" style="grid-template-columns:90px 1fr 48px"><span>Resolution</span><div class="bar"><i style="width:93%;background:#139447"></i></div><b>93%</b></div></div><div class="card district-card"><h3>Firozabad</h3><p class="sub">Uttar Pradesh · Distribution Division</p>
+<div class="metric-row"><div><b>2</b><small>Sub-stations</small></div><div><b>6</b><small>JEs</small></div><div><b>7</b><small>Open</small></div></div>
+<div class="bar-row" style="grid-template-columns:90px 1fr 48px"><span>Resolution</span><div class="bar"><i style="width:84%;background:#139447"></i></div><b>84%</b></div></div></section>
+<section class="card stack">
+  <div class="card-header"><div><h2>Sub-stations</h2><p>All registered sub-stations</p></div></div>
+  <div class="toolbar">
+    <div class="search-box"><svg class="ic " aria-hidden="true"><use href="#i-search"/></svg><input type="search" placeholder="Search sub-station or JE…" data-search="substation-table"></div>
+    <select data-filter="substation-table" data-col="1" aria-label="District"><option value="">All districts</option><option>Aligarh</option><option>Hathras</option><option>Agra</option><option>Mathura</option><option>Firozabad</option></select>
+    <select data-filter="substation-table" data-col="4" aria-label="Status"><option value="">All status</option><option>Active</option><option>Inactive</option></select>
+    <button class="ghost-btn" data-reset-filters="substation-table" type="button">Reset</button>
+  </div>
+  <div class="result-count" data-count="substation-table"></div>
+  <div class="table-wrap"><table id="substation-table"><thead><tr><th>Sub-station</th><th>District</th><th>Capacity</th><th>Assigned JE</th><th>Status</th><th data-noexport>Actions</th></tr></thead>
+  <tbody>
+<tr><td><strong>Ramghat Road 33/11 kV</strong></td><td>Aligarh</td><td>20 MVA</td><td>Rajesh Kumar</td><td><span class="status active">Active</span></td><td><div class="row-actions"><button class="danger-btn table-btn" data-del-row type="button" aria-label="Remove"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-trash"/></svg></button></div></td></tr>
+<tr><td><strong>Quarsi 33/11 kV</strong></td><td>Aligarh</td><td>16 MVA</td><td>Mohit Sharma</td><td><span class="status active">Active</span></td><td><div class="row-actions"><button class="danger-btn table-btn" data-del-row type="button" aria-label="Remove"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-trash"/></svg></button></div></td></tr>
+<tr><td><strong>Gandhi Park 33/11 kV</strong></td><td>Aligarh</td><td>12.5 MVA</td><td>Vikash Kumar</td><td><span class="status active">Active</span></td><td><div class="row-actions"><button class="danger-btn table-btn" data-del-row type="button" aria-label="Remove"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-trash"/></svg></button></div></td></tr>
+<tr><td><strong>Sasni Gate 33/11 kV</strong></td><td>Hathras</td><td>16 MVA</td><td>Amit Singh</td><td><span class="status active">Active</span></td><td><div class="row-actions"><button class="danger-btn table-btn" data-del-row type="button" aria-label="Remove"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-trash"/></svg></button></div></td></tr>
+<tr><td><strong>Sikandra 132/33 kV</strong></td><td>Agra</td><td>50 MVA</td><td>Neha Verma</td><td><span class="status active">Active</span></td><td><div class="row-actions"><button class="danger-btn table-btn" data-del-row type="button" aria-label="Remove"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-trash"/></svg></button></div></td></tr>
+<tr><td><strong>Civil Lines 33/11 kV</strong></td><td>Mathura</td><td>20 MVA</td><td>Suresh Yadav</td><td><span class="status active">Active</span></td><td><div class="row-actions"><button class="danger-btn table-btn" data-del-row type="button" aria-label="Remove"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-trash"/></svg></button></div></td></tr>
+<tr><td><strong>Station Road 33/11 kV</strong></td><td>Firozabad</td><td>12.5 MVA</td><td>Unassigned</td><td><span class="status inactive">Inactive</span></td><td><div class="row-actions"><button class="danger-btn table-btn" data-del-row type="button" aria-label="Remove"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-trash"/></svg></button></div></td></tr>
+<tr><td><strong>Delhi Gate 33/11 kV</strong></td><td>Aligarh</td><td>16 MVA</td><td>Rajesh Kumar</td><td><span class="status active">Active</span></td><td><div class="row-actions"><button class="danger-btn table-btn" data-del-row type="button" aria-label="Remove"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-trash"/></svg></button></div></td></tr>
+<tr class="empty-row" hidden><td colspan="6">No sub-stations match your filters.</td></tr>
+  </tbody></table></div>
+</section>
+</main>
+<footer class="dashboard-footer"><p>© 2026 Smart Electricity Portal · Uttar Pradesh Power Corporation Limited · Helpline <strong>1912</strong></p></footer>
+</div>
+<div class="modal-backdrop" id="ss-modal"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="ss-t">
+  <div class="modal-head"><h2 id="ss-t">Add Sub-station</h2><button class="modal-close" data-close type="button" aria-label="Close"><svg class="ic " aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <form data-add="substation-table"><div class="modal-body"><div class="form-grid">
+    <div class="field full"><label for="s-name">Sub-station name</label><input id="s-name" name="name" required placeholder="e.g. Jaspur 33/11 kV"></div>
+    <div class="field"><label for="s-dist">District</label><select id="s-dist" name="district" required><option>Aligarh</option><option>Hathras</option><option>Agra</option><option>Mathura</option><option>Firozabad</option></select></div>
+    <div class="field"><label for="s-cap">Capacity (MVA)</label><input id="s-cap" name="capacity" type="number" min="1" step="0.5" required placeholder="16"></div>
+    <div class="field full"><label for="s-je">Assigned JE</label><select id="s-je" name="je"><option value="">Unassigned</option><option>Rajesh Kumar</option><option>Amit Singh</option><option>Mohit Sharma</option><option>Vikash Kumar</option><option>Neha Verma</option><option>Suresh Yadav</option></select></div>
+  </div></div>
+  <div class="modal-foot"><button class="secondary-btn" data-close type="button">Cancel</button><button class="primary-btn" type="submit">Add Sub-station</button></div></form>
+</div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/admin.js"></script>
+    <script src="../shared/admin-portal.js"></script>
+</body>
+</html>

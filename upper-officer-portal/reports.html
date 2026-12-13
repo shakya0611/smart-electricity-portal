@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reports | Sub Divisional Officer Portal</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in SDO (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="SDO"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="top-header">
+
+        <div class="header-left">
+
+            <div class="logo-box">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <div>
+                <h1>UPPCL Sub Divisional Officer Portal</h1>
+                <p>Electricity Complaint & Task Management System</p>
+            </div>
+
+        </div>
+
+
+        <div class="header-right">
+
+            <div class="notification">
+                <i class="fa-regular fa-bell"></i>
+                <span>4</span>
+            </div>
+
+            <div class="officer-profile">
+
+                <div class="profile-icon">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+
+                <div>
+                    <strong>Welcome, Sub Divisional Officer</strong>
+                    <small>Sub Divisional Officer (SDO)</small>
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+
+        <div class="sidebar-title">
+            <i class="fa-solid fa-gauge-high"></i>
+            SUB DIVISIONAL OFFICER PORTAL
+        </div>
+
+
+        <nav>
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="complaints.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                <span>Complaints</span>
+                <b class="menu-badge">32</b>
+            </a>
+
+            <a href="tasks.html">
+                <i class="fa-solid fa-list-check"></i>
+                <span>Task Monitoring</span>
+                <b class="menu-badge">18</b>
+            </a>
+
+            <a href="assign-task.html">
+                <i class="fa-solid fa-user-plus"></i>
+                <span>Assign Task</span>
+            </a>
+
+            <a href="officers.html">
+                <i class="fa-solid fa-users"></i>
+                <span>Officers / JE</span>
+            </a>
+
+            <a href="escalations.html">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <span>Escalations</span>
+                <b class="menu-badge">6</b>
+            </a>
+
+            <a href="reports.html" class="active">
+                <i class="fa-solid fa-chart-column"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="notices.html">
+                <i class="fa-solid fa-bullhorn"></i>
+                <span>Notices</span>
+            </a>
+             
+            <a href="profile.html">
+    <i class="fa-solid fa-user-tie"></i>
+    <span>Profile</span>
+</a>
+
+            <a href="../frontend/index.html">
+                <i class="fa-solid fa-globe"></i>
+                <span>Citizen Portal</span>
+            </a>
+
+        </nav>
+
+
+        <!-- HELP DESK -->
+
+        <div class="help-box">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <div>
+                <strong>OFFICER HELP DESK</strong>
+                <span>1912</span>
+            </div>
+
+        </div>
+
+
+        <!-- LOGOUT -->
+
+        <a href="../frontend/login.html?logout=1" class="logout">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Logout
+
+        </a>
+
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-content">
+
+
+        <!-- PAGE HEADING -->
+
+        <div class="page-heading">
+
+            <div>
+
+                <h2>Reports & Analytics</h2>
+
+                <p>
+                    Monitor complaint resolution, officer performance
+                    and electricity fault statistics.
+                </p>
+
+            </div>
+
+
+            <div class="dashboard-date">
+
+                <i class="fa-regular fa-calendar"></i>
+
+                05 September 2026
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= REPORT FILTER ================= -->
+
+        <div class="report-filter-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h3>Report Filters</h3>
+
+                    <p>
+                        Select the required period and area.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="report-filter-grid">
+
+
+                <div class="report-filter-group">
+
+                    <label>Report Type</label>
+
+                    <select>
+
+                        <option>Complaint Report</option>
+
+                        <option>Task Report</option>
+
+                        <option>Officer Performance</option>
+
+                        <option>Escalation Report</option>
+
+                        <option>Fault Analysis</option>
+
+                    </select>
+
+                </div>
+
+
+
+                <div class="report-filter-group">
+
+                    <label>From Date</label>
+
+                    <input type="date" value="2026-09-01">
+
+                </div>
+
+
+
+                <div class="report-filter-group">
+
+                    <label>To Date</label>
+
+                    <input type="date" value="2026-09-05">
+
+                </div>
+
+
+
+                <div class="report-filter-group">
+
+                    <label>Area</label>
+
+                    <select>
+
+                        <option>All Areas</option>
+
+                        <option>Aligarh City</option>
+
+                        <option>Ramghat Road</option>
+
+                        <option>Gandhi Park</option>
+
+                        <option>Quarsi</option>
+
+                        <option>Junction Road</option>
+
+                    </select>
+
+                </div>
+
+
+
+                <button class="report-generate-btn">
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                    Generate
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= REPORT SUMMARY ================= -->
+
+        <div class="report-summary">
+
+
+            <div class="report-summary-card">
+
+                <div class="report-summary-icon">
+
+                    <i class="fa-solid fa-file-circle-check"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>128</strong>
+
+                    <span>Total Complaints</span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="report-summary-card">
+
+                <div class="report-summary-icon">
+
+                    <i class="fa-solid fa-spinner"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>18</strong>
+
+                    <span>In Progress</span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="report-summary-card">
+
+                <div class="report-summary-icon">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>78</strong>
+
+                    <span>Resolved</span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="report-summary-card">
+
+                <div class="report-summary-icon">
+
+                    <i class="fa-solid fa-stopwatch"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>4.2h</strong>
+
+                    <span>Avg. Resolution Time</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= ANALYTICS GRID ================= -->
+
+        <div class="reports-grid">
+
+
+            <!-- COMPLAINT STATUS -->
+
+            <div class="report-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>Complaint Status</h3>
+
+                        <p>Current complaint distribution</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="status-report-list">
+
+
+                    <div class="status-report-row">
+
+                        <div>
+
+                            <span class="status-dot pending"></span>
+
+                            Pending
+
+                        </div>
+
+                        <strong>32</strong>
+
+                    </div>
+
+
+                    <div class="status-report-bar">
+
+                        <span style="width:25%;"></span>
+
+                    </div>
+
+
+
+                    <div class="status-report-row">
+
+                        <div>
+
+                            <span class="status-dot progress"></span>
+
+                            In Progress
+
+                        </div>
+
+                        <strong>18</strong>
+
+                    </div>
+
+
+                    <div class="status-report-bar">
+
+                        <span style="width:14%;"></span>
+
+                    </div>
+
+
+
+                    <div class="status-report-row">
+
+                        <div>
+
+                            <span class="status-dot resolved"></span>
+
+                            Resolved
+
+                        </div>
+
+                        <strong>78</strong>
+
+                    </div>
+
+
+                    <div class="status-report-bar">
+
+                        <span style="width:61%;"></span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- COMPLAINT CATEGORY -->
+
+            <div class="report-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>Complaint Categories</h3>
+
+                        <p>Major complaint types</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="category-list">
+
+
+                    <div class="category-row">
+
+                        <div class="category-name">
+
+                            <i class="fa-solid fa-power-off"></i>
+
+                            Power Failure
+
+                        </div>
+
+                        <strong>42</strong>
+
+                    </div>
+
+
+                    <div class="category-row">
+
+                        <div class="category-name">
+
+                            <i class="fa-solid fa-bolt"></i>
+
+                            Transformer Fault
+
+                        </div>
+
+                        <strong>24</strong>
+
+                    </div>
+
+
+                    <div class="category-row">
+
+                        <div class="category-name">
+
+                            <i class="fa-solid fa-tower-broadcast"></i>
+
+                            Line Fault
+
+                        </div>
+
+                        <strong>31</strong>
+
+                    </div>
+
+
+                    <div class="category-row">
+
+                        <div class="category-name">
+
+                            <i class="fa-solid fa-road"></i>
+
+                            Pole Damage
+
+                        </div>
+
+                        <strong>18</strong>
+
+                    </div>
+
+
+                    <div class="category-row">
+
+                        <div class="category-name">
+
+                            <i class="fa-solid fa-ellipsis"></i>
+
+                            Other
+
+                        </div>
+
+                        <strong>13</strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- RESOLUTION PERFORMANCE -->
+
+            <div class="report-card wide-report-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>Resolution Performance</h3>
+
+                        <p>Complaint resolution trend</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="performance-chart">
+
+
+                    <div class="chart-y-axis">
+
+                        <span>100</span>
+
+                        <span>80</span>
+
+                        <span>60</span>
+
+                        <span>40</span>
+
+                        <span>20</span>
+
+                        <span>0</span>
+
+                    </div>
+
+
+                    <div class="chart-area">
+
+                        <div class="chart-grid-line"></div>
+                        <div class="chart-grid-line"></div>
+                        <div class="chart-grid-line"></div>
+                        <div class="chart-grid-line"></div>
+                        <div class="chart-grid-line"></div>
+
+
+                        <div class="chart-bars">
+
+                            <div class="chart-column">
+
+                                <div class="chart-bar"
+                                     style="height:55%;"></div>
+
+                                <span>Mon</span>
+
+                            </div>
+
+
+                            <div class="chart-column">
+
+                                <div class="chart-bar"
+                                     style="height:70%;"></div>
+
+                                <span>Tue</span>
+
+                            </div>
+
+
+                            <div class="chart-column">
+
+                                <div class="chart-bar"
+                                     style="height:62%;"></div>
+
+                                <span>Wed</span>
+
+                            </div>
+
+
+                            <div class="chart-column">
+
+                                <div class="chart-bar"
+                                     style="height:82%;"></div>
+
+                                <span>Thu</span>
+
+                            </div>
+
+
+                            <div class="chart-column">
+
+                                <div class="chart-bar"
+                                     style="height:75%;"></div>
+
+                                <span>Fri</span>
+
+                            </div>
+
+
+                            <div class="chart-column">
+
+                                <div class="chart-bar"
+                                     style="height:88%;"></div>
+
+                                <span>Sat</span>
+
+                            </div>
+
+
+                            <div class="chart-column">
+
+                                <div class="chart-bar"
+                                     style="height:92%;"></div>
+
+                                <span>Sun</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- OFFICER PERFORMANCE -->
+
+            <div class="report-card wide-report-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>JE Performance</h3>
+
+                        <p>Junior Engineer task performance</p>
+
+                    </div>
+
+                    <a href="officers.html">
+                        View Officers
+                    </a>
+
+                </div>
+
+
+                <div class="report-officer-table">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>OFFICER</th>
+
+                                <th>ASSIGNED</th>
+
+                                <th>COMPLETED</th>
+
+                                <th>AVG. TIME</th>
+
+                                <th>PERFORMANCE</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="report-officer">
+
+                                        <div class="report-avatar">
+                                            RK
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Rajesh Kumar
+                                            </strong>
+
+                                            <span>
+                                                JE
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>24</td>
+
+                                <td>21</td>
+
+                                <td>3.8h</td>
+
+                                <td>
+
+                                    <span class="performance-good">
+                                        88%
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="report-officer">
+
+                                        <div class="report-avatar">
+                                            AS
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Amit Sharma
+                                            </strong>
+
+                                            <span>
+                                                JE
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>22</td>
+
+                                <td>18</td>
+
+                                <td>4.1h</td>
+
+                                <td>
+
+                                    <span class="performance-good">
+                                        82%
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="report-officer">
+
+                                        <div class="report-avatar">
+                                            MS
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Mohit Singh
+                                            </strong>
+
+                                            <span>
+                                                JE
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>19</td>
+
+                                <td>15</td>
+
+                                <td>4.8h</td>
+
+                                <td>
+
+                                    <span class="performance-average">
+                                        79%
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="report-officer">
+
+                                        <div class="report-avatar">
+                                            PK
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Pankaj Kumar
+                                            </strong>
+
+                                            <span>
+                                                JE
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>17</td>
+
+                                <td>14</td>
+
+                                <td>5.2h</td>
+
+                                <td>
+
+                                    <span class="performance-average">
+                                        76%
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ESCALATION REPORT -->
+
+            <div class="report-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>Escalation Summary</h3>
+
+                        <p>Current escalation status</p>
+
+                    </div>
+
+                    <a href="escalations.html">
+                        View All
+                    </a>
+
+                </div>
+
+
+                <div class="escalation-report-list">
+
+
+                    <div class="report-stat-row">
+
+                        <span>
+                            <i class="fa-solid fa-clock"></i>
+                            Pending Review
+                        </span>
+
+                        <strong>3</strong>
+
+                    </div>
+
+
+                    <div class="report-stat-row">
+
+                        <span>
+                            <i class="fa-solid fa-user-tie"></i>
+                            SDO Level
+                        </span>
+
+                        <strong>2</strong>
+
+                    </div>
+
+
+                    <div class="report-stat-row">
+
+                        <span>
+                            <i class="fa-solid fa-building"></i>
+                            Executive Engineer Level
+                        </span>
+
+                        <strong>1</strong>
+
+                    </div>
+
+
+                    <div class="report-stat-row">
+
+                        <span>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Resolved
+                        </span>
+
+                        <strong>8</strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- FAULT REPORT -->
+
+            <div class="report-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>Fault Monitoring</h3>
+
+                        <p>Reported electrical faults</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="fault-report-list">
+
+
+                    <div class="fault-row">
+
+                        <div class="fault-icon">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+
+                        <div>
+
+                            <strong>Transformer Faults</strong>
+
+                            <span>24 reports</span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="fault-row">
+
+                        <div class="fault-icon">
+                            <i class="fa-solid fa-tower-broadcast"></i>
+                        </div>
+
+                        <div>
+
+                            <strong>Line Faults</strong>
+
+                            <span>31 reports</span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="fault-row">
+
+                        <div class="fault-icon">
+                            <i class="fa-solid fa-plug-circle-xmark"></i>
+                        </div>
+
+                        <div>
+
+                            <strong>Supply Failures</strong>
+
+                            <span>42 reports</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= EXPORT SECTION ================= -->
+
+        <div class="report-export-card">
+
+            <div>
+
+                <h3>Export Report</h3>
+
+                <p>
+                    Download the generated report for official
+                    records and further analysis.
+                </p>
+
+            </div>
+
+
+            <div class="export-buttons">
+
+                <button class="export-btn">
+
+                    <i class="fa-solid fa-file-pdf"></i>
+
+                    Export PDF
+
+                </button>
+
+
+                <button class="export-btn">
+
+                    <i class="fa-solid fa-file-excel"></i>
+
+                    Export Excel
+
+                </button>
+
+
+                <button class="export-btn">
+
+                    <i class="fa-solid fa-file-csv"></i>
+
+                    Export CSV
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="dashboard-footer">
+
+            <span>
+                © 2026 Smart Electricity Citizen Portal
+            </span>
+
+            <span>
+                Officer Task & Complaint Management System
+            </span>
+
+        </footer>
+
+
+    </main>
+    <script src="js/script.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+</html>

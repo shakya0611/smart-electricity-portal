@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>In Progress | UPPCL Junior Engineer Portal</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Existing CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in JE (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="JE"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         HEADER
+         ===================================================== -->
+
+    <header class="top-header">
+
+        <div class="header-left">
+
+            <div class="logo">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <div class="portal-title">
+                <h2>UPPCL Junior Engineer Portal</h2>
+                <p>Uttar Pradesh Power Corporation Limited</p>
+            </div>
+
+        </div>
+
+
+        <div class="header-right">
+
+            <button class="notification-btn" type="button">
+
+                <i class="fa-regular fa-bell"></i>
+
+                <span>3</span>
+
+            </button>
+
+
+            <div class="officer-profile">
+
+                <div class="profile-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div class="profile-text">
+
+                    <strong>Welcome, Junior Engineer</strong>
+
+                    <small>
+                        Junior Engineer (JE)
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         DASHBOARD CONTAINER
+         ===================================================== -->
+
+    <div class="dashboard-container">
+
+
+        <!-- =================================================
+             SIDEBAR
+             ================================================= -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-title">
+
+                <i class="fa-solid fa-gauge-high"></i>
+
+                JUNIOR ENGINEER PORTAL
+
+            </div>
+
+
+            <nav class="sidebar-menu">
+
+
+                <a href="index.html">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Dashboard
+
+                </a>
+
+
+                <a href="complaints.html">
+
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+
+                    My Complaints
+
+                    <b>32</b>
+
+                </a>
+
+
+                <a href="assigned-tasks.html">
+
+                    <i class="fa-solid fa-list-check"></i>
+
+                    Assigned Tasks
+
+                    <b>12</b>
+
+                </a>
+
+
+               
+
+                <a href="in-progress.html" class="active">
+
+                    <i class="fa-solid fa-spinner"></i>
+
+                    In Progress
+
+                    <b>18</b>
+
+                </a>
+
+
+                <a href="resolved.html">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    Resolved
+
+                    <b>78</b>
+
+                </a>
+
+
+                <a href="escalation.html">
+
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    Escalations
+
+                    <b>2</b>
+
+                </a>
+
+
+                <a href="field-update.html">
+
+                    <i class="fa-solid fa-pen-to-square"></i>
+
+                    Field Updates
+
+                </a>
+
+
+                <a href="reports.html">
+
+                    <i class="fa-solid fa-chart-column"></i>
+
+                    Reports
+
+                </a>
+
+
+                <a href="notices.html">
+
+                    <i class="fa-solid fa-bullhorn"></i>
+
+                    Notices
+
+                </a>
+
+
+                <a href="profile.html">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    Profile
+
+                </a>
+
+                 <a href="../frontend/index.html">
+                     <i class="fa-solid fa-globe"></i>
+                     <span>Citizen Portal</span>
+                 </a>
+                 <a href="logout.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </a>
+
+            </nav>
+
+
+
+            <!-- Help Desk -->
+
+            <div class="help-desk">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <div>
+
+                    <strong>Help Desk</strong>
+
+                    <p>1912</p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Logout -->
+
+            <a href="../frontend/index.html" class="logout">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Logout
+
+            </a>
+
+        </aside>
+
+
+
+        <!-- =================================================
+             MAIN CONTENT
+             ================================================= -->
+
+        <main class="main-content">
+
+
+            <!-- PAGE HEADER -->
+
+            <div class="dashboard-header">
+
+                <div>
+
+                    <h1>In Progress</h1>
+
+                    <p>
+                        Complaints and field tasks currently being handled
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 SUMMARY CARDS
+                 ================================================= -->
+
+            <div class="stats-grid">
+
+
+                <!-- Total In Progress -->
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <p>Total In Progress</p>
+
+                        <h2>18</h2>
+
+                        <span class="stat-description">
+                            Active complaints
+                        </span>
+
+                    </div>
+
+                    <div class="stat-icon blue">
+
+                        <i class="fa-solid fa-spinner"></i>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- High Priority -->
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <p>High Priority</p>
+
+                        <h2>5</h2>
+
+                        <span class="stat-description">
+                            Require quick action
+                        </span>
+
+                    </div>
+
+                    <div class="stat-icon red">
+
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Today's Tasks -->
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <p>Today's Tasks</p>
+
+                        <h2>7</h2>
+
+                        <span class="stat-description">
+                            Tasks scheduled today
+                        </span>
+
+                    </div>
+
+                    <div class="stat-icon orange">
+
+                        <i class="fa-solid fa-calendar-day"></i>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Near Completion -->
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <p>Near Completion</p>
+
+                        <h2>6</h2>
+
+                        <span class="stat-description">
+                            Above 75% progress
+                        </span>
+
+                    </div>
+
+                    <div class="stat-icon green">
+
+                        <i class="fa-solid fa-chart-line"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 FILTER
+                 ================================================= -->
+
+            <div class="content-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>Filter Active Complaints</h2>
+
+                        <p>
+                            Search complaints currently under progress
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-filter"></i>
+
+                </div>
+
+
+                <form id="progressFilterForm" class="task-form">
+
+
+                    <div class="form-row">
+
+
+                        <div class="form-group">
+
+                            <label for="category">
+
+                                Complaint Category
+
+                            </label>
+
+                            <select id="category">
+
+                                <option value="all">
+                                    All Categories
+                                </option>
+
+                                <option value="outage">
+                                    Power Outage
+                                </option>
+
+                                <option value="transformer">
+                                    Transformer Fault
+                                </option>
+
+                                <option value="pole">
+                                    Damaged Pole
+                                </option>
+
+                                <option value="cable">
+                                    Cable Fault
+                                </option>
+
+                                <option value="voltage">
+                                    Voltage Problem
+                                </option>
+
+                                <option value="meter">
+                                    Meter Problem
+                                </option>
+
+                                <option value="other">
+                                    Other
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+
+                        <div class="form-group">
+
+                            <label for="priority">
+
+                                Priority
+
+                            </label>
+
+                            <select id="priority">
+
+                                <option value="all">
+                                    All Priorities
+                                </option>
+
+                                <option value="critical">
+                                    Critical
+                                </option>
+
+                                <option value="high">
+                                    High
+                                </option>
+
+                                <option value="medium">
+                                    Medium
+                                </option>
+
+                                <option value="low">
+                                    Low
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="form-row">
+
+
+                        <div class="form-group">
+
+                            <label for="startDate">
+
+                                From Date
+
+                            </label>
+
+                            <input
+                                type="date"
+                                id="startDate">
+
+                        </div>
+
+
+
+                        <div class="form-group">
+
+                            <label for="endDate">
+
+                                To Date
+
+                            </label>
+
+                            <input
+                                type="date"
+                                id="endDate">
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="form-actions">
+
+                        <button
+                            type="reset"
+                            class="cancel-btn">
+
+                            <i class="fa-solid fa-rotate-left"></i>
+
+                            Reset
+
+                        </button>
+
+
+                        <button
+                            type="submit"
+                            class="assign-btn">
+
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                            Search
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ACTIVE COMPLAINTS TABLE
+                 ================================================= -->
+
+            <div class="content-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>Active Complaints</h2>
+
+                        <p>
+                            Complaints currently being investigated or repaired
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-spinner"></i>
+
+                </div>
+
+
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Complaint ID</th>
+
+                                <th>Consumer</th>
+
+                                <th>Complaint Type</th>
+
+                                <th>Location</th>
+
+                                <th>Priority</th>
+
+                                <th>Assigned Date</th>
+
+                                <th>Progress</th>
+
+                                <th>Status</th>
+
+                                <th>Action</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+
+                            <!-- Complaint 1 -->
+
+                            <tr>
+
+                                <td>
+                                    CMP-1021
+                                </td>
+
+                                <td>
+                                    Ramesh Kumar
+                                </td>
+
+                                <td>
+                                    Transformer Fault
+                                </td>
+
+                                <td>
+                                    Aligarh
+                                </td>
+
+                                <td>
+
+                                    <span class="status urgent">
+                                        High
+                                    </span>
+
+                                </td>
+
+                                <td>
+                                    04 Sep 2026
+                                </td>
+
+                                <td>
+                                    80%
+                                </td>
+
+                                <td>
+
+                                    <span class="status progress">
+                                        In Progress
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <button
+                                        type="button"
+                                        class="action-btn"
+                                        onclick="viewComplaint('CMP-1021')">
+
+                                        View
+
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <!-- Complaint 2 -->
+
+                            <tr>
+
+                                <td>
+                                    CMP-1022
+                                </td>
+
+                                <td>
+                                    Priya Sharma
+                                </td>
+
+                                <td>
+                                    Power Outage
+                                </td>
+
+                                <td>
+                                    Quarsi
+                                </td>
+
+                                <td>
+
+                                    <span class="status pending">
+                                        Medium
+                                    </span>
+
+                                </td>
+
+                                <td>
+                                    05 Sep 2026
+                                </td>
+
+                                <td>
+                                    60%
+                                </td>
+
+                                <td>
+
+                                    <span class="status progress">
+                                        In Progress
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <button
+                                        type="button"
+                                        class="action-btn"
+                                        onclick="viewComplaint('CMP-1022')">
+
+                                        View
+
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <!-- Complaint 3 -->
+
+                            <tr>
+
+                                <td>
+                                    CMP-1023
+                                </td>
+
+                                <td>
+                                    Amit Singh
+                                </td>
+
+                                <td>
+                                    Damaged Pole
+                                </td>
+
+                                <td>
+                                    Sasni Gate
+                                </td>
+
+                                <td>
+
+                                    <span class="status urgent">
+                                        High
+                                    </span>
+
+                                </td>
+
+                                <td>
+                                    05 Sep 2026
+                                </td>
+
+                                <td>
+                                    45%
+                                </td>
+
+                                <td>
+
+                                    <span class="status progress">
+                                        Field Work
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <button
+                                        type="button"
+                                        class="action-btn"
+                                        onclick="viewComplaint('CMP-1023')">
+
+                                        View
+
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <!-- Complaint 4 -->
+
+                            <tr>
+
+                                <td>
+                                    CMP-1024
+                                </td>
+
+                                <td>
+                                    Sunita Devi
+                                </td>
+
+                                <td>
+                                    Cable Fault
+                                </td>
+
+                                <td>
+                                    Ramghat Road
+                                </td>
+
+                                <td>
+
+                                    <span class="status pending">
+                                        Medium
+                                    </span>
+
+                                </td>
+
+                                <td>
+                                    05 Sep 2026
+                                </td>
+
+                                <td>
+                                    70%
+                                </td>
+
+                                <td>
+
+                                    <span class="status progress">
+                                        Repair Work
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <button
+                                        type="button"
+                                        class="action-btn"
+                                        onclick="viewComplaint('CMP-1024')">
+
+                                        View
+
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <!-- Complaint 5 -->
+
+                            <tr>
+
+                                <td>
+                                    CMP-1025
+                                </td>
+
+                                <td>
+                                    Mohan Lal
+                                </td>
+
+                                <td>
+                                    Voltage Problem
+                                </td>
+
+                                <td>
+                                    Delhi Gate
+                                </td>
+
+                                <td>
+
+                                    <span class="status normal">
+                                        Low
+                                    </span>
+
+                                </td>
+
+                                <td>
+                                    06 Sep 2026
+                                </td>
+
+                                <td>
+                                    90%
+                                </td>
+
+                                <td>
+
+                                    <span class="status progress">
+                                        Verification
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <button
+                                        type="button"
+                                        class="action-btn"
+                                        onclick="viewComplaint('CMP-1025')">
+
+                                        View
+
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 WORKFLOW
+                 ================================================= -->
+
+            <div class="content-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>Complaint Progress Workflow</h2>
+
+                        <p>
+                            Standard process for resolving an active complaint
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-diagram-project"></i>
+
+                </div>
+
+
+
+                <div class="assignment-info">
+
+
+                    <div class="assignment-step">
+
+                        <div class="workflow-icon">
+
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                        </div>
+
+                        <strong>
+                            Investigation
+                        </strong>
+
+                        <span>
+                            Inspect the complaint and identify the fault
+                        </span>
+
+                    </div>
+
+
+
+                    <div class="assignment-step">
+
+                        <div class="workflow-icon">
+
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                        </div>
+
+                        <strong>
+                            Repair Work
+                        </strong>
+
+                        <span>
+                            Perform the required electrical repair
+                        </span>
+
+                    </div>
+
+
+
+                    <div class="assignment-step">
+
+                        <div class="workflow-icon">
+
+                            <i class="fa-solid fa-camera"></i>
+
+                        </div>
+
+                        <strong>
+                            Submit Proof
+                        </strong>
+
+                        <span>
+                            Upload field photos and required evidence
+                        </span>
+
+                    </div>
+
+
+
+                    <div class="assignment-step">
+
+                        <div class="workflow-icon">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                        </div>
+
+                        <strong>
+                            Resolve
+                        </strong>
+
+                        <span>
+                            Verify the work and close the complaint
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 FOOTER
+                 ================================================= -->
+
+            <footer class="dashboard-footer">
+
+                <span>
+                    © 2026 Electricity Complaint & Task Management System
+                </span>
+
+                <span>
+                    Junior Engineer Portal | Help Desk: 1912
+                </span>
+
+            </footer>
+
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+         ===================================================== -->
+
+    <script src="js/script.js"></script>
+
+
+    <script>
+
+        /* =========================================
+           FILTER FORM
+           ========================================= */
+
+        const progressFilterForm =
+            document.getElementById("progressFilterForm");
+
+
+        progressFilterForm.addEventListener(
+            "submit",
+            function (event) {
+
+                event.preventDefault();
+
+                alert(
+                    "Active complaint search completed."
+                );
+
+            }
+        );
+
+
+
+        /* =========================================
+           VIEW COMPLAINT
+           ========================================= */
+
+        function viewComplaint(complaintId) {
+
+            alert(
+                "Opening complaint: " + complaintId
+            );
+
+        }
+
+    </script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+
+</html>

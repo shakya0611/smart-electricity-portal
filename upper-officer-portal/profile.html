@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sub Divisional Officer Profile | UPPCL Sub Divisional Officer Portal</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in SDO (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="SDO"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="top-header">
+
+    <div class="header-left">
+
+        <div class="header-logo">
+            <i class="fa-solid fa-bolt"></i>
+        </div>
+
+        <div>
+            <h1>UPPCL Sub Divisional Officer Portal</h1>
+            <p>Electricity Complaint & Task Management System</p>
+        </div>
+
+    </div>
+
+
+    <div class="header-right">
+
+        <div class="notification">
+            <i class="fa-regular fa-bell"></i>
+            <span>4</span>
+        </div>
+
+        <div class="officer-profile">
+
+            <div class="profile-avatar">
+                <i class="fa-solid fa-user-tie"></i>
+            </div>
+
+            <div>
+                <strong>Welcome, Sub Divisional Officer</strong>
+                <small>Sub-Divisional Officer (SDO)</small>
+            </div>
+
+            <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar">
+
+    <div class="sidebar-title">
+        <i class="fa-solid fa-gauge-high"></i>
+        SUB DIVISIONAL OFFICER PORTAL
+    </div>
+
+
+    <nav>
+
+        <a href="index.html">
+            <i class="fa-solid fa-chart-line"></i>
+            <span>Dashboard</span>
+        </a>
+
+        <a href="complaints.html">
+            <i class="fa-solid fa-file-circle-exclamation"></i>
+            <span>Complaints</span>
+            <b class="menu-badge">32</b>
+        </a>
+
+        <a href="tasks.html">
+            <i class="fa-solid fa-list-check"></i>
+            <span>Task Monitoring</span>
+            <b class="menu-badge">18</b>
+        </a>
+
+        <a href="assign-task.html">
+            <i class="fa-solid fa-user-plus"></i>
+            <span>Assign Task</span>
+        </a>
+
+        <a href="officers.html">
+            <i class="fa-solid fa-users"></i>
+            <span>Officers / JE</span>
+        </a>
+
+        <a href="escalations.html">
+            <i class="fa-solid fa-arrow-up-right-dots"></i>
+            <span>Escalations</span>
+            <b class="menu-badge warning">6</b>
+        </a>
+
+        <a href="reports.html">
+            <i class="fa-solid fa-chart-column"></i>
+            <span>Reports</span>
+        </a>
+
+        <a href="notices.html">
+            <i class="fa-solid fa-bullhorn"></i>
+            <span>Notices</span>
+        </a>
+
+        <a href="profile.html">
+    <i class="fa-solid fa-user-tie"></i>
+    <span>Profile</span>
+</a>
+
+        <a href="../frontend/index.html">
+            <i class="fa-solid fa-house"></i>
+            <span>Citizen Portal</span>
+        </a>
+
+    </nav>
+
+
+    <div class="sidebar-bottom">
+
+        <div class="help-box">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <div>
+                <strong>Help Desk</strong>
+                <span>1912</span>
+            </div>
+
+        </div>
+
+        <a href="../frontend/login.html?logout=1" class="logout">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Logout
+        </a>
+
+    </div>
+
+</aside>
+
+
+<!-- ================= MAIN CONTENT ================= -->
+
+<main class="main-content">
+
+    <div class="page-heading">
+
+        <div>
+            <h2>Sub Divisional Officer Profile</h2>
+            <p>View and manage your officer account information</p>
+        </div>
+
+        <div class="dashboard-date">
+            <i class="fa-regular fa-calendar"></i>
+            05 September 2026
+        </div>
+
+    </div>
+
+
+    <!-- ================= PROFILE HEADER ================= -->
+
+    <section class="profile-header-card">
+
+        <div class="large-profile-avatar">
+            <i class="fa-solid fa-user-tie"></i>
+        </div>
+
+        <div class="profile-header-info">
+
+            <h2>Amit Kumar</h2>
+
+            <p>
+                <i class="fa-solid fa-id-badge"></i>
+                Employee ID: SDO-ALIG-0042
+            </p>
+
+            <p>
+                <i class="fa-solid fa-user-shield"></i>
+                Sub-Divisional Officer (SDO)
+            </p>
+
+            <span class="profile-active-status">
+                <i class="fa-solid fa-circle"></i>
+                Active Account
+            </span>
+
+        </div>
+
+        <div class="profile-header-action">
+
+            <button class="edit-profile-btn">
+                <i class="fa-solid fa-pen"></i>
+                Edit Profile
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PROFILE INFORMATION ================= -->
+
+    <section class="profile-grid">
+
+        <!-- Personal Information -->
+
+        <div class="profile-card">
+
+            <div class="profile-card-header">
+
+                <div>
+                    <h3>Personal Information</h3>
+                    <p>Basic officer details</p>
+                </div>
+
+                <i class="fa-solid fa-user"></i>
+
+            </div>
+
+
+            <div class="profile-details">
+
+                <div class="profile-detail-item">
+                    <span>Full Name</span>
+                    <strong>Amit Kumar</strong>
+                </div>
+
+                <div class="profile-detail-item">
+                    <span>Employee ID</span>
+                    <strong>SDO-ALIG-0042</strong>
+                </div>
+
+                <div class="profile-detail-item">
+                    <span>Designation</span>
+                    <strong>Sub-Divisional Officer</strong>
+                </div>
+
+                <div class="profile-detail-item">
+                    <span>Role</span>
+                    <strong>SDO</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Contact Information -->
+
+        <div class="profile-card">
+
+            <div class="profile-card-header">
+
+                <div>
+                    <h3>Contact Information</h3>
+                    <p>Official communication details</p>
+                </div>
+
+                <i class="fa-solid fa-address-book"></i>
+
+            </div>
+
+
+            <div class="profile-details">
+
+                <div class="profile-detail-item">
+                    <span>Official Email</span>
+                    <strong>amit.kumar@electricity.gov.in</strong>
+                </div>
+
+                <div class="profile-detail-item">
+                    <span>Mobile Number</span>
+                    <strong>+91 98XXXXXX42</strong>
+                </div>
+
+                <div class="profile-detail-item">
+                    <span>Office Phone</span>
+                    <strong>0571-XXXXXXX</strong>
+                </div>
+
+                <div class="profile-detail-item">
+                    <span>Emergency Helpline</span>
+                    <strong>1912</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= OFFICE JURISDICTION ================= -->
+
+    <section class="profile-card jurisdiction-card">
+
+        <div class="profile-card-header">
+
+            <div>
+                <h3>Office & Jurisdiction</h3>
+                <p>Administrative area assigned to this officer</p>
+            </div>
+
+            <i class="fa-solid fa-building"></i>
+
+        </div>
+
+
+        <div class="jurisdiction-grid">
+
+            <div class="jurisdiction-item">
+
+                <div class="jurisdiction-icon">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                </div>
+
+                <div>
+                    <span>District</span>
+                    <strong>Aligarh</strong>
+                </div>
+
+            </div>
+
+
+            <div class="jurisdiction-item">
+
+                <div class="jurisdiction-icon">
+                    <i class="fa-solid fa-sitemap"></i>
+                </div>
+
+                <div>
+                    <span>Division</span>
+                    <strong>Aligarh City Division</strong>
+                </div>
+
+            </div>
+
+
+            <div class="jurisdiction-item">
+
+                <div class="jurisdiction-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <div>
+                    <span>Subdivision</span>
+                    <strong>Ramghat Road Subdivision</strong>
+                </div>
+
+            </div>
+
+
+            <div class="jurisdiction-item">
+
+                <div class="jurisdiction-icon">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+
+                <div>
+                    <span>Supervised JEs</span>
+                    <strong>8 Junior Engineers</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= RESPONSIBILITIES ================= -->
+
+    <section class="profile-card">
+
+        <div class="profile-card-header">
+
+            <div>
+                <h3>Officer Responsibilities</h3>
+                <p>Permissions and responsibilities associated with the SDO role</p>
+            </div>
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+        </div>
+
+
+        <div class="responsibility-list">
+
+            <div class="responsibility-item">
+                <i class="fa-solid fa-check"></i>
+                <span>Monitor complaints under assigned subdivision</span>
+            </div>
+
+            <div class="responsibility-item">
+                <i class="fa-solid fa-check"></i>
+                <span>Assign and reassign tasks to Junior Engineers</span>
+            </div>
+
+            <div class="responsibility-item">
+                <i class="fa-solid fa-check"></i>
+                <span>Monitor field repair progress</span>
+            </div>
+
+            <div class="responsibility-item">
+                <i class="fa-solid fa-check"></i>
+                <span>Verify field updates and uploaded proof</span>
+            </div>
+
+            <div class="responsibility-item">
+                <i class="fa-solid fa-check"></i>
+                <span>Review escalated complaints</span>
+            </div>
+
+            <div class="responsibility-item">
+                <i class="fa-solid fa-check"></i>
+                <span>Generate subdivision performance reports</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SECURITY ================= -->
+
+    <section class="profile-card security-card">
+
+        <div class="profile-card-header">
+
+            <div>
+                <h3>Account & Security</h3>
+                <p>Manage your officer account security</p>
+            </div>
+
+            <i class="fa-solid fa-lock"></i>
+
+        </div>
+
+
+        <div class="security-grid">
+
+            <div class="security-item">
+
+                <div class="security-icon">
+                    <i class="fa-solid fa-key"></i>
+                </div>
+
+                <div>
+                    <strong>Password</strong>
+                    <span>Last changed 30 days ago</span>
+                </div>
+
+                <button class="security-btn">
+                    Change Password
+                </button>
+
+            </div>
+
+
+            <div class="security-item">
+
+                <div class="security-icon">
+                    <i class="fa-solid fa-shield-check"></i>
+                </div>
+
+                <div>
+                    <strong>Two-Factor Authentication</strong>
+                    <span>Additional account security</span>
+                </div>
+
+                <span class="security-enabled">
+                    Enabled
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="dashboard-footer">
+
+        <span>
+            © 2026 Electricity Complaint & Task Management System
+        </span>
+
+        <span>
+            Sub Divisional Officer Portal | Help Desk: 1912
+        </span>
+
+    </footer>
+
+</main>
+<script src="js/script.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+</html>

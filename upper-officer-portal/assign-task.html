@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assign Task | UPPCL Sub Divisional Officer Portal</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in SDO (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="SDO"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="top-header">
+
+    <div class="header-left">
+
+        <div class="logo-box">
+            <i class="fa-solid fa-bolt"></i>
+        </div>
+
+        <div>
+            <h1>UPPCL Sub Divisional Officer Portal</h1>
+            <p>Smart Electricity Complaint Management System</p>
+        </div>
+
+    </div>
+
+
+    <div class="header-right">
+
+        <div class="notification">
+            <i class="fa-regular fa-bell"></i>
+            <span>5</span>
+        </div>
+
+        <div class="officer-profile">
+
+            <div class="profile-icon">
+                <i class="fa-solid fa-user-tie"></i>
+            </div>
+
+            <div>
+                <strong>Welcome, Sub Divisional Officer</strong>
+                <small>Sub-Divisional Officer (SDO)</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar">
+
+    <div class="sidebar-title">
+        <i class="fa-solid fa-gauge-high"></i>
+        SUB DIVISIONAL OFFICER PORTAL
+    </div>
+
+
+    <nav>
+
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            <span>Dashboard</span>
+        </a>
+
+
+        <a href="complaints.html">
+            <i class="fa-solid fa-file-circle-exclamation"></i>
+            <span>Complaints</span>
+            <span class="menu-badge">32</span>
+        </a>
+
+
+        <a href="tasks.html">
+            <i class="fa-solid fa-list-check"></i>
+            <span>Task Monitoring</span>
+            <span class="menu-badge">18</span>
+        </a>
+
+
+        <a href="assign-task.html" class="active">
+            <i class="fa-solid fa-user-plus"></i>
+            <span>Assign Task</span>
+        </a>
+
+
+        <a href="officers.html">
+            <i class="fa-solid fa-users"></i>
+            <span>Officers / JE</span>
+        </a>
+
+
+        <a href="escalations.html">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <span>Escalations</span>
+            <span class="menu-badge danger">4</span>
+        </a>
+
+
+        <a href="reports.html">
+            <i class="fa-solid fa-chart-column"></i>
+            <span>Reports</span>
+        </a>
+
+
+        <a href="notices.html">
+            <i class="fa-solid fa-bullhorn"></i>
+            <span>Notices</span>
+        </a>
+
+        <a href="profile.html">
+    <i class="fa-solid fa-user-tie"></i>
+    <span>Profile</span>
+</a>
+
+
+        <div class="sidebar-divider"></div>
+
+
+        <a href="../frontend/index.html">
+            <i class="fa-solid fa-globe"></i>
+            <span>Citizen Portal</span>
+        </a>
+
+    </nav>
+
+
+    <div class="help-box">
+
+        <i class="fa-solid fa-headset"></i>
+
+        <div>
+            <strong>Help Desk</strong>
+            <span>1912</span>
+        </div>
+
+    </div>
+
+
+    <a href="../frontend/login.html?logout=1" class="logout">
+
+        <i class="fa-solid fa-right-from-bracket"></i>
+
+        Logout
+
+    </a>
+
+</aside>
+
+
+<!-- ================= MAIN CONTENT ================= -->
+
+<main class="main-content">
+
+    <!-- PAGE HEADING -->
+
+    <div class="page-heading">
+
+        <div>
+
+            <div class="breadcrumb">
+
+                <a href="tasks.html">Task Monitoring</a>
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+                <span>Assign Task</span>
+
+            </div>
+
+            <h2>Assign Task</h2>
+
+            <p>
+                Assign or reassign electricity complaints to a Junior Engineer
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= ASSIGNMENT FORM ================= -->
+
+    <section class="content-card assign-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>
+                    <i class="fa-solid fa-user-plus"></i>
+                    Task Assignment
+                </h3>
+
+                <p>
+                    Select a complaint and assign it to the responsible JE
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <form class="assign-form">
+
+
+            <!-- Complaint -->
+
+            <div class="form-section">
+
+                <div class="form-section-title">
+
+                    <span class="step-number">1</span>
+
+                    <div>
+                        <strong>Select Complaint</strong>
+                        <small>Choose the complaint that needs field action</small>
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Complaint <span>*</span>
+                    </label>
+
+                    <select>
+
+                        <option value="">
+                            Select complaint
+                        </option>
+
+                        <option>
+                            UPPCL26090001 - Transformer Fault - Ramghat Road
+                        </option>
+
+                        <option>
+                            UPPCL26090002 - Damaged Pole - Sasni Gate
+                        </option>
+
+                        <option>
+                            UPPCL26090003 - Power Outage - Quarsi
+                        </option>
+
+                        <option>
+                            UPPCL26090004 - Line Fault - Marris Road
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- JE -->
+
+            <div class="form-section">
+
+                <div class="form-section-title">
+
+                    <span class="step-number">2</span>
+
+                    <div>
+                        <strong>Assign Junior Engineer</strong>
+                        <small>Select the JE responsible for this area</small>
+                    </div>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label>
+                            Assigned JE <span>*</span>
+                        </label>
+
+                        <select>
+
+                            <option value="">
+                                Select Junior Engineer
+                            </option>
+
+                            <option>
+                                Rajesh Kumar - JE
+                            </option>
+
+                            <option>
+                                Amit Sharma - JE
+                            </option>
+
+                            <option>
+                                Mohit Singh - JE
+                            </option>
+
+                            <option>
+                                Pankaj Kumar - JE
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Priority <span>*</span>
+                        </label>
+
+                        <select>
+
+                            <option>High</option>
+                            <option selected>Medium</option>
+                            <option>Low</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Deadline -->
+
+            <div class="form-section">
+
+                <div class="form-section-title">
+
+                    <span class="step-number">3</span>
+
+                    <div>
+                        <strong>Set Deadline</strong>
+                        <small>Define the expected completion date</small>
+                    </div>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label>
+                            Completion Date <span>*</span>
+                        </label>
+
+                        <input type="date">
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Completion Time
+                        </label>
+
+                        <input type="time">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Instructions -->
+
+            <div class="form-section">
+
+                <div class="form-section-title">
+
+                    <span class="step-number">4</span>
+
+                    <div>
+                        <strong>Field Instructions</strong>
+                        <small>Provide instructions for the assigned JE</small>
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Instructions
+                    </label>
+
+                    <textarea
+                        rows="5"
+                        placeholder="Enter instructions for the Junior Engineer..."></textarea>
+
+                </div>
+
+            </div>
+
+
+            <!-- Assignment Note -->
+
+            <div class="assignment-note">
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                <div>
+
+                    <strong>Assignment Information</strong>
+
+                    <p>
+                        The selected JE will receive this task in the
+                        Assigned Tasks section of the JE Portal. The task
+                        will also appear in the officer's Task Monitoring
+                        dashboard.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Buttons -->
+
+            <div class="form-actions">
+
+                <a href="tasks.html" class="secondary-btn">
+                    <i class="fa-solid fa-xmark"></i>
+                    Cancel
+                </a>
+
+
+                <button type="submit" class="primary-btn">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    Assign Task
+
+                </button>
+
+            </div>
+
+
+        </form>
+
+    </section>
+
+
+    <!-- ================= RECENT ASSIGNMENTS ================= -->
+
+    <section class="content-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>Recent Manual Assignments</h3>
+
+                <p>
+                    Recently assigned tasks by officers
+                </p>
+
+            </div>
+
+            <a href="tasks.html">
+                View All Tasks
+            </a>
+
+        </div>
+
+
+        <div class="table-wrapper">
+
+            <table class="assignment-table">
+
+                <thead>
+
+                    <tr>
+                        <th>Task ID</th>
+                        <th>Complaint</th>
+                        <th>Assigned JE</th>
+                        <th>Assigned By</th>
+                        <th>Priority</th>
+                        <th>Deadline</th>
+                        <th>Status</th>
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    <tr>
+
+                        <td>
+                            <strong>TASK-002</strong>
+                        </td>
+
+                        <td>
+                            UPPCL26090002
+                            <small>Damaged Pole</small>
+                        </td>
+
+                        <td>
+                            Amit Sharma
+                            <small>JE</small>
+                        </td>
+
+                        <td>
+                            SDO
+                        </td>
+
+                        <td>
+                            <span class="priority high">
+                                High
+                            </span>
+                        </td>
+
+                        <td>
+                            05 Sep 2026
+                        </td>
+
+                        <td>
+                            <span class="status progress">
+                                In Progress
+                            </span>
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            <strong>TASK-004</strong>
+                        </td>
+
+                        <td>
+                            UPPCL26090004
+                            <small>Line Fault</small>
+                        </td>
+
+                        <td>
+                            Pankaj Kumar
+                            <small>JE</small>
+                        </td>
+
+                        <td>
+                            Executive Engineer
+                        </td>
+
+                        <td>
+                            <span class="priority high">
+                                High
+                            </span>
+                        </td>
+
+                        <td>
+                            04 Sep 2026
+                        </td>
+
+                        <td>
+                            <span class="status overdue">
+                                Overdue
+                            </span>
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            <strong>TASK-007</strong>
+                        </td>
+
+                        <td>
+                            UPPCL26090007
+                            <small>Transformer Fault</small>
+                        </td>
+
+                        <td>
+                            Rajesh Kumar
+                            <small>JE</small>
+                        </td>
+
+                        <td>
+                            SDO
+                        </td>
+
+                        <td>
+                            <span class="priority medium">
+                                Medium
+                            </span>
+                        </td>
+
+                        <td>
+                            06 Sep 2026
+                        </td>
+
+                        <td>
+                            <span class="status pending">
+                                Pending
+                            </span>
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= WORKFLOW ================= -->
+
+    <section class="content-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>Manual Assignment Workflow</h3>
+
+                <p>
+                    How an officer assigns a task to a JE
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="assignment-workflow">
+
+            <div class="assignment-step">
+
+                <div class="assignment-step-icon">
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+                </div>
+
+                <strong>Select Complaint</strong>
+
+                <span>
+                    Choose a pending complaint
+                </span>
+
+            </div>
+
+
+            <div class="assignment-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+
+
+            <div class="assignment-step">
+
+                <div class="assignment-step-icon">
+                    <i class="fa-solid fa-user-check"></i>
+                </div>
+
+                <strong>Select JE</strong>
+
+                <span>
+                    Choose responsible officer
+                </span>
+
+            </div>
+
+
+            <div class="assignment-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+
+
+            <div class="assignment-step">
+
+                <div class="assignment-step-icon">
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+
+                <strong>Set Deadline</strong>
+
+                <span>
+                    Define completion time
+                </span>
+
+            </div>
+
+
+            <div class="assignment-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+
+
+            <div class="assignment-step">
+
+                <div class="assignment-step-icon">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </div>
+
+                <strong>Assign Task</strong>
+
+                <span>
+                    JE receives the task
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="dashboard-footer">
+
+        © 2026 Smart Electricity Citizen Portal |
+        Officer Task Management System
+
+    </footer>
+
+</main>
+<script src="js/script.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+</html>

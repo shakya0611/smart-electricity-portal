@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Escalations | Sub Divisional Officer Portal</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in SDO (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="SDO"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="top-header">
+
+        <div class="header-left">
+            <div class="logo-box">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <div>
+                <h1>UPPCL Sub Divisional Officer Portal</h1>
+                <p>Electricity Complaint & Task Management System</p>
+            </div>
+        </div>
+
+        <div class="header-right">
+
+            <div class="notification">
+                <i class="fa-regular fa-bell"></i>
+                <span>4</span>
+            </div>
+
+            <div class="officer-profile">
+                <div class="profile-icon">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+
+                <div>
+                    <strong>Welcome, Sub Divisional Officer</strong>
+                    <small>Sub Divisional Officer (SDO)</small>
+                </div>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+
+        <div class="sidebar-title">
+            <i class="fa-solid fa-gauge-high"></i>
+            SUB DIVISIONAL OFFICER PORTAL
+        </div>
+
+        <nav>
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="complaints.html">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                <span>Complaints</span>
+                <b class="menu-badge">32</b>
+            </a>
+
+            <a href="tasks.html">
+                <i class="fa-solid fa-list-check"></i>
+                <span>Task Monitoring</span>
+                <b class="menu-badge">18</b>
+            </a>
+
+            <a href="assign-task.html">
+                <i class="fa-solid fa-user-plus"></i>
+                <span>Assign Task</span>
+            </a>
+
+            <a href="officers.html">
+                <i class="fa-solid fa-users"></i>
+                <span>Officers / JE</span>
+            </a>
+
+            <a href="escalations.html" class="active">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <span>Escalations</span>
+                <b class="menu-badge">6</b>
+            </a>
+
+            <a href="reports.html">
+                <i class="fa-solid fa-chart-column"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="notices.html">
+                <i class="fa-solid fa-bullhorn"></i>
+                <span>Notices</span>
+            </a>
+              
+            <a href="profile.html">
+    <i class="fa-solid fa-user-tie"></i>
+    <span>Profile</span>
+</a>
+
+            <a href="../frontend/index.html">
+                <i class="fa-solid fa-globe"></i>
+                <span>Citizen Portal</span>
+            </a>
+
+        </nav>
+
+
+        <!-- Help Box -->
+        <div class="help-box">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <div>
+                <strong>OFFICER HELP DESK</strong>
+                <span>1912</span>
+            </div>
+
+        </div>
+
+
+        <!-- Logout -->
+        <a href="../frontend/login.html?logout=1" class="logout">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Logout
+        </a>
+
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="main-content">
+
+        <!-- Page Heading -->
+        <div class="page-heading">
+
+            <div>
+                <h2>Escalations</h2>
+                <p>
+                    Monitor complaints and tasks requiring higher-level attention
+                    and intervention.
+                </p>
+            </div>
+
+            <div class="dashboard-date">
+                <i class="fa-regular fa-calendar"></i>
+                05 September 2026
+            </div>
+
+        </div>
+
+
+        <!-- ================= SUMMARY ================= -->
+        <div class="escalation-summary">
+
+            <div class="escalation-summary-card">
+
+                <div class="escalation-summary-icon">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                </div>
+
+                <div>
+                    <strong>6</strong>
+                    <span>Total Escalations</span>
+                </div>
+
+            </div>
+
+
+            <div class="escalation-summary-card">
+
+                <div class="escalation-summary-icon">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+
+                <div>
+                    <strong>3</strong>
+                    <span>Pending Review</span>
+                </div>
+
+            </div>
+
+
+            <div class="escalation-summary-card">
+
+                <div class="escalation-summary-icon">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+
+                <div>
+                    <strong>2</strong>
+                    <span>SDO Escalations</span>
+                </div>
+
+            </div>
+
+
+            <div class="escalation-summary-card">
+
+                <div class="escalation-summary-icon">
+                    <i class="fa-solid fa-building"></i>
+                </div>
+
+                <div>
+                    <strong>1</strong>
+                    <span>Executive Engineer Escalation</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= FILTERS ================= -->
+        <div class="escalation-filters">
+
+            <div class="card-header">
+
+                <div>
+                    <h3>Search & Filter Escalations</h3>
+                    <p>Find escalated complaints and tasks quickly.</p>
+                </div>
+
+            </div>
+
+
+            <div class="escalation-filter-grid">
+
+                <div class="escalation-filter-group">
+                    <label>Search</label>
+
+                    <input
+                        type="text"
+                        placeholder="Search complaint ID, task ID or issue">
+                </div>
+
+
+                <div class="escalation-filter-group">
+                    <label>Escalation Level</label>
+
+                    <select>
+                        <option>All Levels</option>
+                        <option>SDO</option>
+                        <option>Executive Engineer</option>
+                    </select>
+                </div>
+
+
+                <div class="escalation-filter-group">
+                    <label>Reason</label>
+
+                    <select>
+                        <option>All Reasons</option>
+                        <option>Overdue Task</option>
+                        <option>High Priority</option>
+                        <option>JE Unable to Resolve</option>
+                        <option>Citizen Escalation</option>
+                    </select>
+                </div>
+
+
+                <div class="escalation-filter-group">
+                    <label>Status</label>
+
+                    <select>
+                        <option>All Status</option>
+                        <option>Pending Review</option>
+                        <option>Under Review</option>
+                        <option>Resolved</option>
+                    </select>
+                </div>
+
+
+                <button class="filter-btn">
+                    <i class="fa-solid fa-filter"></i>
+                    Apply
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= ESCALATION TABLE ================= -->
+        <div class="escalation-table-card">
+
+            <div class="card-header">
+
+                <div>
+                    <h3>Escalated Complaints & Tasks</h3>
+                    <p>
+                        Complaints requiring intervention from SDO or XEN.
+                    </p>
+                </div>
+
+                <a href="escalations.html">
+                    <i class="fa-solid fa-rotate"></i>
+                    Refresh
+                </a>
+
+            </div>
+
+
+            <div class="escalation-table-wrapper">
+
+                <table class="escalation-table">
+
+                    <thead>
+
+                        <tr>
+                            <th>ESCALATION ID</th>
+                            <th>COMPLAINT / TASK</th>
+                            <th>LEVEL</th>
+                            <th>REASON</th>
+                            <th>RESPONSIBLE OFFICER</th>
+                            <th>ESCALATED ON</th>
+                            <th>STATUS</th>
+                            <th>ACTION</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <!-- Row 1 -->
+                        <tr>
+
+                            <td>
+                                <span class="escalation-id">
+                                    ESC-001
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="escalation-complaint">
+                                    <strong>Transformer Failure</strong>
+                                    <span>UPPCL26090015</span>
+                                </div>
+                            </td>
+
+                            <td>
+                                <span class="escalation-level xen">
+                                    <i class="fa-solid fa-building"></i>
+                                    Executive Engineer
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="escalation-reason">
+                                    <strong>JE Unable to Resolve</strong>
+                                    <span>
+                                        Transformer requires major repair.
+                                    </span>
+                                </div>
+                            </td>
+
+                            <td>
+                                <div class="responsible-officer">
+
+                                    <div class="responsible-avatar">
+                                        AS
+                                    </div>
+
+                                    <div>
+                                        <strong>Amit Sharma</strong>
+                                        <span>Junior Engineer</span>
+                                    </div>
+
+                                </div>
+                            </td>
+
+                            <td>05 Sep 2026</td>
+
+                            <td>
+                                <span class="escalation-status critical">
+                                    Critical
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="task-details.html"
+                                   class="escalation-view-btn">
+                                    <i class="fa-solid fa-eye"></i>
+                                    View
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- Row 2 -->
+                        <tr>
+
+                            <td>
+                                <span class="escalation-id">
+                                    ESC-002
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="escalation-complaint">
+                                    <strong>Damaged Electricity Pole</strong>
+                                    <span>UPPCL26090002</span>
+                                </div>
+                            </td>
+
+                            <td>
+                                <span class="escalation-level sdo">
+                                    <i class="fa-solid fa-user-tie"></i>
+                                    SDO
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="escalation-reason">
+                                    <strong>Overdue Task</strong>
+                                    <span>
+                                        Task deadline exceeded by 1 day.
+                                    </span>
+                                </div>
+                            </td>
+
+                            <td>
+                                <div class="responsible-officer">
+
+                                    <div class="responsible-avatar">
+                                        RK
+                                    </div>
+
+                                    <div>
+                                        <strong>Rajesh Kumar</strong>
+                                        <span>Junior Engineer</span>
+                                    </div>
+
+                                </div>
+                            </td>
+
+                            <td>04 Sep 2026</td>
+
+                            <td>
+                                <span class="escalation-status pending">
+                                    Pending Review
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="task-details.html"
+                                   class="escalation-view-btn">
+                                    <i class="fa-solid fa-eye"></i>
+                                    View
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- Row 3 -->
+                        <tr>
+
+                            <td>
+                                <span class="escalation-id">
+                                    ESC-003
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="escalation-complaint">
+                                    <strong>Power Supply Failure</strong>
+                                    <span>UPPCL26090021</span>
+                                </div>
+                            </td>
+
+                            <td>
+                                <span class="escalation-level sdo">
+                                    <i class="fa-solid fa-user-tie"></i>
+                                    SDO
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="escalation-reason">
+                                    <strong>High Priority</strong>
+                                    <span>
+                                        Multiple consumers affected.
+                                    </span>
+                                </div>
+                            </td>
+
+                            <td>
+                                <div class="responsible-officer">
+
+                                    <div class="responsible-avatar">
+                                        MS
+                                    </div>
+
+                                    <div>
+                                        <strong>Mohit Singh</strong>
+                                        <span>Junior Engineer</span>
+                                    </div>
+
+                                </div>
+                            </td>
+
+                            <td>04 Sep 2026</td>
+
+                            <td>
+                                <span class="escalation-status review">
+                                    Under Review
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="task-details.html"
+                                   class="escalation-view-btn">
+                                    <i class="fa-solid fa-eye"></i>
+                                    View
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- Row 4 -->
+                        <tr>
+
+                            <td>
+                                <span class="escalation-id">
+                                    ESC-004
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="escalation-complaint">
+                                    <strong>Broken Distribution Line</strong>
+                                    <span>UPPCL26090028</span>
+                                </div>
+                            </td>
+
+                            <td>
+                                <span class="escalation-level sdo">
+                                    <i class="fa-solid fa-user-tie"></i>
+                                    SDO
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="escalation-reason">
+                                    <strong>Citizen Escalation</strong>
+                                    <span>
+                                        Complaint remained unresolved.
+                                    </span>
+                                </div>
+                            </td>
+
+                            <td>
+                                <div class="responsible-officer">
+
+                                    <div class="responsible-avatar">
+                                        PK
+                                    </div>
+
+                                    <div>
+                                        <strong>Pankaj Kumar</strong>
+                                        <span>Junior Engineer</span>
+                                    </div>
+
+                                </div>
+                            </td>
+
+                            <td>03 Sep 2026</td>
+
+                            <td>
+                                <span class="escalation-status pending">
+                                    Pending Review
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="task-details.html"
+                                   class="escalation-view-btn">
+                                    <i class="fa-solid fa-eye"></i>
+                                    View
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- Row 5 -->
+                        <tr>
+
+                            <td>
+                                <span class="escalation-id">
+                                    ESC-005
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="escalation-complaint">
+                                    <strong>Street Light Fault</strong>
+                                    <span>UPPCL26090031</span>
+                                </div>
+                            </td>
+
+                            <td>
+                                <span class="escalation-level sdo">
+                                    <i class="fa-solid fa-user-tie"></i>
+                                    SDO
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="escalation-reason">
+                                    <strong>Overdue Task</strong>
+                                    <span>
+                                        Field update not submitted.
+                                    </span>
+                                </div>
+                            </td>
+
+                            <td>
+                                <div class="responsible-officer">
+
+                                    <div class="responsible-avatar">
+                                        VY
+                                    </div>
+
+                                    <div>
+                                        <strong>Vikas Yadav</strong>
+                                        <span>Junior Engineer</span>
+                                    </div>
+
+                                </div>
+                            </td>
+
+                            <td>03 Sep 2026</td>
+
+                            <td>
+                                <span class="escalation-status review">
+                                    Under Review
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="task-details.html"
+                                   class="escalation-view-btn">
+                                    <i class="fa-solid fa-eye"></i>
+                                    View
+                                </a>
+                            </td>
+
+                        </tr>
+
+
+                        <!-- Row 6 -->
+                        <tr>
+
+                            <td>
+                                <span class="escalation-id">
+                                    ESC-006
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="escalation-complaint">
+                                    <strong>Loose Electrical Wire</strong>
+                                    <span>UPPCL26090035</span>
+                                </div>
+                            </td>
+
+                            <td>
+                                <span class="escalation-level je">
+                                    <i class="fa-solid fa-user"></i>
+                                    JE
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="escalation-reason">
+                                    <strong>High Priority</strong>
+                                    <span>
+                                        Public safety risk reported.
+                                    </span>
+                                </div>
+                            </td>
+
+                            <td>
+                                <div class="responsible-officer">
+
+                                    <div class="responsible-avatar">
+                                        RK
+                                    </div>
+
+                                    <div>
+                                        <strong>Rajesh Kumar</strong>
+                                        <span>Junior Engineer</span>
+                                    </div>
+
+                                </div>
+                            </td>
+
+                            <td>02 Sep 2026</td>
+
+                            <td>
+                                <span class="escalation-status resolved">
+                                    Resolved
+                                </span>
+                            </td>
+
+                            <td>
+                                <a href="task-details.html"
+                                   class="escalation-view-btn">
+                                    <i class="fa-solid fa-eye"></i>
+                                    View
+                                </a>
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- Pagination -->
+            <div class="escalation-pagination">
+
+                <div class="escalation-pagination-info">
+                    Showing 1–6 of 6 escalations
+                </div>
+
+                <div class="escalation-pagination-buttons">
+
+                    <button class="escalation-page-btn">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <button class="escalation-page-btn active">
+                        1
+                    </button>
+
+                    <button class="escalation-page-btn">
+                        2
+                    </button>
+
+                    <button class="escalation-page-btn">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= ESCALATION WORKFLOW ================= -->
+        <div class="escalation-workflow">
+
+            <div class="escalation-workflow-header">
+
+                <h3>Escalation Workflow</h3>
+
+                <p>
+                    Complaints are escalated according to urgency,
+                    workload and resolution capability.
+                </p>
+
+            </div>
+
+
+            <div class="escalation-flow">
+
+                <div class="escalation-flow-step">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <strong>JE</strong>
+
+                    <span>
+                        Complaint handled by
+                        Junior Engineer.
+                    </span>
+
+                </div>
+
+
+                <div class="escalation-flow-arrow">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+
+
+                <div class="escalation-flow-step">
+
+                    <i class="fa-solid fa-user-tie"></i>
+
+                    <strong>SDO</strong>
+
+                    <span>
+                        SDO reviews unresolved
+                        or overdue complaints.
+                    </span>
+
+                </div>
+
+
+                <div class="escalation-flow-arrow">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+
+
+                <div class="escalation-flow-step">
+
+                    <i class="fa-solid fa-building"></i>
+
+                    <strong>Executive Engineer</strong>
+
+                    <span>
+                        Executive Engineer handles major or
+                        critical escalations.
+                    </span>
+
+                </div>
+
+
+                <div class="escalation-flow-arrow">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+
+
+                <div class="escalation-flow-step">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <strong>Resolution</strong>
+
+                    <span>
+                        Task completed and
+                        complaint resolved.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= FOOTER ================= -->
+        <footer class="dashboard-footer">
+
+            <span>
+                © 2026 Smart Electricity Citizen Portal
+            </span>
+
+            <span>
+                Officer Task & Complaint Management System
+            </span>
+
+        </footer>
+
+    </main>
+    <script src="js/script.js"></script>
+
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+</html>

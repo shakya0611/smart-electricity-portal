@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reports | UPPCL Junior Engineer Portal</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Existing CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in JE (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="JE"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         HEADER
+         ===================================================== -->
+
+    <header class="top-header">
+
+        <div class="header-left">
+
+            <div class="logo">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <div class="portal-title">
+                <h2>UPPCL Junior Engineer Portal</h2>
+                <p>Uttar Pradesh Power Corporation Limited</p>
+            </div>
+
+        </div>
+
+
+        <div class="header-right">
+
+            <button class="notification-btn" type="button">
+
+                <i class="fa-regular fa-bell"></i>
+
+                <span>3</span>
+
+            </button>
+
+
+            <div class="officer-profile">
+
+                <div class="profile-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div class="profile-text">
+
+                    <strong>Welcome, Junior Engineer</strong>
+
+                    <small>
+                        Junior Engineer (JE)
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         DASHBOARD CONTAINER
+         ===================================================== -->
+
+    <div class="dashboard-container">
+
+
+        <!-- =================================================
+             SIDEBAR
+             ================================================= -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-title">
+
+                <i class="fa-solid fa-gauge-high"></i>
+
+                JUNIOR ENGINEER PORTAL
+
+            </div>
+
+
+            <nav class="sidebar-menu">
+
+
+                <a href="index.html">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Dashboard
+
+                </a>
+
+
+                <a href="complaints.html">
+
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+
+                    My Complaints
+
+                    <b>32</b>
+
+                </a>
+
+
+                <a href="assigned-tasks.html">
+
+                    <i class="fa-solid fa-list-check"></i>
+
+                    Assigned Tasks
+
+                    <b>12</b>
+
+                </a>
+
+
+                
+
+
+                <a href="in-progress.html">
+
+                    <i class="fa-solid fa-spinner"></i>
+
+                    In Progress
+
+                    <b>18</b>
+
+                </a>
+
+
+                <a href="resolved.html">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    Resolved
+
+                    <b>78</b>
+
+                </a>
+
+
+                <a href="escalation.html">
+
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    Escalations
+
+                    <b>2</b>
+
+                </a>
+
+
+                <a href="field-update.html">
+
+                    <i class="fa-solid fa-pen-to-square"></i>
+
+                    Field Updates
+
+                </a>
+
+
+                <a href="reports.html" class="active">
+
+                    <i class="fa-solid fa-chart-column"></i>
+
+                    Reports
+
+                </a>
+
+
+                <a href="notices.html">
+
+                    <i class="fa-solid fa-bullhorn"></i>
+
+                    Notices
+
+                </a>
+
+
+                <a href="profile.html">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    Profile
+
+                </a>
+
+                 <a href="../frontend/index.html">
+                     <i class="fa-solid fa-globe"></i>
+                     <span>Citizen Portal</span>
+                 </a>
+                 <a href="logout.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </a>
+
+            </nav>
+
+
+
+            <!-- Help Desk -->
+
+            <div class="help-desk">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <div>
+
+                    <strong>Help Desk</strong>
+
+                    <p>1912</p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Logout -->
+
+            <a href="../frontend/index.html" class="logout">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Logout
+
+            </a>
+
+        </aside>
+
+
+
+        <!-- =================================================
+             MAIN CONTENT
+             ================================================= -->
+
+        <main class="main-content">
+
+
+            <!-- PAGE HEADER -->
+
+            <div class="dashboard-header">
+
+                <div>
+
+                    <h1>Reports</h1>
+
+                    <p>
+                        View task, complaint and field work reports
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 REPORT SUMMARY
+                 ================================================= -->
+
+            <div class="stats-grid">
+
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <p>Total Complaints</p>
+
+                        <h2>32</h2>
+
+                        <span class="stat-description">
+                            Assigned complaints
+                        </span>
+
+                    </div>
+
+                    <div class="stat-icon blue">
+
+                        <i class="fa-solid fa-file-circle-exclamation"></i>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <p>Completed Tasks</p>
+
+                        <h2>78</h2>
+
+                        <span class="stat-description">
+                            Tasks completed
+                        </span>
+
+                    </div>
+
+                    <div class="stat-icon green">
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <p>Pending Tasks</p>
+
+                        <h2>12</h2>
+
+                        <span class="stat-description">
+                            Awaiting completion
+                        </span>
+
+                    </div>
+
+                    <div class="stat-icon orange">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <p>Escalations</p>
+
+                        <h2>2</h2>
+
+                        <span class="stat-description">
+                            Active escalations
+                        </span>
+
+                    </div>
+
+                    <div class="stat-icon red">
+
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 REPORT FILTER
+                 ================================================= -->
+
+            <div class="content-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>Generate Report</h2>
+
+                        <p>
+                            Select the required report information
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-file-lines"></i>
+
+                </div>
+
+
+
+                <form id="reportForm" class="task-form">
+
+
+                    <div class="form-row">
+
+
+                        <!-- Report Type -->
+
+                        <div class="form-group">
+
+                            <label for="reportType">
+                                Report Type
+                            </label>
+
+                            <select id="reportType" required>
+
+                                <option value="">
+                                    Select Report Type
+                                </option>
+
+                                <option value="complaints">
+                                    Complaint Report
+                                </option>
+
+                                <option value="tasks">
+                                    Task Report
+                                </option>
+
+                                <option value="field">
+                                    Field Work Report
+                                </option>
+
+                                <option value="escalation">
+                                    Escalation Report
+                                </option>
+
+                                <option value="performance">
+                                    Officer Performance Report
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+
+                        <!-- Period -->
+
+                        <div class="form-group">
+
+                            <label for="reportPeriod">
+                                Report Period
+                            </label>
+
+                            <select id="reportPeriod" required>
+
+                                <option value="">
+                                    Select Period
+                                </option>
+
+                                <option value="today">
+                                    Today
+                                </option>
+
+                                <option value="week">
+                                    This Week
+                                </option>
+
+                                <option value="month">
+                                    This Month
+                                </option>
+
+                                <option value="quarter">
+                                    This Quarter
+                                </option>
+
+                                <option value="year">
+                                    This Year
+                                </option>
+
+                                <option value="custom">
+                                    Custom Period
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="form-row">
+
+
+                        <!-- From Date -->
+
+                        <div class="form-group">
+
+                            <label for="fromDate">
+                                From Date
+                            </label>
+
+                            <input
+                                type="date"
+                                id="fromDate">
+
+                        </div>
+
+
+
+                        <!-- To Date -->
+
+                        <div class="form-group">
+
+                            <label for="toDate">
+                                To Date
+                            </label>
+
+                            <input
+                                type="date"
+                                id="toDate">
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Buttons -->
+
+                    <div class="form-actions">
+
+                        <button
+                            type="reset"
+                            class="cancel-btn">
+
+                            <i class="fa-solid fa-rotate-left"></i>
+
+                            Reset
+
+                        </button>
+
+
+                        <button
+                            type="submit"
+                            class="assign-btn">
+
+                            <i class="fa-solid fa-file-lines"></i>
+
+                            Generate Report
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 RECENT REPORTS
+                 ================================================= -->
+
+            <div class="content-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>Recent Reports</h2>
+
+                        <p>
+                            Previously generated reports
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                </div>
+
+
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Report ID</th>
+
+                                <th>Report Type</th>
+
+                                <th>Period</th>
+
+                                <th>Generated Date</th>
+
+                                <th>Generated By</th>
+
+                                <th>Status</th>
+
+                                <th>Action</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+
+                            <tr>
+
+                                <td>
+                                    RPT-001
+                                </td>
+
+                                <td>
+                                    Complaint Report
+                                </td>
+
+                                <td>
+                                    August 2026
+                                </td>
+
+                                <td>
+                                    01 Sep 2026
+                                </td>
+
+                                <td>
+                                    JE Officer
+                                </td>
+
+                                <td>
+
+                                    <span class="status completed">
+                                        Ready
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <button
+                                        type="button"
+                                        class="action-btn">
+
+                                        View
+
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <tr>
+
+                                <td>
+                                    RPT-002
+                                </td>
+
+                                <td>
+                                    Field Work Report
+                                </td>
+
+                                <td>
+                                    25 Aug - 31 Aug
+                                </td>
+
+                                <td>
+                                    01 Sep 2026
+                                </td>
+
+                                <td>
+                                    JE Officer
+                                </td>
+
+                                <td>
+
+                                    <span class="status completed">
+                                        Ready
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <button
+                                        type="button"
+                                        class="action-btn">
+
+                                        View
+
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <tr>
+
+                                <td>
+                                    RPT-003
+                                </td>
+
+                                <td>
+                                    Escalation Report
+                                </td>
+
+                                <td>
+                                    August 2026
+                                </td>
+
+                                <td>
+                                    31 Aug 2026
+                                </td>
+
+                                <td>
+                                    JE Officer
+                                </td>
+
+                                <td>
+
+                                    <span class="status completed">
+                                        Ready
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <button
+                                        type="button"
+                                        class="action-btn">
+
+                                        View
+
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 REPORT INFORMATION
+                 ================================================= -->
+
+            <div class="content-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>Report Information</h2>
+
+                        <p>
+                            Information available in Officer reports
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-circle-info"></i>
+
+                </div>
+
+
+
+                <div class="assignment-info">
+
+
+                    <div class="assignment-step">
+
+                        <div class="workflow-icon">
+
+                            <i class="fa-solid fa-file-circle-exclamation"></i>
+
+                        </div>
+
+                        <strong>Complaints</strong>
+
+                        <span>
+                            Complaint status and resolution details
+                        </span>
+
+                    </div>
+
+
+
+                    <div class="assignment-step">
+
+                        <div class="workflow-icon">
+
+                            <i class="fa-solid fa-list-check"></i>
+
+                        </div>
+
+                        <strong>Tasks</strong>
+
+                        <span>
+                            Assigned and completed task information
+                        </span>
+
+                    </div>
+
+
+
+                    <div class="assignment-step">
+
+                        <div class="workflow-icon">
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                        </div>
+
+                        <strong>Field Work</strong>
+
+                        <span>
+                            Field updates and location information
+                        </span>
+
+                    </div>
+
+
+
+                    <div class="assignment-step">
+
+                        <div class="workflow-icon">
+
+                            <i class="fa-solid fa-chart-line"></i>
+
+                        </div>
+
+                        <strong>Performance</strong>
+
+                        <span>
+                            Work completion and response statistics
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 FOOTER
+                 ================================================= -->
+
+            <footer class="dashboard-footer">
+
+                <span>
+                    © 2026 Electricity Complaint & Task Management System
+                </span>
+
+                <span>
+                    Junior Engineer Portal | Help Desk: 1912
+                </span>
+
+            </footer>
+
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+         ===================================================== -->
+
+    <script src="js/script.js"></script>
+
+
+    <script>
+
+        const reportForm =
+            document.getElementById("reportForm");
+
+
+        reportForm.addEventListener(
+            "submit",
+            function (event) {
+
+                event.preventDefault();
+
+                const reportType =
+                    document.getElementById("reportType").value;
+
+                const reportPeriod =
+                    document.getElementById("reportPeriod").value;
+
+
+                if (!reportType || !reportPeriod) {
+
+                    alert(
+                        "Please select report type and report period."
+                    );
+
+                    return;
+
+                }
+
+
+                alert(
+                    "Report generated successfully."
+                );
+
+            }
+        );
+
+    </script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+
+</html>

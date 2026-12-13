@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Executive Engineer | High-Level Complaints</title>
+
+    <link rel="stylesheet" href="css/xen.css">
+
+    <!-- Shared design (reference: citizen index) -->
+    <link rel="stylesheet" href="../shared/theme.css">
+    <link rel="stylesheet" href="../shared/portal.css">
+    <!-- Single login: only signed-in EE (or Administrator) may open this page -->
+    <script src="../shared/auth.js" data-require="EE"></script>
+    <link rel="stylesheet" href="../shared/officer-workspace.css">
+</head>
+
+<body>
+
+<div class="xen-container">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="xen-sidebar">
+
+        <div class="xen-logo">
+            <h2>⚡ Executive Engineer Portal</h2>
+            <p>Electricity Department</p>
+        </div>
+
+        <ul class="xen-menu">
+
+            <li>
+                <a href="xen-dashboard.html">
+                    <span class="menu-icon">▣</span>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-performance.html">
+                    <span class="menu-icon">◉</span>
+                    <span>Officer Performance</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-complaints.html" class="active">
+                    <span class="menu-icon">▤</span>
+                    <span>High-Level Complaints</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-notices.html">
+                    <span class="menu-icon">▧</span>
+                    <span>District Notices</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-dashboard.html#notifications">
+                    <span class="menu-icon">🔔</span>
+                    <span>Notifications</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="xen-profile.html">
+                    <span class="menu-icon">👤</span>
+                    <span>Profile</span>
+                </a>
+            </li>
+            <li>
+                <a href="../frontend/index.html">
+                    <span class="menu-icon">🌐</span>
+                    <span>Citizen Portal</span>
+                </a>
+            </li>
+            <li>
+                <a href="../frontend/login.html?logout=1">
+                    <span class="menu-icon">🚪</span>
+                    <span>Logout</span>
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="xen-main">
+
+        <!-- HEADER -->
+
+        <header class="xen-header">
+
+            <div class="header-left">
+
+                <h1>High-Level Complaints</h1>
+
+                <p>
+                    Review complaints escalated to the Executive Engineer
+                </p>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <div class="notification">
+
+                    🔔
+
+                    <span class="notification-badge">
+                        3
+                    </span>
+
+                </div>
+
+
+                <div class="xen-profile">
+
+                    <div class="profile-avatar">
+                        XE
+                    </div>
+
+                    <div class="profile-info">
+
+                        <strong>
+                            Executive Engineer
+                        </strong>
+
+                        <span>
+                            Electricity Division
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= CONTENT ================= -->
+
+        <section class="xen-content">
+
+
+            <!-- PAGE INTRO -->
+
+            <div class="welcome-box">
+
+                <h2>
+                    Escalated & Critical Complaints
+                </h2>
+
+                <p>
+                    Monitor complaints that require senior-level
+                    attention or have remained unresolved at the
+                    SDO level.
+                </p>
+
+            </div>
+
+
+            <!-- ================= SUMMARY ================= -->
+
+            <div class="stats-grid">
+
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <h3>
+                            Total Escalated
+                        </h3>
+
+                        <div class="stat-number">
+                            18
+                        </div>
+
+                        <p>
+                            This month
+                        </p>
+
+                    </div>
+
+                    <div class="stat-icon">
+                        📋
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <h3>
+                            Critical
+                        </h3>
+
+                        <div class="stat-number">
+                            05
+                        </div>
+
+                        <p>
+                            Immediate attention
+                        </p>
+
+                    </div>
+
+                    <div class="stat-icon">
+                        🚨
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <h3>
+                            Under Review
+                        </h3>
+
+                        <div class="stat-number">
+                            07
+                        </div>
+
+                        <p>
+                            Being monitored
+                        </p>
+
+                    </div>
+
+                    <div class="stat-icon">
+                        🔎
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-content">
+
+                        <h3>
+                            Resolved
+                        </h3>
+
+                        <div class="stat-number">
+                            06
+                        </div>
+
+                        <p>
+                            This month
+                        </p>
+
+                    </div>
+
+                    <div class="stat-icon">
+                        ✅
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= FILTERS ================= -->
+
+            <div class="dashboard-card">
+
+                <div class="card-body">
+
+                    <div class="complaint-filters">
+
+                        <input
+                            type="text"
+                            id="complaintSearch"
+                            placeholder="Search complaint ID, area or subject..."
+                        >
+
+
+                        <select id="priorityFilter">
+
+                            <option value="all">
+                                All Priority
+                            </option>
+
+                            <option value="critical">
+                                Critical
+                            </option>
+
+                            <option value="high">
+                                High
+                            </option>
+
+                            <option value="medium">
+                                Medium
+                            </option>
+
+                        </select>
+
+
+                        <select id="complaintStatusFilter">
+
+                            <option value="all">
+                                All Status
+                            </option>
+
+                            <option value="pending">
+                                Pending
+                            </option>
+
+                            <option value="review">
+                                Under Review
+                            </option>
+
+                            <option value="resolved">
+                                Resolved
+                            </option>
+
+                        </select>
+
+
+                        <button
+                            type="button"
+                            class="filter-btn"
+                            onclick="filterComplaints()"
+                        >
+                            Search
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= COMPLAINT TABLE ================= -->
+
+            <div
+                class="dashboard-card"
+                style="margin-top:20px;"
+            >
+
+                <div class="card-header">
+
+                    <h3>
+                        Escalated Complaints
+                    </h3>
+
+                    <span>
+                        18 Cases
+                    </span>
+
+                </div>
+
+
+                <div class="card-body">
+
+                    <div class="table-wrapper">
+
+                        <table
+                            class="xen-table"
+                            id="complaintsTable"
+                        >
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>
+                                        Complaint ID
+                                    </th>
+
+                                    <th>
+                                        Subject
+                                    </th>
+
+                                    <th>
+                                        Area
+                                    </th>
+
+                                    <th>
+                                        Escalated By
+                                    </th>
+
+                                    <th>
+                                        Priority
+                                    </th>
+
+                                    <th>
+                                        Date
+                                    </th>
+
+                                    <th>
+                                        Status
+                                    </th>
+
+                                    <th>
+                                        Action
+                                    </th>
+
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody>
+
+
+                                <!-- COMPLAINT 1 -->
+
+                                <tr>
+
+                                    <td>
+                                        <strong>
+                                            CMP-2026-0182
+                                        </strong>
+                                    </td>
+
+                                    <td>
+                                        Transformer Failure
+                                    </td>
+
+                                    <td>
+                                        City Ward 12
+                                    </td>
+
+                                    <td>
+                                        SDO - City
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status status-critical">
+                                            Critical
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+                                        06 Sep 2026
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status status-pending">
+                                            Pending
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <button
+                                            class="table-btn"
+                                            onclick="viewComplaint('CMP-2026-0182')"
+                                        >
+                                            View
+                                        </button>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- COMPLAINT 2 -->
+
+                                <tr>
+
+                                    <td>
+                                        <strong>
+                                            CMP-2026-0174
+                                        </strong>
+                                    </td>
+
+                                    <td>
+                                        Long Power Outage
+                                    </td>
+
+                                    <td>
+                                        Rural Zone 4
+                                    </td>
+
+                                    <td>
+                                        SDO - Rural
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status status-critical">
+                                            Critical
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+                                        05 Sep 2026
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status status-progress">
+                                            Under Review
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <button
+                                            class="table-btn"
+                                            onclick="viewComplaint('CMP-2026-0174')"
+                                        >
+                                            View
+                                        </button>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- COMPLAINT 3 -->
+
+                                <tr>
+
+                                    <td>
+                                        <strong>
+                                            CMP-2026-0168
+                                        </strong>
+                                    </td>
+
+                                    <td>
+                                        Damaged Electric Pole
+                                    </td>
+
+                                    <td>
+                                        North Colony
+                                    </td>
+
+                                    <td>
+                                        SDO - North
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status status-pending">
+                                            High
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+                                        04 Sep 2026
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status status-progress">
+                                            Under Review
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <button
+                                            class="table-btn"
+                                            onclick="viewComplaint('CMP-2026-0168')"
+                                        >
+                                            View
+                                        </button>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- COMPLAINT 4 -->
+
+                                <tr>
+
+                                    <td>
+                                        <strong>
+                                            CMP-2026-0151
+                                        </strong>
+                                    </td>
+
+                                    <td>
+                                        Repeated Voltage Issue
+                                    </td>
+
+                                    <td>
+                                        Industrial Area
+                                    </td>
+
+                                    <td>
+                                        SDO - Industrial
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status status-pending">
+                                            High
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+                                        02 Sep 2026
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status status-resolved">
+                                            Resolved
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <button
+                                            class="table-btn"
+                                            onclick="viewComplaint('CMP-2026-0151')"
+                                        >
+                                            View
+                                        </button>
+
+                                    </td>
+
+                                </tr>
+
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= XEN ACTION NOTE ================= -->
+
+            <div
+                class="alert-item warning"
+                style="margin-top:20px;"
+            >
+
+                <strong>
+                    Executive Engineer Review
+                </strong>
+
+                <p>
+                    Critical complaints should be reviewed promptly.
+                    Executive Engineer can monitor the concerned SDO and request an
+                    updated resolution status.
+                </p>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="xen-footer">
+
+            © 2026 Electricity Department
+            • Executive Engineer Portal
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- JavaScript will be added later -->
+
+<script src="js/xen.js"></script>
+
+    <script src="../shared/officer-portal.js"></script>
+</body>
+</html>

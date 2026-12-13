@@ -1,0 +1,2015 @@
+/* =========================================================
+   SMART ELECTRICITY PORTAL
+   COMPLETE CLEAN CSS
+   Safety Guide removed
+========================================================= */
+
+
+/* =========================================================
+   ROOT & RESET
+========================================================= */
+
+:root{
+    --navy:#061b3a;
+    --navy2:#08294f;
+    --blue:#1556a8;
+    --gold:#f6a800;
+    --green:#139447;
+    --red:#e22b2b;
+    --purple:#7138d9;
+    --cyan:#00a7bb;
+
+    --text:#11284b;
+    --muted:#61718c;
+    --line:#e3e8ef;
+
+    --bg:#f4f7fb;
+    --white:#fff;
+
+    --shadow:0 8px 25px rgba(12,34,62,.08);
+    --radius:12px;
+
+    --font:Arial,Helvetica,sans-serif;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+
+    font-family:var(--font);
+
+    color:var(--text);
+
+    background:
+        linear-gradient(
+            rgba(244,247,251,.90),
+            rgba(244,247,251,.94)
+        ),
+        url("../assets/electricity-grid-bg.jpg")
+        center/cover fixed no-repeat;
+
+    font-size:16px;
+    line-height:1.5;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button{
+    font:inherit;
+}
+
+
+/* =========================================================
+   GOVERNMENT BAR
+========================================================= */
+
+.gov-bar{
+    min-height:42px;
+
+    padding:0 4%;
+
+    background:var(--navy);
+    color:#fff;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    font-size:15px;
+    font-weight:600;
+}
+
+.gov-links{
+    display:flex;
+    gap:13px;
+    align-items:center;
+}
+
+.gov-links a:hover{
+    color:#ffd36a;
+}
+
+.gov-links button{
+    border:0;
+    background:none;
+
+    color:#fff;
+
+    font-weight:bold;
+    cursor:pointer;
+
+    font-size:15px;
+}
+
+
+/* =========================================================
+   BRAND HEADER
+========================================================= */
+
+.brand-header{
+    min-height:125px;
+
+    padding:20px 4%;
+
+    background:#fff;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.brand{
+    display:flex;
+
+    gap:18px;
+
+    align-items:center;
+}
+
+.seal,
+.footer-seal{
+    width:82px;
+    height:82px;
+
+    border:3px solid #777;
+    border-radius:50%;
+
+    display:grid;
+    place-items:center;
+
+    font-size:40px;
+
+    color:#253d5c;
+
+    background:#fafafa;
+}
+
+.brand h1{
+    margin:0;
+
+    font-size:31px;
+
+    color:var(--navy);
+
+    line-height:1.2;
+}
+
+.brand h2{
+    margin:5px 0;
+
+    font-size:20px;
+
+    color:#1b3151;
+}
+
+.brand p{
+    margin:0;
+
+    font-size:16px;
+
+    color:#64728a;
+}
+
+
+/* =========================================================
+   HELPLINE
+========================================================= */
+
+.helpline{
+    display:flex;
+
+    gap:12px;
+
+    align-items:center;
+
+    text-align:right;
+}
+
+.phone-icon{
+    font-size:38px;
+
+    color:var(--navy);
+}
+
+.helpline small,
+.helpline span{
+    display:block;
+}
+
+.helpline small{
+    font-weight:bold;
+
+    font-size:15px;
+}
+
+.helpline strong{
+    display:block;
+
+    color:var(--gold);
+
+    font-size:34px;
+
+    line-height:1.1;
+}
+
+.helpline span{
+    font-size:14px;
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+.main-nav{
+    background:var(--navy2);
+
+    color:#fff;
+}
+
+.nav-inner{
+    max-width:1400px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+}
+
+.nav-inner > a{
+    padding:17px 21px;
+
+    font-size:15px;
+
+    font-weight:bold;
+
+    white-space:nowrap;
+}
+
+.nav-inner > a:hover,
+.nav-inner > a.active{
+    background:var(--gold);
+
+    color:#111;
+}
+
+
+/* =========================================================
+   ELECTRICITY GUIDE HERO
+========================================================= */
+
+.guide-hero{
+    min-height:470px;
+
+    position:relative;
+
+    background:
+        url("../assets/electricity-grid-bg.jpg")
+        center/cover no-repeat;
+
+    overflow:hidden;
+}
+
+.guide-hero-overlay{
+    position:absolute;
+
+    inset:0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,.95) 0%,
+            rgba(255,255,255,.72) 42%,
+            rgba(255,255,255,.18) 100%
+        );
+}
+
+.guide-hero-content{
+    position:relative;
+
+    z-index:1;
+
+    max-width:1280px;
+
+    margin:auto;
+
+    min-height:470px;
+
+    padding:60px 30px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:50px;
+}
+
+.guide-copy{
+    max-width:620px;
+}
+
+.eyebrow{
+    color:#d87700;
+
+    font-weight:bold;
+
+    letter-spacing:1.3px;
+
+    font-size:15px;
+}
+
+.guide-copy h2{
+    font-size:52px;
+
+    line-height:1.08;
+
+    margin:16px 0;
+
+    color:var(--navy);
+}
+
+.guide-copy > p:not(.eyebrow){
+    font-size:20px;
+
+    line-height:1.65;
+
+    color:#253d5c;
+
+    max-width:590px;
+}
+
+
+/* =========================================================
+   HERO BUTTONS
+========================================================= */
+
+.hero-buttons{
+    display:flex;
+
+    gap:18px;
+
+    margin-top:28px;
+}
+
+.btn{
+    display:inline-block;
+
+    padding:16px 27px;
+
+    border-radius:7px;
+
+    font-weight:bold;
+
+    font-size:16px;
+}
+
+.btn-primary{
+    background:var(--gold);
+
+    color:#111;
+}
+
+.btn-outline{
+    border:2px solid #172b46;
+
+    background:rgba(255,255,255,.65);
+}
+
+.btn-primary:hover{
+    background:#d99100;
+}
+
+.btn-outline:hover{
+    background:#172b46;
+
+    color:#fff;
+}
+
+
+/* =========================================================
+   GUIDE HERO HIGHLIGHT
+========================================================= */
+
+.guide-highlight{
+    width:400px;
+
+    padding:23px;
+
+    border-radius:16px;
+
+    background:rgba(3,28,61,.94);
+
+    color:#fff;
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,.2);
+}
+
+.guide-highlight h3{
+    margin:0 0 15px;
+
+    color:#ffb600;
+
+    font-size:22px;
+}
+
+.highlight-item{
+    display:flex;
+
+    align-items:center;
+
+    gap:13px;
+
+    padding:14px 0;
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,.17);
+}
+
+.highlight-item:last-child{
+    border-bottom:0;
+}
+
+.highlight-item div{
+    flex:1;
+}
+
+.highlight-item b{
+    display:block;
+
+    font-size:16px;
+}
+
+.highlight-item small{
+    display:block;
+
+    font-size:13px;
+
+    color:#ccd7e7;
+
+    margin-top:4px;
+}
+
+.round{
+    width:46px;
+    height:46px;
+
+    border-radius:50%;
+
+    display:grid;
+
+    place-items:center;
+
+    flex:none;
+
+    font-size:22px;
+
+    font-weight:bold;
+}
+
+.yellow{
+    background:#ffb20c;
+}
+
+.green{
+    background:#17a653;
+
+    color:#fff;
+}
+
+.red-round{
+    background:#e22b2b;
+
+    color:#fff;
+}
+
+.blue-round{
+    background:#2865e8;
+
+    color:#fff;
+}
+
+.purple-round{
+    background:#7138d9;
+
+    color:#fff;
+}
+
+.cyan-round{
+    background:#00a7bb;
+
+    color:#fff;
+}
+
+
+/* =========================================================
+   GUIDE INTRO
+========================================================= */
+
+.guide-intro{
+    max-width:800px;
+
+    margin:0 auto;
+
+    padding:70px 25px 40px;
+
+    text-align:center;
+}
+
+.section-label{
+    display:inline-block;
+
+    padding:7px 14px;
+
+    border-radius:5px;
+
+    background:#fff1cf;
+
+    color:#a96600;
+
+    font-size:12px;
+
+    font-weight:bold;
+
+    letter-spacing:1px;
+}
+
+.guide-intro h2{
+    margin:15px 0 10px;
+
+    font-size:36px;
+
+    color:var(--navy);
+}
+
+.guide-intro p{
+    margin:0 auto;
+
+    max-width:680px;
+
+    color:var(--muted);
+
+    font-size:17px;
+}
+
+
+/* =========================================================
+   GUIDE CARDS CONTAINER
+========================================================= */
+
+.guides-container{
+    max-width:1250px;
+
+    margin:0 auto 60px;
+
+    padding:0 20px;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:22px;
+}
+
+
+/* =========================================================
+   GUIDE CARD
+========================================================= */
+
+.guide-card{
+    background:rgba(255,255,255,.97);
+
+    border:1px solid var(--line);
+
+    border-radius:var(--radius);
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.guide-card:hover{
+    transform:translateY(-6px);
+
+    box-shadow:
+        0 16px 35px
+        rgba(12,34,62,.15);
+}
+
+
+/* =========================================================
+   GUIDE VISUAL
+========================================================= */
+
+.guide-visual{
+    height:185px;
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    overflow:hidden;
+}
+
+.visual-icon{
+    font-size:72px;
+
+    position:relative;
+
+    z-index:2;
+}
+
+.guide-number{
+    position:absolute;
+
+    top:15px;
+
+    right:15px;
+
+    width:38px;
+    height:38px;
+
+    border-radius:50%;
+
+    display:grid;
+
+    place-items:center;
+
+    background:rgba(255,255,255,.92);
+
+    color:var(--navy);
+
+    font-size:12px;
+
+    font-weight:bold;
+}
+
+.visual-label{
+    position:absolute;
+
+    bottom:14px;
+
+    left:15px;
+
+    padding:5px 10px;
+
+    border-radius:4px;
+
+    background:rgba(0,0,0,.25);
+
+    color:#fff;
+
+    font-size:11px;
+
+    font-weight:bold;
+
+    letter-spacing:.5px;
+}
+
+
+/* =========================================================
+   GUIDE VISUAL COLORS
+   Safety removed
+========================================================= */
+
+.shock-visual{
+    background:
+        linear-gradient(
+            135deg,
+            #d92222,
+            #f26b21
+        );
+}
+
+.theft-visual{
+    background:
+        linear-gradient(
+            135deg,
+            #6f31bd,
+            #b9285e
+        );
+}
+
+.rights-visual{
+    background:
+        linear-gradient(
+            135deg,
+            #1556a8,
+            #00a7bb
+        );
+}
+
+.equipment-visual{
+    background:
+        linear-gradient(
+            135deg,
+            #263b58,
+            #061b3a
+        );
+}
+
+.energy-visual{
+    background:
+        linear-gradient(
+            135deg,
+            #139447,
+            #38b85f
+        );
+}
+
+.faq-visual{
+    background:
+        linear-gradient(
+            135deg,
+            #00a7bb,
+            #7138d9
+        );
+}
+
+
+/* =========================================================
+   GUIDE CONTENT
+========================================================= */
+
+.guide-content{
+    padding:22px;
+}
+
+.guide-content h3{
+    margin:0 0 10px;
+
+    font-size:21px;
+
+    color:var(--text);
+}
+
+.guide-content p{
+    margin:0 0 20px;
+
+    color:var(--muted);
+
+    font-size:14px;
+
+    line-height:1.6;
+
+    min-height:67px;
+}
+
+
+/* =========================================================
+   GUIDE BUTTON
+========================================================= */
+
+.guide-btn{
+    display:inline-block;
+
+    background:#e8f0fb;
+
+    color:#1556a8;
+
+    padding:11px 16px;
+
+    border-radius:6px;
+
+    font-size:14px;
+
+    font-weight:bold;
+
+    transition:.25s;
+}
+
+.guide-btn:hover{
+    background:#1556a8;
+
+    color:#fff;
+}
+
+.danger-btn{
+    background:#ffe6e6;
+
+    color:#d72222;
+}
+
+.danger-btn:hover{
+    background:#d72222;
+
+    color:#fff;
+}
+
+.green-btn{
+    background:#e2f5e8;
+
+    color:#13823e;
+}
+
+.green-btn:hover{
+    background:#13823e;
+
+    color:#fff;
+}
+
+.purple-btn{
+    background:#eee7ff;
+
+    color:#7138d9;
+}
+
+.purple-btn:hover{
+    background:#7138d9;
+
+    color:#fff;
+}
+
+
+/* =========================================================
+   IMPORTANT GUIDE NOTICE
+========================================================= */
+
+.guide-notice{
+    max-width:1250px;
+
+    margin:0 auto 55px;
+
+    padding:25px;
+
+    background:#fff7df;
+
+    border:1px solid #f0d88b;
+
+    border-left:6px solid var(--gold);
+
+    border-radius:12px;
+
+    display:grid;
+
+    grid-template-columns:
+        70px 1fr auto;
+
+    align-items:center;
+
+    gap:20px;
+
+    box-shadow:var(--shadow);
+}
+
+.notice-icon-large{
+    width:62px;
+    height:62px;
+
+    border-radius:50%;
+
+    display:grid;
+
+    place-items:center;
+
+    background:#ffe6a1;
+
+    font-size:32px;
+}
+
+.guide-notice h3{
+    margin:0 0 7px;
+
+    font-size:21px;
+
+    color:#674200;
+}
+
+.guide-notice p{
+    margin:0;
+
+    color:#725f38;
+
+    font-size:14px;
+
+    line-height:1.6;
+}
+
+.notice-btn{
+    white-space:nowrap;
+
+    background:var(--navy);
+
+    color:#fff;
+
+    padding:13px 18px;
+
+    border-radius:6px;
+
+    font-size:14px;
+
+    font-weight:bold;
+}
+
+.notice-btn:hover{
+    background:var(--blue);
+}
+
+
+/* =========================================================
+   DETAIL GUIDE PAGE
+   Used for Electric Shock, Theft, Rights, Equipment, etc.
+========================================================= */
+
+.guide-detail-page{
+    max-width:1200px;
+
+    margin:0 auto;
+
+    padding:35px 20px 60px;
+}
+
+
+/* =========================================================
+   BACK BUTTON
+========================================================= */
+
+.back-guide{
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    margin-bottom:25px;
+
+    padding:10px 16px;
+
+    background:#eaf2fc;
+
+    color:#1556a8;
+
+    border-radius:6px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    transition:.3s ease;
+}
+
+.back-guide:hover{
+    background:#1556a8;
+
+    color:#fff;
+}
+
+
+/* =========================================================
+   DETAIL HERO
+========================================================= */
+
+.guide-detail-hero{
+    min-height:260px;
+
+    padding:40px 50px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:30px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #061b3a,
+            #1556a8
+        );
+
+    border-radius:14px;
+
+    color:#fff;
+
+    box-shadow:
+        0 10px 30px
+        rgba(6,27,58,.18);
+}
+
+.guide-detail-hero > div:first-child{
+    max-width:780px;
+}
+
+.guide-label{
+    display:inline-block;
+
+    padding:7px 13px;
+
+    background:#f6a800;
+
+    color:#061b3a;
+
+    border-radius:4px;
+
+    font-size:12px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+}
+
+.guide-detail-hero h1{
+    margin:18px 0 12px;
+
+    font-size:42px;
+
+    line-height:1.2;
+
+    color:#fff;
+}
+
+.guide-detail-hero p{
+    margin:0;
+
+    max-width:720px;
+
+    font-size:17px;
+
+    line-height:1.7;
+
+    color:#dbe8f7;
+}
+
+
+/* =========================================================
+   DETAIL HERO ICON
+========================================================= */
+
+.guide-hero-icon{
+    width:110px;
+    height:110px;
+
+    flex-shrink:0;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.12);
+
+    border:
+        2px solid
+        rgba(255,255,255,.2);
+
+    font-size:55px;
+
+    color:#f6a800;
+
+    box-shadow:
+        0 0 30px
+        rgba(246,168,0,.25);
+}
+
+
+/* =========================================================
+   DETAIL CONTENT GRID
+========================================================= */
+
+.guide-detail-content{
+    margin-top:30px;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(2,1fr);
+
+    gap:24px;
+
+    align-items:start;
+}
+
+
+/* FULL WIDTH CARDS */
+
+.guide-detail-content .guide-warning,
+.guide-detail-content .guide-emergency{
+    grid-column:1 / -1;
+}
+
+
+/* =========================================================
+   DETAIL CONTENT CARD
+========================================================= */
+
+.guide-detail-card{
+    background:#fff;
+
+    padding:28px;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:12px;
+
+    box-shadow:
+        0 6px 20px
+        rgba(6,27,58,.07);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.guide-detail-card:hover{
+    transform:translateY(-4px);
+
+    box-shadow:
+        0 12px 28px
+        rgba(6,27,58,.12);
+}
+
+
+/* =========================================================
+   DETAIL CARD HEADINGS
+========================================================= */
+
+.guide-detail-card h2{
+    margin:0 0 18px;
+
+    padding-bottom:13px;
+
+    border-bottom:
+        2px solid
+        #edf1f6;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:23px;
+
+    color:#061b3a;
+}
+
+.guide-detail-card h2 i{
+    color:#1556a8;
+
+    font-size:22px;
+}
+
+
+/* =========================================================
+   DETAIL CARD TEXT
+========================================================= */
+
+.guide-detail-card p{
+    margin:0 0 15px;
+
+    color:#53657d;
+
+    font-size:15px;
+
+    line-height:1.8;
+}
+
+
+/* =========================================================
+   LISTS
+========================================================= */
+
+.guide-detail-card ul,
+.guide-detail-card ol{
+    margin:0;
+
+    padding-left:22px;
+}
+
+.guide-detail-card li{
+    margin-bottom:13px;
+
+    padding-left:5px;
+
+    color:#4f6078;
+
+    font-size:15px;
+
+    line-height:1.65;
+}
+
+.guide-detail-card ul li::marker{
+    color:#1556a8;
+
+    font-size:17px;
+}
+
+.guide-detail-card ol li::marker{
+    color:#1556a8;
+
+    font-weight:700;
+}
+
+
+/* =========================================================
+   DANGER CARD
+========================================================= */
+
+.danger-card{
+    border-top:4px solid #dc3545;
+}
+
+.danger-card h2{
+    color:#8f1d28;
+}
+
+.danger-card h2 i{
+    color:#dc3545;
+}
+
+.danger-card ul li::marker{
+    color:#dc3545;
+}
+
+
+/* =========================================================
+   WARNING SECTION
+========================================================= */
+
+.guide-warning{
+    padding:25px 30px;
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:20px;
+
+    background:#fff8e6;
+
+    border:1px solid #f1d58a;
+
+    border-left:6px solid #f6a800;
+
+    border-radius:10px;
+}
+
+.guide-warning > i{
+    font-size:34px;
+
+    color:#d99000;
+
+    margin-top:4px;
+}
+
+.guide-warning h3{
+    margin:0 0 8px;
+
+    font-size:21px;
+
+    color:#805700;
+}
+
+.guide-warning p{
+    margin:0;
+
+    color:#725f38;
+
+    font-size:15px;
+
+    line-height:1.7;
+}
+
+
+/* =========================================================
+   EMERGENCY SECTION
+========================================================= */
+
+.guide-emergency{
+    padding:30px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #061b3a,
+            #0d3e78
+        );
+
+    border-radius:12px;
+
+    color:#fff;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:25px;
+
+    box-shadow:
+        0 10px 28px
+        rgba(6,27,58,.2);
+}
+
+.guide-emergency h2{
+    margin:0 0 10px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:25px;
+
+    color:#fff;
+}
+
+.guide-emergency h2 i{
+    color:#f6a800;
+}
+
+.guide-emergency p{
+    margin:0;
+
+    max-width:720px;
+
+    color:#d7e4f3;
+
+    font-size:15px;
+
+    line-height:1.7;
+}
+
+
+/* =========================================================
+   HELPLINE BUTTON
+========================================================= */
+
+.guide-emergency a{
+    min-width:175px;
+
+    padding:15px 20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    background:#f6a800;
+
+    color:#061b3a;
+
+    border-radius:8px;
+
+    transition:.3s ease;
+}
+
+.guide-emergency a:hover{
+    transform:translateY(-3px);
+
+    background:#fff;
+}
+
+.guide-emergency a span{
+    font-size:12px;
+
+    font-weight:600;
+}
+
+.guide-emergency a strong{
+    margin-top:4px;
+
+    font-size:24px;
+}
+
+
+/* =========================================================
+   NEXT GUIDE
+========================================================= */
+
+.next-guide{
+    margin-top:40px;
+
+    padding:45px;
+
+    text-align:center;
+
+    background:#fff;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:14px;
+
+    box-shadow:
+        0 8px 25px
+        rgba(6,27,58,.08);
+}
+
+.next-guide p{
+    margin:0 0 10px;
+
+    color:#d99000;
+
+    font-size:12px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+}
+
+.next-guide h2{
+    margin:0 0 22px;
+
+    color:#061b3a;
+
+    font-size:28px;
+}
+
+.next-guide a{
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:13px 22px;
+
+    background:#1556a8;
+
+    color:#fff;
+
+    border-radius:7px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    transition:.3s ease;
+}
+
+.next-guide a:hover{
+    background:#061b3a;
+
+    transform:translateY(-2px);
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer{
+    background:var(--navy);
+
+    color:#fff;
+}
+
+.footer-main{
+    max-width:1350px;
+
+    margin:auto;
+
+    padding:40px 4%;
+
+    display:grid;
+
+    grid-template-columns:
+        1.5fr 1fr 1.25fr 1fr 1.35fr;
+
+    gap:28px;
+}
+
+.footer-brand{
+    display:grid;
+
+    grid-template-columns:60px 1fr;
+
+    gap:12px;
+}
+
+.footer-seal{
+    width:58px;
+    height:58px;
+
+    font-size:26px;
+
+    color:#fff;
+
+    border-color:#ccd6e4;
+
+    background:transparent;
+}
+
+.footer-brand h3{
+    margin:4px 0;
+
+    font-size:17px;
+}
+
+.footer-brand p{
+    font-size:12px;
+
+    color:#d4ddeb;
+}
+
+.footer-brand strong{
+    color:#ffb000;
+
+    font-size:13px;
+}
+
+
+/* =========================================================
+   SOCIAL
+========================================================= */
+
+.socials{
+    grid-column:1/-1;
+
+    display:flex;
+
+    gap:11px;
+}
+
+.socials a{
+    width:34px;
+    height:34px;
+
+    border:1px solid #fff;
+
+    border-radius:50%;
+
+    display:grid;
+
+    place-items:center;
+}
+
+.socials a:hover{
+    background:#fff;
+
+    color:var(--navy);
+}
+
+
+/* =========================================================
+   FOOTER COLUMNS
+========================================================= */
+
+.footer-col{
+    border-left:
+        1px solid
+        rgba(255,255,255,.2);
+
+    padding-left:22px;
+}
+
+.footer-col h4{
+    margin:0 0 14px;
+
+    font-size:16px;
+}
+
+.footer-col a,
+.footer-col p{
+    display:block;
+
+    font-size:13px;
+
+    color:#d9e2ef;
+
+    margin:9px 0;
+}
+
+.footer-col a:hover{
+    color:#ffb000;
+}
+
+
+/* =========================================================
+   FOOTER HELPLINE
+========================================================= */
+
+.helpline-footer > strong{
+    font-size:30px;
+
+    color:#ffb000;
+}
+
+.dial{
+    display:inline-block !important;
+
+    border:1px solid #ffb000;
+
+    padding:9px 17px;
+
+    border-radius:6px;
+
+    color:#fff !important;
+}
+
+.dial:hover{
+    background:#ffb000;
+
+    color:#061b3a !important;
+}
+
+
+/* =========================================================
+   FOOTER BOTTOM
+========================================================= */
+
+.footer-bottom{
+    border-top:
+        1px solid
+        rgba(255,255,255,.2);
+
+    padding:17px 4%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    font-size:12px;
+
+    color:#c9d3e1;
+}
+
+.footer-bottom i{
+    display:inline-block;
+
+    width:9px;
+    height:9px;
+
+    border-radius:50%;
+
+    background:#15bf60;
+
+    margin-left:4px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:1050px){
+
+    .nav-inner{
+        overflow:auto;
+
+        justify-content:flex-start;
+    }
+
+    .nav-inner > a{
+        padding:14px 13px;
+    }
+
+    .guide-hero-content{
+        flex-direction:column;
+
+        align-items:flex-start;
+    }
+
+    .guide-highlight{
+        width:100%;
+
+        max-width:620px;
+    }
+
+    .guides-container{
+        grid-template-columns:
+            repeat(2,1fr);
+    }
+
+    .guide-notice{
+        margin-left:15px;
+
+        margin-right:15px;
+    }
+
+    .guide-detail-hero{
+        padding:35px;
+    }
+
+    .guide-detail-content{
+        grid-template-columns:1fr;
+    }
+
+    .guide-detail-content .guide-warning,
+    .guide-detail-content .guide-emergency{
+        grid-column:auto;
+    }
+
+    .footer-main{
+        grid-template-columns:
+            repeat(2,1fr);
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:700px){
+
+    .gov-bar{
+        display:none;
+    }
+
+    .brand-header{
+        padding:15px;
+
+        min-height:auto;
+    }
+
+    .brand{
+        gap:10px;
+    }
+
+    .brand h1{
+        font-size:23px;
+    }
+
+    .brand h2{
+        font-size:14px;
+    }
+
+    .brand p{
+        font-size:11px;
+    }
+
+    .seal{
+        width:58px;
+        height:58px;
+
+        font-size:28px;
+    }
+
+    .helpline{
+        display:none;
+    }
+
+
+    /* GUIDE HERO */
+
+    .guide-copy h2{
+        font-size:40px;
+    }
+
+    .guide-hero-content{
+        padding:40px 18px;
+    }
+
+    .guide-hero{
+        min-height:auto;
+    }
+
+    .guide-copy > p:not(.eyebrow){
+        font-size:17px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+
+        align-items:flex-start;
+    }
+
+    .guide-highlight{
+        width:100%;
+    }
+
+
+    /* GUIDE INTRO */
+
+    .guide-intro{
+        padding:50px 18px 30px;
+    }
+
+    .guide-intro h2{
+        font-size:29px;
+    }
+
+
+    /* GUIDE CARDS */
+
+    .guides-container{
+        grid-template-columns:1fr;
+
+        padding:0 12px;
+    }
+
+
+    /* NOTICE */
+
+    .guide-notice{
+        margin:0 12px 35px;
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+    }
+
+    .notice-icon-large{
+        margin:auto;
+    }
+
+    .notice-btn{
+        justify-self:center;
+    }
+
+
+    /* DETAIL PAGE */
+
+    .guide-detail-page{
+        padding:20px 12px 40px;
+    }
+
+    .back-guide{
+        margin-bottom:18px;
+
+        padding:9px 13px;
+
+        font-size:13px;
+    }
+
+    .guide-detail-hero{
+        min-height:auto;
+
+        padding:28px 22px;
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:25px;
+    }
+
+    .guide-detail-hero h1{
+        font-size:30px;
+    }
+
+    .guide-detail-hero p{
+        font-size:15px;
+    }
+
+    .guide-hero-icon{
+        width:80px;
+        height:80px;
+
+        font-size:40px;
+    }
+
+    .guide-detail-content{
+        margin-top:20px;
+
+        grid-template-columns:1fr;
+
+        gap:18px;
+    }
+
+    .guide-detail-card{
+        padding:22px 18px;
+    }
+
+    .guide-detail-card h2{
+        font-size:20px;
+    }
+
+    .guide-detail-card p,
+    .guide-detail-card li{
+        font-size:14px;
+    }
+
+    .guide-warning{
+        padding:20px;
+
+        flex-direction:column;
+
+        gap:12px;
+    }
+
+    .guide-warning h3{
+        font-size:19px;
+    }
+
+    .guide-emergency{
+        padding:25px 20px;
+
+        flex-direction:column;
+
+        align-items:stretch;
+    }
+
+    .guide-emergency h2{
+        font-size:22px;
+    }
+
+    .guide-emergency a{
+        width:100%;
+    }
+
+    .next-guide{
+        margin-top:30px;
+
+        padding:32px 18px;
+    }
+
+    .next-guide h2{
+        font-size:23px;
+    }
+
+
+    /* FOOTER */
+
+    .footer-main{
+        grid-template-columns:1fr;
+
+        padding:28px 18px;
+    }
+
+    .footer-col{
+        border-left:0;
+
+        border-top:
+            1px solid
+            rgba(255,255,255,.2);
+
+        padding-left:0;
+
+        padding-top:18px;
+    }
+
+    .footer-bottom{
+        flex-direction:column;
+
+        gap:8px;
+
+        text-align:center;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media(max-width:450px){
+
+    .guide-copy h2{
+        font-size:32px;
+    }
+
+    .brand h1{
+        font-size:20px;
+    }
+
+    .guide-intro h2{
+        font-size:26px;
+    }
+
+    .guide-content{
+        padding:18px;
+    }
+
+    .guide-content h3{
+        font-size:19px;
+    }
+
+    .guide-visual{
+        height:165px;
+    }
+
+    .visual-icon{
+        font-size:62px;
+    }
+
+    .guide-detail-hero h1{
+        font-size:27px;
+    }
+
+    .guide-detail-card h2{
+        font-size:19px;
+    }
+}
